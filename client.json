@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-25T10:21:00-06:00",
- "updatedLabel": "25 de noviembre de 2026, 10:21 h",
+ "updated": "2026-11-29T05:10:00-06:00",
+ "updatedLabel": "29 de noviembre de 2026, 5:10 h",
  "store": {
   "name": "IT Integraciones Tecnológicas",
   "whatsapp": "+52 999 348 8801",
@@ -23,7 +23,7 @@
      "u": "https://www.mercadolibre.com.mx/p/MLM66992755"
     },
     "amz": {
-     "p": 604.72,
+     "p": 629,
      "u": "https://www.amazon.com.mx/dp/B0G77VD9MK"
     }
    },
@@ -36,18 +36,18 @@
    "name": "ZKTeco K30",
    "spec": "Checador y control de acceso: huella y tarjeta, 1,000 huellas, batería de respaldo, TCP/IP",
    "img": "img/k30.webp",
-   "price": 2009,
+   "price": 1999,
    "market": {
     "ml": {
-     "p": 2383,
+     "p": 2948,
      "u": "https://www.mercadolibre.com.mx/p/MLM44591878"
     },
     "amz": {
-     "p": 2024.87,
+     "p": 2469,
      "u": "https://www.amazon.com.mx/dp/B01M650YFU"
     }
    },
-   "save": 15.87
+   "save": 470
   },
   {
    "id": "k40",
@@ -59,11 +59,11 @@
    "price": 1759,
    "market": {
     "ml": {
-     "p": 1890,
+     "p": 1900,
      "u": "https://www.mercadolibre.com.mx/up/MLMU5980996559"
     }
    },
-   "save": 131
+   "save": 141
   },
   {
    "id": "mb10",
@@ -75,31 +75,11 @@
    "price": 2439,
    "market": {
     "ml": {
-     "p": 3200,
+     "p": 2460,
      "u": "https://www.mercadolibre.com.mx/p/MLM39369173"
     }
    },
-   "save": 761
-  },
-  {
-   "id": "cpe510",
-   "cat": "ptp",
-   "icon": "antenna",
-   "name": "TP-Link CPE510",
-   "spec": "CPE de exterior 5 GHz, 13 dBi, 300 Mbps, Pharos",
-   "img": "img/cpe510.jpg",
-   "price": 1429,
-   "market": {
-    "ml": {
-     "p": 1567,
-     "u": "https://www.mercadolibre.com.mx/p/MLM6315552"
-    },
-    "amz": {
-     "p": 1460.91,
-     "u": "https://www.amazon.com.mx/dp/B00N2RO63U"
-    }
-   },
-   "save": 31.91
+   "save": 21
   },
   {
    "id": "cpe210",
@@ -131,15 +111,15 @@
    "price": 1449,
    "market": {
     "ml": {
-     "p": 1796.0,
+     "p": 1869,
      "u": "https://www.mercadolibre.com.mx/p/MLM2129318104"
     },
     "amz": {
-     "p": 1697.2,
+     "p": 1578.29,
      "u": "https://www.amazon.com.mx/dp/B0BVV8RPVQ"
     }
    },
-   "save": 248.2
+   "save": 129.29
   },
   {
    "id": "nvr4",
@@ -148,18 +128,18 @@
    "name": "Hikvision NVR 4 canales PoE",
    "spec": "DS-7104NI-Q1/4P(D): grabador IP 4 MP, 4 puertos PoE, 1 bahía de disco",
    "img": "img/nvr4.jpg",
-   "price": 2249,
+   "price": 2239,
    "market": {
     "ml": {
      "p": 2260,
      "u": "https://www.mercadolibre.com.mx/up/MLMU3897683634"
     },
     "amz": {
-     "p": 2570,
+     "p": 2605.99,
      "u": "https://www.amazon.com.mx/dp/B0CYV5CXZY"
     }
    },
-   "save": 11
+   "save": 21
   },
   {
    "id": "nvr8",
@@ -168,18 +148,18 @@
    "name": "Hikvision NVR 8 canales PoE 4K",
    "spec": "DS-7608NI-Q1/8P(E): grabador IP 8 MP (4K), 8 puertos PoE, AcuSense",
    "img": "img/nvr8.jpg",
-   "price": 3949,
+   "price": 3939,
    "market": {
     "ml": {
-     "p": 4354,
+     "p": 4493,
      "u": "https://www.mercadolibre.com.mx/up/MLMU5609737342"
     },
     "amz": {
-     "p": 5195.81,
+     "p": 4494,
      "u": "https://www.amazon.com.mx/dp/B0GQXY6WNJ"
     }
    },
-   "save": 405
+   "save": 554
   },
   {
    "id": "kit1080",
@@ -191,15 +171,15 @@
    "price": 1799,
    "market": {
     "ml": {
-     "p": 2037,
+     "p": 1999,
      "u": "https://www.mercadolibre.com.mx/p/MLM72089420"
     },
     "amz": {
-     "p": 2000,
+     "p": 1999,
      "u": "https://www.amazon.com.mx/dp/B0H3XB4YM6"
     }
    },
-   "save": 201
+   "save": 200
   },
   {
    "id": "kit3k",
@@ -211,15 +191,15 @@
    "price": 3709,
    "market": {
     "ml": {
-     "p": 4290,
-     "u": "https://www.mercadolibre.com.mx/up/MLMU4181354752"
+     "p": 4049,
+     "u": "https://www.mercadolibre.com.mx/up/MLMU3568540022"
     },
     "amz": {
-     "p": 4008,
+     "p": 4578,
      "u": "https://www.amazon.com.mx/dp/B0G75262B2"
     }
    },
-   "save": 299
+   "save": 340
   },
   {
    "id": "c410kit",
@@ -251,11 +231,11 @@
      "u": "https://www.mercadolibre.com.mx/p/MLM29408472"
     },
     "amz": {
-     "p": 1118.77,
+     "p": 1150.69,
      "u": "https://www.amazon.com.mx/dp/B08876ZTCF"
     }
    },
-   "save": 149.77
+   "save": 181.69
   },
   {
    "id": "accessrim",
@@ -287,15 +267,15 @@
    "price": 709,
    "market": {
     "ml": {
-     "p": 841,
+     "p": 989,
      "u": "https://www.mercadolibre.com.mx/p/MLM26445624"
     },
     "amz": {
-     "p": 820.24,
+     "p": 843.58,
      "u": "https://www.amazon.com.mx/dp/B09R42H4QR"
     }
    },
-   "save": 111.24
+   "save": 134.58
   },
   {
    "id": "apmag600",
@@ -307,15 +287,15 @@
    "price": 669,
    "market": {
     "ml": {
-     "p": 916,
+     "p": 909,
      "u": "https://www.mercadolibre.com.mx/p/MLM36182684"
     },
     "amz": {
-     "p": 721.79,
+     "p": 792,
      "u": "https://www.amazon.com.mx/dp/B07W4FJX71"
     }
    },
-   "save": 52.79
+   "save": 123
   },
   {
    "id": "ym280",
@@ -327,11 +307,11 @@
    "price": 779,
    "market": {
     "ml": {
-     "p": 899,
+     "p": 980,
      "u": "https://www.mercadolibre.com.mx/p/MLM38040740"
     }
    },
-   "save": 120
+   "save": 201
   },
   {
    "id": "lm1805",
@@ -372,7 +352,7 @@
    "name": "Bobina UTP Cat6 Linkedpro 305 m",
    "spec": "PRO-CAT-6-PLUSW: cobre, alto desempeño, flexible, certificada UL, blanca",
    "img": "img/s88746.jpg",
-   "price": 4169,
+   "price": 4159,
    "market": {},
    "save": 0,
    "catalog": true
@@ -384,7 +364,7 @@
    "name": "Bobina UTP Cat6 exterior Linkedpro 305 m",
    "spec": "PRO-CAT-6-EXT-LITEW: para exterior, certificada UL, blanca",
    "img": "img/s166499.jpg",
-   "price": 4459,
+   "price": 4449,
    "market": {},
    "save": 0,
    "catalog": true
@@ -408,7 +388,7 @@
    "name": "Bobina UTP Cat6 Hikvision 305 m (CCA)",
    "spec": "DS-1LN6U-W/CCA: 24 AWG, uso interior, cobre con aluminio",
    "img": "img/s165752.jpg",
-   "price": 1619,
+   "price": 1539,
    "market": {},
    "save": 0,
    "catalog": true
@@ -420,7 +400,7 @@
    "name": "Bobina UTP Cat6 Ubiquiti UniFi 305 m",
    "spec": "U-CABLE-C6-CMR: riser CMR, 23 AWG, blanca",
    "img": "img/s200424.jpg",
-   "price": 6569,
+   "price": 6559,
    "market": {},
    "save": 0,
    "catalog": true
@@ -600,7 +580,7 @@
    "name": "Hikvision bala TurboHD 2 MP",
    "spec": "DS-2CE16D0T-ITF(C): 2.8 mm, IR 30 m, metálica, exterior IP67",
    "img": "img/s197091.jpg",
-   "price": 439,
+   "price": 429,
    "market": {},
    "save": 0,
    "catalog": true
@@ -648,7 +628,7 @@
    "name": "Hikvision domo IP 4 MP",
    "spec": "DS-2CD1143G3-LIU: 2.8 mm, IR 30 m, PoE, exterior IP67",
    "img": "img/s257189.jpg",
-   "price": 2139,
+   "price": 2129,
    "market": {},
    "save": 0,
    "catalog": true
@@ -792,7 +772,7 @@
    "name": "TXPRO antena parabólica 5 GHz 28 dBi",
    "spec": "TXP-D4865-28: 4.8–6.5 GHz, conectores RP-SMA",
    "img": "img/s153445.jpg",
-   "price": 4109,
+   "price": 4099,
    "market": {},
    "save": 0,
    "catalog": true
@@ -804,7 +784,7 @@
    "name": "TXPRO radio portátil DMR VHF",
    "spec": "TX790V: 136–174 MHz, 64 canales, cifrado, 5 W",
    "img": "img/s218195.jpg",
-   "price": 1119,
+   "price": 1059,
    "market": {},
    "save": 0,
    "catalog": true
@@ -816,7 +796,7 @@
    "name": "ICOM radio portátil doble banda",
    "spec": "IC-T10: VHF/UHF, 5 W en ambas bandas",
    "img": "img/s216555.jpg",
-   "price": 5729,
+   "price": 5709,
    "market": {},
    "save": 0,
    "catalog": true
@@ -828,7 +808,7 @@
    "name": "Ubiquiti NanoStation Loco M2",
    "spec": "LOCOM2: airMAX 2.4 GHz, antena 8 dBi, hasta 150 Mbps",
    "img": "img/t8168.jpg",
-   "price": 1289,
+   "price": 1219,
    "market": {},
    "save": 0,
    "catalog": true
@@ -840,7 +820,7 @@
    "name": "Ubiquiti NanoStation M2",
    "spec": "NSM2: airMAX 2.4 GHz, antena 11 dBi, 2 puertos, hasta 150 Mbps",
    "img": "img/t8170.jpg",
-   "price": 2459,
+   "price": 2329,
    "market": {},
    "save": 0,
    "catalog": true
@@ -936,7 +916,7 @@
    "name": "Ubiquiti IsoStation 5AC",
    "spec": "IS-5AC: airMAX AC 5 GHz, sectorial 14 dBi 45°, hasta 450 Mbps",
    "img": "img/t10716.jpg",
-   "price": 3599,
+   "price": 3589,
    "market": {},
    "save": 0,
    "catalog": true
@@ -948,7 +928,7 @@
    "name": "Ubiquiti Rocket 5AC Lite",
    "spec": "R5AC-LITE: radio conectorizado airMAX AC 5 GHz, 27 dBm, hasta 500 Mbps",
    "img": "img/t8175.jpg",
-   "price": 3569,
+   "price": 3559,
    "market": {},
    "save": 0,
    "catalog": true
@@ -984,7 +964,7 @@
    "name": "Ubiquiti airFiber 5XHD",
    "spec": "AF-5XHD: radio carrier 5 GHz conectorizado, hasta 1 Gbps",
    "img": "img/t19057.jpg",
-   "price": 11339,
+   "price": 11319,
    "market": {},
    "save": 0,
    "catalog": true
@@ -996,7 +976,7 @@
    "name": "Ubiquiti airFiber 5XHD kit 30 dBi",
    "spec": "AF-5XHD-30-S45: radio AF-5XHD + antena 30 dBi, enlace PtP hasta 500 Mbps",
    "img": "img/t63792.jpg",
-   "price": 14679,
+   "price": 14659,
    "market": {},
    "save": 0,
    "catalog": true
@@ -1008,7 +988,7 @@
    "name": "Ubiquiti airFiber 5XHD kit 34 dBi",
    "spec": "AF-5XHD-34-S45: radio AF-5XHD + antena 34 dBi, enlace PtP hasta 500 Mbps",
    "img": "img/t63797.jpg",
-   "price": 19679,
+   "price": 19639,
    "market": {},
    "save": 0,
    "catalog": true
@@ -1080,7 +1060,7 @@
    "name": "Ubiquiti antena airFiber 5 GHz 30 dBi",
    "spec": "AF-5G30-S45: direccional para AF-5X / AF-5XHD",
    "img": "img/t8792.jpg",
-   "price": 3649,
+   "price": 3639,
    "market": {},
    "save": 0,
    "catalog": true
@@ -1212,7 +1192,7 @@
    "name": "TP-Link Archer C50",
    "spec": "Router Wi-Fi 5 doble banda AC1200, 4 antenas",
    "img": "img/s141355.jpg",
-   "price": 529,
+   "price": 539,
    "market": {},
    "save": 0,
    "catalog": true
@@ -1272,7 +1252,7 @@
    "name": "Hikvision turret ColorVu 2 MP Dual Light",
    "spec": "DS-2CE76D0T-LMFS: imagen a color de noche, micrófono integrado",
    "img": "img/s207844.jpg",
-   "price": 529,
+   "price": 519,
    "market": {},
    "save": 0,
    "catalog": true
@@ -1320,7 +1300,7 @@
    "name": "Hikvision bala IP 4 MP Protección Activa",
    "spec": "DS-2CD1043G2-LIUF/SL: luz estroboscópica y sirena, PoE, micrófono",
    "img": "img/s222070.jpg",
-   "price": 2289,
+   "price": 2279,
    "market": {},
    "save": 0,
    "catalog": true
@@ -1368,7 +1348,7 @@
    "name": "Hikvision NVR 16 canales PoE 8K",
    "spec": "DS-7616NI-M2/16P: 16 puertos PoE, 2 discos duros, AcuSense",
    "img": "img/s213741.jpg",
-   "price": 18839,
+   "price": 18799,
    "market": {},
    "save": 0,
    "catalog": true
@@ -1392,7 +1372,7 @@
    "name": "Grandstream GRP2602P",
    "spec": "Teléfono IP 2 líneas / 4 cuentas SIP, PoE, codec Opus",
    "img": "img/s187581.jpg",
-   "price": 889,
+   "price": 879,
    "market": {},
    "save": 0,
    "catalog": true
@@ -1404,7 +1384,7 @@
    "name": "Grandstream GRP2612P",
    "spec": "Teléfono IP 4 líneas, pantalla a color 2.4\", PoE",
    "img": "img/s169712.jpg",
-   "price": 1119,
+   "price": 1109,
    "market": {},
    "save": 0,
    "catalog": true
@@ -1416,7 +1396,7 @@
    "name": "Grandstream GXP1625",
    "spec": "Teléfono IP 2 líneas, 3 teclas programables, PoE",
    "img": "img/s77690.jpg",
-   "price": 819,
+   "price": 809,
    "market": {},
    "save": 0,
    "catalog": true
@@ -1464,7 +1444,7 @@
    "name": "Grandstream DP720",
    "spec": "Teléfono inalámbrico DECT para estación DP750",
    "img": "img/s86818.jpg",
-   "price": 1219,
+   "price": 1209,
    "market": {},
    "save": 0,
    "catalog": true
@@ -1476,7 +1456,7 @@
    "name": "Grandstream conmutador UCM6301",
    "spec": "IP-PBX hasta 500 usuarios y 75 llamadas simultáneas, 1 FXO / 1 FXS",
    "img": "img/s192162.jpg",
-   "price": 7069,
+   "price": 7059,
    "market": {},
    "save": 0,
    "catalog": true
@@ -1488,7 +1468,7 @@
    "name": "Grandstream conmutador UCM6302",
    "spec": "IP-PBX hasta 1000 usuarios y 150 llamadas simultáneas, 2 FXO / 2 FXS",
    "img": "img/s192217.jpg",
-   "price": 8799,
+   "price": 8779,
    "market": {},
    "save": 0,
    "catalog": true
