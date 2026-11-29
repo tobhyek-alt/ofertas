@@ -87,6 +87,18 @@ select{font:inherit;font-size:14px;color:var(--ink);background:var(--card);borde
 .instchk{display:flex;gap:10px;align-items:flex-start;font-size:14px;line-height:1.4;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:11px 12px;cursor:pointer}
 .instchk input{width:18px;height:18px;margin-top:1px;flex:none}
 .instchk small{display:block;color:var(--muted);font-size:12px}
+.svc{margin-top:34px}
+.svc h2{font-size:24px;margin:0 0 4px}
+.svc .sub{color:var(--muted);margin:0 0 16px;font-size:15px}
+.svcgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.sv{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:8px}
+.sv .ic{font-size:26px;line-height:1}
+.sv b{font-size:16px}
+.sv ul{margin:0;padding-left:18px;color:var(--muted);font-size:14px;line-height:1.5}
+.sv a{margin-top:auto;align-self:flex-start;background:#25d366;color:#fff;text-decoration:none;font-weight:700;font-size:14px;border-radius:999px;padding:8px 14px}
+.svfoot{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin-top:14px;color:var(--muted);font-size:14px}
+.svfoot a{color:var(--ink);font-weight:700}
+a.inst{color:inherit;text-decoration:none}
 .inst{display:inline-block;margin-top:12px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:8px 14px;font-size:14px;font-weight:600}
 .toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 16px;border-radius:999px;font-size:14px;z-index:30}
 .err{background:#fff0f2;border:1px solid #f3c2cb;border-radius:14px;padding:14px;color:#9b1c33}
@@ -104,7 +116,7 @@ select{font:inherit;font-size:14px;color:var(--ink);background:var(--card);borde
       <h1>Más barato que en <em>Mercado Libre</em> y <em>Amazon</em></h1>
       <p>Cámaras, control de acceso, enlaces inalámbricos, routers y MikroTik. Junto a cada precio te mostramos lo que cuesta hoy en Mercado Libre y Amazon, para que compares tú mismo.</p>
       <div class="stamp" id="stamp"></div>
-      <div class="inst" id="instBadge">🔧 También lo instalamos: Mérida y alrededores · cotiza por WhatsApp</div>
+      <a class="inst" id="instBadge" href="#servicios">🔧 Instalación en Mérida y soporte remoto especializado →</a>
       <a id="fullCat" href="catalogo.html" hidden style="display:inline-block;margin-top:14px;background:#fff;color:#15171c;border-radius:999px;padding:10px 16px;font-weight:700;text-decoration:none">Ver catálogo completo →</a>
     </div>
     <div class="pill">
@@ -125,6 +137,13 @@ select{font:inherit;font-size:14px;color:var(--ink);background:var(--card);borde
   </div>
 
   <div class="grid" id="grid"></div>
+
+  <section class="svc" id="servicios">
+    <h2>Servicios y soporte remoto especializado</h2>
+    <p class="sub">Redes, telecomunicaciones y seguridad. Instalamos en Mérida y alrededores, y damos soporte remoto a todo México.</p>
+    <div class="svcgrid" id="svcGrid"></div>
+    <div class="svfoot"><span>Soporte remoto por AnyDesk, TeamViewer o RustDesk.</span><a href="img/servicios.jpg" target="_blank" rel="noopener">Ver folleto de servicios</a></div>
+  </section>
 
   <div class="note" id="note">Precios en pesos mexicanos con IVA incluido. Los precios de Mercado Libre y Amazon son los más bajos que encontramos en la fecha indicada y pueden cambiar. Existencias sujetas a confirmación.</div>
 </div>
@@ -209,10 +228,23 @@ function orderText(ids,total,ship,inst){
 }
 function toast(t){ const el=$('toast'); el.textContent=t; el.hidden=false; clearTimeout(el._t); el._t=setTimeout(()=>el.hidden=true,2200); }
 
+const SERVICES=[
+  ['📷','Instalación de cámaras y control de acceso',['Instalación en Mérida y alrededores','Cámaras, DVR/NVR, cerraduras y chapas','Dahua, Hikvision, HiLook, Ezviz']],
+  ['📞','Telefonía y networking Grandstream',['Teléfonos IP y conmutadores','Configuración de extensiones y líneas','Switches y redes de oficina']],
+  ['🛜','Soporte a MikroTik',['Venta de fichas por Hotspot','Balanceo de carga','Respaldo failover','VPN (OpenVPN)']],
+  ['☎️','Instalación de Issabel PBX',['Conmutador IP para tu empresa','Extensiones, troncales y menús de voz']],
+  ['📊','Instalaciones de Zabbix',['Monitoreo de red, enlaces y servidores','Alertas cuando algo se cae']],
+  ['🔐','Control de acceso y CCTV',['Dahua y Hikvision','Cámaras de seguridad','Control biométrico y de tarjetas']],
+  ['📡','Configuración de enlaces inalámbricos',['Ubiquiti, Cambium, Mimosa','LigoWave e Infinet','Punto a punto y punto a multipunto']]
+];
+function renderServices(){
+  const wa=(DATA.store.whatsapp||'').replace(/\D/g,'');
+  $('svcGrid').innerHTML=SERVICES.map(([ic,t,l])=>`<div class="sv"><div class="ic">${ic}</div><b>${t}</b><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul>${wa?`<a href="https://wa.me/${wa}?text=${encodeURIComponent('Hola'+(DATA.store.name?' '+DATA.store.name:'')+', me interesa: '+t)}" target="_blank" rel="noopener">Cotizar por WhatsApp</a>`:''}</div>`).join('');
+}
 function boot(){
   if (DATA.store.name){ $('storeName').textContent=DATA.store.name; document.title=DATA.store.name+' — Ofertas'; }
   if (DATA.store.logo){ const b=document.querySelector('.brand'); b.innerHTML=`<img class="logo" src="${DATA.store.logo}" alt="${DATA.store.name||'Logo'}">`; }
-  if (DATA.store.installZone) $('instBadge').textContent='🔧 También lo instalamos: '+DATA.store.installZone+' · cotiza por WhatsApp';
+  renderServices();
   if (DATA.store.note) $('note').textContent=DATA.store.note+' '+$('note').textContent;
   $('stamp').textContent='Precios comparados el '+DATA.updatedLabel;
   $('kN').textContent=P.length;
