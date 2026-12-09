@@ -3,150 +3,279 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Ofertas en seguridad, redes y tecnología</title>
+<title>IT Integraciones Tecnológicas — Soporte especializado en redes, telecomunicaciones y seguridad</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#f6f4ef; --card:#ffffff; --ink:#15171c; --muted:#6b7080; --line:#e6e2d8;
-  --accent:#e63956; --accent-ink:#fff; --good:#1f9d55; --good-bg:#e8f6ee; --soft:#f1eee6;
-  --ml:#f5d000; --amz:#ff9900;
+  --bg:#f4f7fb; --card:#ffffff; --ink:#0f1b2d; --muted:#4a5a70; --line:#dde5ef; --line2:#c9d4e2;
+  --navy:#0b2a55; --deep:#07152e; --link:#0a6f96; --cyan:#5fd4ff; --wa:#157a45;
+  --good:#0e5c33; --good-bg:#dcf3e6; --soft:#eef3f9; --ml:#f5d000; --amz:#ff9900;
 }
 *{box-sizing:border-box}
 [hidden]{display:none!important}
-html,body{margin:0;background:var(--bg);color:var(--ink);font-family:"Space Grotesk",system-ui,sans-serif}
-a{color:inherit}
-.wrap{max-width:1160px;margin:0 auto;padding:24px 18px 120px}
-header.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:22px}
-.brand{font-weight:700;font-size:18px;letter-spacing:-.01em;display:flex;align-items:center;gap:10px}
-.brand img.logo{height:54px;width:auto;display:block}
-.brand i{width:30px;height:30px;border-radius:9px;background:var(--accent);display:grid;place-items:center;color:#fff;font-style:normal;font-size:16px}
-.cartbtn{font:inherit;font-weight:600;background:var(--ink);color:#fff;border:0;border-radius:999px;padding:10px 16px;cursor:pointer;display:flex;gap:8px;align-items:center}
-.cartbtn b{background:var(--accent);border-radius:999px;min-width:22px;height:22px;display:grid;place-items:center;font-size:12px;padding:0 6px}
-.hero{background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%27240%27%20height%3D%27240%27%20viewBox%3D%270%200%20240%20240%27%3E%3Cg%20stroke%3D%27%235fd4ff%27%20stroke-opacity%3D%27.22%27%20stroke-width%3D%271%27%20fill%3D%27none%27%3E%3Cpath%20d%3D%27M20%2030%20L90%2070%20L160%2040%20L220%2090%20M90%2070%20L70%20150%20L140%20190%20L210%20160%20M160%2040%20L140%20120%20L210%20160%20M70%20150%20L20%20200%20M140%20120%20L140%20190%20M20%2030%20L20%20110%20L70%20150%27/%3E%3Cpath%20d%3D%27M0%20120%20H30%20V100%20H60%20M180%200%20V20%20H200%20V60%20M240%20210%20H200%20V230%20H170%27%20stroke-opacity%3D%27.14%27/%3E%3C/g%3E%3Cg%20fill%3D%27%237fe0ff%27%20fill-opacity%3D%27.55%27%3E%3Ccircle%20cx%3D%2720%27%20cy%3D%2730%27%20r%3D%272.5%27/%3E%3Ccircle%20cx%3D%2790%27%20cy%3D%2770%27%20r%3D%273%27/%3E%3Ccircle%20cx%3D%27160%27%20cy%3D%2740%27%20r%3D%272.5%27/%3E%3Ccircle%20cx%3D%27220%27%20cy%3D%2790%27%20r%3D%272%27/%3E%3Ccircle%20cx%3D%2770%27%20cy%3D%27150%27%20r%3D%273%27/%3E%3Ccircle%20cx%3D%27140%27%20cy%3D%27190%27%20r%3D%272.5%27/%3E%3Ccircle%20cx%3D%27210%27%20cy%3D%27160%27%20r%3D%273%27/%3E%3Ccircle%20cx%3D%27140%27%20cy%3D%27120%27%20r%3D%272%27/%3E%3Ccircle%20cx%3D%2720%27%20cy%3D%27200%27%20r%3D%272%27/%3E%3Ccircle%20cx%3D%2720%27%20cy%3D%27110%27%20r%3D%272%27/%3E%3C/g%3E%3C/svg%3E") repeat,radial-gradient(circle at 85% 15%,rgba(56,189,248,.35),transparent 45%),radial-gradient(circle at 10% 95%,rgba(37,99,235,.45),transparent 50%),linear-gradient(135deg,#07152e 0%,#0b2a55 55%,#0a3d6b 100%);color:#fff;box-shadow:inset 0 0 0 1px rgba(95,212,255,.25);border-radius:24px;padding:34px 30px;display:grid;grid-template-columns:1.4fr 1fr;gap:24px;align-items:end;margin-bottom:22px;position:relative;overflow:hidden}
-@media (max-width:760px){.hero{grid-template-columns:1fr;padding:26px 22px}}
-.hero h1{margin:0;font-size:clamp(28px,4.4vw,48px);line-height:1.02;letter-spacing:-.025em}
-.hero h1 em{font-style:normal;color:#5fd4ff}
-.hero p{margin:12px 0 0;color:#d4e3f5;font-size:16px;line-height:1.5;max-width:520px}
-.hero .stamp{font-family:"JetBrains Mono",monospace;font-size:12px;color:#9aa0b0;margin-top:14px}
-.hero .pill{display:flex;flex-direction:column;gap:10px}
-.pill > div{background:rgba(7,21,46,.55);border:1px solid rgba(95,212,255,.3);backdrop-filter:blur(2px);border-radius:14px;padding:12px 14px}
-.pill .k{font-size:12px;color:#9aa0b0}
-.pill .v{font-family:"JetBrains Mono",monospace;font-weight:700;font-size:22px;margin-top:2px}
-.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:16px}
-.chips{display:flex;gap:6px;flex-wrap:wrap}
-@media (max-width:700px){.chips{flex-wrap:nowrap;overflow-x:auto;width:100%;padding-bottom:2px}}
-.chip{font:inherit;font-size:14px;white-space:nowrap;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 14px;cursor:pointer}
-.chip[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
-.search{flex:1;min-width:200px;display:flex;align-items:center;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:0 14px}
-.search input{flex:1;background:none;border:0;color:var(--ink);font:inherit;font-size:14px;padding:10px 0;outline:none}
-select{font:inherit;font-size:14px;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:9px 12px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:14px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:14px;display:flex;flex-direction:column;gap:10px;position:relative}
-.pic{aspect-ratio:4/3;max-height:210px;border-radius:14px;background:#fff;display:grid;place-items:center;overflow:hidden;border:1px solid var(--soft)}
-.pic img{max-width:80%;max-height:85%;object-fit:contain}
-.pic svg{width:64px;height:64px}
-.save{position:absolute;top:22px;left:22px;background:var(--good);color:#fff;font-weight:700;font-size:13px;border-radius:999px;padding:5px 10px}
+html{scroll-behavior:smooth}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif}
+h1,h2,h3,.disp{font-family:"Space Grotesk",Inter,sans-serif}
+a{color:var(--link)}
+.in{max-width:1240px;margin:0 auto;padding:0 24px}
+/* encabezado */
+.top{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:15}
+.top .in{display:flex;align-items:center;gap:22px;padding-top:10px;padding-bottom:10px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:18px;text-decoration:none;color:var(--ink)}
+.brand img{height:48px;width:auto;display:block}
+.nav{display:flex;gap:22px;flex:1;flex-wrap:wrap}
+.nav a{color:var(--ink);text-decoration:none;font-weight:600;font-size:15px;padding:8px 0}
+.nav a:hover{color:var(--link)}
+.cartbtn{font:inherit;font-weight:600;font-size:15px;background:#fff;color:var(--ink);border:1px solid var(--line2);border-radius:999px;padding:10px 16px;cursor:pointer;display:flex;gap:8px;align-items:center}
+.cartbtn b{background:var(--navy);color:#fff;border-radius:999px;min-width:22px;height:22px;display:grid;place-items:center;font-size:12px;padding:0 6px}
+.wabtn{background:var(--wa);color:#fff;text-decoration:none;font-weight:700;font-size:15px;border-radius:999px;padding:11px 18px}
+@media (max-width:860px){.nav,.top .wabtn{display:none}.top .in{gap:10px}.brand img{height:40px}.cartbtn{margin-left:auto}}
+/* portada */
+.hero{background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%27240%27%20height%3D%27240%27%20viewBox%3D%270%200%20240%20240%27%3E%3Cg%20stroke%3D%27%235fd4ff%27%20stroke-opacity%3D%27.22%27%20stroke-width%3D%271%27%20fill%3D%27none%27%3E%3Cpath%20d%3D%27M20%2030%20L90%2070%20L160%2040%20L220%2090%20M90%2070%20L70%20150%20L140%20190%20L210%20160%20M160%2040%20L140%20120%20L210%20160%20M70%20150%20L20%20200%20M140%20120%20L140%20190%20M20%2030%20L20%20110%20L70%20150%27/%3E%3Cpath%20d%3D%27M0%20120%20H30%20V100%20H60%20M180%200%20V20%20H200%20V60%20M240%20210%20H200%20V230%20H170%27%20stroke-opacity%3D%27.14%27/%3E%3C/g%3E%3Cg%20fill%3D%27%237fe0ff%27%20fill-opacity%3D%27.55%27%3E%3Ccircle%20cx%3D%2720%27%20cy%3D%2730%27%20r%3D%272.5%27/%3E%3Ccircle%20cx%3D%2790%27%20cy%3D%2770%27%20r%3D%273%27/%3E%3Ccircle%20cx%3D%27160%27%20cy%3D%2740%27%20r%3D%272.5%27/%3E%3Ccircle%20cx%3D%27220%27%20cy%3D%2790%27%20r%3D%272%27/%3E%3Ccircle%20cx%3D%2770%27%20cy%3D%27150%27%20r%3D%273%27/%3E%3Ccircle%20cx%3D%27140%27%20cy%3D%27190%27%20r%3D%272.5%27/%3E%3Ccircle%20cx%3D%27210%27%20cy%3D%27160%27%20r%3D%273%27/%3E%3Ccircle%20cx%3D%27140%27%20cy%3D%27120%27%20r%3D%272%27/%3E%3Ccircle%20cx%3D%2720%27%20cy%3D%27200%27%20r%3D%272%27/%3E%3Ccircle%20cx%3D%2720%27%20cy%3D%27110%27%20r%3D%272%27/%3E%3C/g%3E%3C/svg%3E") repeat,radial-gradient(circle at 85% 15%,rgba(56,189,248,.35),transparent 45%),radial-gradient(circle at 10% 95%,rgba(37,99,235,.45),transparent 50%),linear-gradient(135deg,#07152e 0%,#0b2a55 55%,#0a3d6b 100%);color:#fff}
+.hero .in{padding-top:56px;padding-bottom:52px;display:flex;flex-wrap:wrap;gap:36px;align-items:center}
+.hero .txt{flex:999 1 540px;min-width:0}
+.eyebrow{margin:0 0 12px;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#7fdcff}
+.hero h1{margin:0;font-size:clamp(30px,4.6vw,52px);line-height:1.05;letter-spacing:-.02em}
+.hero h1 em{font-style:normal;color:var(--cyan)}
+.hero p.lead{margin:16px 0 0;font-size:18px;line-height:1.55;color:#d4e3f5;max-width:600px}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.cta{font-weight:700;font-size:16px;border-radius:999px;padding:14px 22px;text-decoration:none}
+.cta.main{background:var(--cyan);color:var(--deep)}
+.cta.ghost{color:#fff;border:1px solid rgba(255,255,255,.55);padding:13px 22px}
+.facts{flex:1 1 300px;display:flex;flex-direction:column;gap:12px}
+.fact{background:rgba(7,21,46,.55);border:1px solid rgba(95,212,255,.35);border-radius:16px;padding:15px 18px}
+.fact b{display:block;font-size:16px}
+.fact span{display:block;font-size:14px;color:#c3d6ec;margin-top:4px}
+/* secciones */
+section.blk{padding:52px 0 8px}
+.kicker{margin:0;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--link)}
+.blk h2{margin:6px 0 6px;font-size:clamp(24px,3vw,32px)}
+.blk .sub{margin:0 0 22px;color:var(--muted);font-size:16px;line-height:1.5}
+.doors{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:16px}
+.door{text-decoration:none;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:8px}
+.door.hi{border:2px solid var(--link);padding:23px}
+.door:hover{border-color:var(--link)}
+.door svg{width:30px;height:30px}
+.door .t{font-family:"Space Grotesk",Inter,sans-serif;font-weight:700;font-size:21px}
+.door .d{font-size:15px;color:var(--muted);line-height:1.5}
+.door .go{font-weight:700;color:var(--link);margin-top:auto;padding-top:6px}
+.svcgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:14px}
+.sv{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px;display:flex;flex-direction:column;gap:8px}
+.sv b{font-family:"Space Grotesk",Inter,sans-serif;font-size:18px}
+.sv ul{margin:0;padding-left:18px;color:var(--muted);font-size:14px;line-height:1.55}
+.sv a{margin-top:auto;padding-top:8px;font-weight:700;font-size:14px;text-decoration:none}
+.svfoot{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin-top:14px;color:var(--muted);font-size:14px}
+.svfoot a{font-weight:700}
+.kits{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.kit{background:#fff;border:1px solid var(--line);border-radius:20px;padding:18px;display:flex;gap:16px;align-items:center}
+.kit .ph{width:112px;height:112px;flex:none;display:grid;place-items:center}
+.kit .ph img{max-width:112px;max-height:112px;object-fit:contain}
+.kit .ph svg{width:56px;height:56px}
+.kit .bd{display:flex;flex-direction:column;gap:5px;min-width:0;flex:1}
+.kit .nm{font-weight:700;font-size:16px;line-height:1.3}
+.kit .pr{font-family:"Space Grotesk",Inter,sans-serif;font-weight:700;font-size:23px}
+.kit .pr small{font-family:Inter,sans-serif;font-size:13px;font-weight:500;color:var(--muted)}
+.kit .ins{font-size:13px;color:var(--muted)}
+.kit .add{margin-top:6px;align-self:flex-start;padding:9px 14px;font-size:14px}
+/* tienda */
+.shop{display:flex;flex-wrap:wrap;gap:24px;align-items:flex-start}
+.side{flex:1 1 240px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:2px;position:sticky;top:84px;min-width:0}
+.side .h{font-weight:700;font-size:13px;color:var(--muted);padding:4px 8px 6px;text-transform:uppercase;letter-spacing:.06em}
+.dept{font:inherit;display:flex;justify-content:space-between;gap:8px;text-align:left;background:none;border:0;color:var(--ink);font-weight:600;font-size:15px;padding:11px 10px;border-radius:10px;cursor:pointer}
+.dept span{color:var(--muted);font-weight:500}
+.dept[aria-pressed=true]{background:#e3f2fa;color:var(--deep)}
+.side label{font-weight:700;font-size:13px;color:var(--muted);padding:14px 8px 6px;text-transform:uppercase;letter-spacing:.06em}
+.side input,.side select{font:inherit;font-size:15px;padding:11px 12px;border:1px solid var(--line2);border-radius:10px;background:#fff;color:var(--ink);width:100%}
+.shopmain{flex:999 1 620px;min-width:0}
+@media (max-width:900px){.side{position:static}.depts{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px}.dept{white-space:nowrap;border:1px solid var(--line2);border-radius:999px;padding:9px 14px}}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px}
+@media (max-width:700px){.chips{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px}}
+.chip{font:inherit;font-size:14px;font-weight:600;white-space:nowrap;color:var(--ink);background:#fff;border:1px solid var(--line2);border-radius:999px;padding:8px 14px;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.count{font-size:14px;color:var(--muted);margin:0 0 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:14px;display:flex;flex-direction:column;gap:8px}
+.pic{height:150px;display:grid;place-items:center}
+.pic img{max-width:85%;max-height:140px;object-fit:contain}
+.pic svg{width:60px;height:60px}
+.badge{align-self:flex-start;font-size:12px;font-weight:700;color:var(--good);background:var(--good-bg);border-radius:999px;padding:4px 10px}
 .cat{font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
-.card h3{margin:2px 0 0;font-size:17px;line-height:1.2}
+.card h3{margin:0;font-family:Inter,sans-serif;font-size:15px;font-weight:600;line-height:1.35}
 .spec{color:var(--muted);font-size:13px;line-height:1.4}
-.price{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
-.price .ours{font-family:"JetBrains Mono",monospace;font-weight:700;font-size:28px}
-.price .lbl{font-size:12px;color:var(--muted)}
+.price{font-family:"Space Grotesk",Inter,sans-serif;font-weight:700;font-size:24px}
 .cmp{display:flex;flex-direction:column;gap:4px;background:var(--soft);border-radius:12px;padding:8px 10px}
 .cmp a{display:flex;justify-content:space-between;align-items:center;font-size:13px;text-decoration:none;color:var(--muted)}
 .cmp a:hover{color:var(--ink)}
 .cmp .dot{width:8px;height:8px;border-radius:50%;display:inline-block;margin-right:6px}
-.cmp s{font-family:"JetBrains Mono",monospace}
-.catn{font-size:13px;color:var(--muted);text-align:center}
-.add{font:inherit;font-weight:600;background:var(--accent);color:var(--accent-ink);border:0;border-radius:12px;padding:11px;cursor:pointer;margin-top:auto}
-.add.in{background:var(--ink)}
+.catn{font-size:13px;color:var(--muted)}
+.add{font:inherit;font-weight:700;font-size:14px;background:var(--navy);color:#fff;border:0;border-radius:999px;padding:11px;cursor:pointer;margin-top:auto}
+.add.in{background:var(--wa)}
+.more{display:block;margin:18px auto 0;font:inherit;font-weight:700;font-size:15px;background:#fff;color:var(--ink);border:1px solid var(--line2);border-radius:999px;padding:12px 22px;cursor:pointer}
 .empty{color:var(--muted);text-align:center;padding:40px}
-.note{margin-top:22px;color:var(--muted);font-size:13px;line-height:1.6;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.step{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px}
+.step .n{font-family:"Space Grotesk",Inter,sans-serif;font-weight:700;font-size:28px;color:var(--link)}
+.step b{display:block;font-size:17px;margin-top:4px}
+.step span{display:block;font-size:14px;color:var(--muted);margin-top:4px;line-height:1.5}
+footer{background:var(--deep);color:#d4e3f5;margin-top:56px}
+footer .in{padding-top:40px;padding-bottom:110px;display:flex;flex-wrap:wrap;gap:32px;justify-content:space-between}
+footer .col{flex:1 1 260px;font-size:14px;line-height:1.7}
+footer .col b{color:#fff;font-size:16px}
+footer a{color:#7fdcff}
+footer .stamp{color:#a9bfd9;font-size:13px}
+/* barra fija en celular */
+.mbar{display:none}
+@media (max-width:860px){.mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:16;background:#fff;border-top:1px solid var(--line);padding:10px 14px;gap:10px}.mbar a,.mbar button{flex:1;font:inherit;font-weight:700;font-size:15px;border-radius:999px;padding:13px;text-align:center;text-decoration:none;border:0;cursor:pointer}.mbar a{background:var(--wa);color:#fff}.mbar button{background:var(--navy);color:#fff}}
 /* carrito */
-.drawer{position:fixed;inset:0;background:rgba(10,12,17,.45);display:flex;justify-content:flex-end;z-index:20}
-.panel{background:var(--card);width:min(420px,100%);height:100%;display:flex;flex-direction:column;padding:18px}
+.drawer{position:fixed;inset:0;background:rgba(7,21,46,.5);display:flex;justify-content:flex-end;z-index:20}
+.panel{background:#fff;width:min(420px,100%);height:100%;display:flex;flex-direction:column;padding:18px}
 .panel h2{margin:0 0 12px;font-size:20px;display:flex;justify-content:space-between;align-items:center}
-.x{font:inherit;background:none;border:0;font-size:22px;cursor:pointer;color:var(--muted)}
+.x{font:inherit;background:none;border:0;font-size:26px;cursor:pointer;color:var(--muted);width:44px;height:44px}
 .items{flex:1;overflow:auto;display:flex;flex-direction:column;gap:10px}
 .it{display:grid;grid-template-columns:52px 1fr auto;gap:10px;align-items:center;border-bottom:1px solid var(--line);padding-bottom:10px}
 .it .th{width:52px;height:52px;border-radius:10px;border:1px solid var(--soft);display:grid;place-items:center;overflow:hidden}
 .it .th img{max-width:90%;max-height:90%}
+.it .th svg{width:28px;height:28px}
 .it .nm{font-size:14px;font-weight:500}
-.it .pp{font-size:12px;color:var(--muted);font-family:"JetBrains Mono",monospace}
+.it .pp{font-size:12px;color:var(--muted)}
 .qty{display:flex;align-items:center;gap:6px}
-.qty button{font:inherit;width:28px;height:28px;border-radius:8px;border:1px solid var(--line);background:#fff;cursor:pointer}
+.qty button{font:inherit;width:32px;height:32px;border-radius:8px;border:1px solid var(--line2);background:#fff;cursor:pointer}
 .tot{border-top:1px solid var(--line);padding-top:12px;display:flex;flex-direction:column;gap:6px}
 .tot .row{display:flex;justify-content:space-between;font-size:14px;color:var(--muted)}
 .tot .row.big{color:var(--ink);font-weight:700;font-size:18px}
 .tot .row.good{color:var(--good);font-weight:600}
-.send{font:inherit;font-weight:700;border:0;border-radius:12px;padding:13px;cursor:pointer;background:#25d366;color:#08331a;text-align:center;text-decoration:none;display:block}
-.send.alt{background:var(--ink);color:#fff}
-.shipin{width:100%;box-sizing:border-box;font:inherit;padding:11px 12px;border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--ink)}
+.send{font:inherit;font-weight:700;border:0;border-radius:999px;padding:13px;cursor:pointer;background:var(--wa);color:#fff;text-align:center;text-decoration:none;display:block}
+.send.alt{background:var(--navy);color:#fff}
+.shipin{width:100%;font:inherit;padding:11px 12px;border:1px solid var(--line2);border-radius:12px;background:#fff;color:var(--ink)}
 .shiplbl{font-size:13px;color:var(--muted);margin-top:4px}
-.instchk{display:flex;gap:10px;align-items:flex-start;font-size:14px;line-height:1.4;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:11px 12px;cursor:pointer}
+.instchk{display:flex;gap:10px;align-items:flex-start;font-size:14px;line-height:1.4;background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:11px 12px;cursor:pointer}
 .instchk input{width:18px;height:18px;margin-top:1px;flex:none}
 .instchk small{display:block;color:var(--muted);font-size:12px}
-.svc{margin-top:34px}
-.svc h2{font-size:24px;margin:0 0 4px}
-.svc .sub{color:var(--muted);margin:0 0 16px;font-size:15px}
-.svcgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
-.sv{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:8px}
-.sv .ic{font-size:26px;line-height:1}
-.sv b{font-size:16px}
-.sv ul{margin:0;padding-left:18px;color:var(--muted);font-size:14px;line-height:1.5}
-.sv a{margin-top:auto;align-self:flex-start;background:#25d366;color:#fff;text-decoration:none;font-weight:700;font-size:14px;border-radius:999px;padding:8px 14px}
-.svfoot{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin-top:14px;color:var(--muted);font-size:14px}
-.svfoot a{color:var(--ink);font-weight:700}
-a.inst{color:inherit;text-decoration:none}
-.inst{display:inline-block;margin-top:12px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:8px 14px;font-size:14px;font-weight:600}
-.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 16px;border-radius:999px;font-size:14px;z-index:30}
+.toast{position:fixed;left:50%;bottom:84px;transform:translateX(-50%);background:var(--deep);color:#fff;padding:10px 16px;border-radius:999px;font-size:14px;z-index:30}
 .err{background:#fff0f2;border:1px solid #f3c2cb;border-radius:14px;padding:14px;color:#9b1c33}
 </style>
 </head>
 <body>
-<div class="wrap">
-  <header class="top">
-    <div class="brand"><i>★</i><span id="storeName">Ofertas en seguridad y redes</span></div>
+<header class="top">
+  <div class="in">
+    <a class="brand" href="#inicio" id="brand"><span id="storeName">IT Integraciones Tecnológicas</span></a>
+    <nav class="nav" aria-label="Secciones">
+      <a href="#servicios">Servicios</a>
+      <a href="#paquetes">Paquetes con instalación</a>
+      <a href="#tienda">Tienda de equipo</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
     <button class="cartbtn" id="openCart">Mi pedido <b id="cartCount">0</b></button>
-  </header>
-
-  <section class="hero">
-    <div>
-      <h1>Soporte especializado en <em>redes</em>, <em>telecomunicaciones</em> y <em>seguridad</em></h1>
-      <p>Ofrecemos equipo, instalación y soporte remoto: cámaras y control de acceso, enlaces inalámbricos, MikroTik, telefonía IP y monitoreo. En cada producto te mostramos lo que cuesta hoy en Mercado Libre y Amazon, para que compares tú mismo.</p>
-      <div class="stamp" id="stamp"></div>
-      <a class="inst" id="instBadge" href="#servicios">🔧 Instalación en Mérida y soporte remoto especializado →</a>
-      <a id="fullCat" href="catalogo.html" hidden style="display:inline-block;margin-top:14px;background:#fff;color:#15171c;border-radius:999px;padding:10px 16px;font-weight:700;text-decoration:none">Ver catálogo completo →</a>
-    </div>
-    <div class="pill">
-      <div><div class="k">Productos en oferta</div><div class="v" id="kN">0</div></div>
-      <div><div class="k">Ahorro promedio contra marketplaces</div><div class="v" id="kAvg">—</div></div>
-    </div>
-  </section>
-
-  <div class="bar">
-    <div class="chips" id="chips"></div>
-    <label class="search">🔎<input id="q" type="search" placeholder="Buscar producto o marca…"></label>
-    <select id="sort" aria-label="Ordenar">
-      <option value="cat">Por categoría</option>
-      <option value="save">Mayor ahorro</option>
-      <option value="low">Precio más bajo</option>
-      <option value="high">Precio más alto</option>
-    </select>
+    <a class="wabtn" id="waTop" href="#contacto" target="_blank" rel="noopener">WhatsApp</a>
   </div>
+</header>
 
-  <div class="grid" id="grid"></div>
+<section class="hero" id="inicio">
+  <div class="in">
+    <div class="txt">
+      <p class="eyebrow">Mérida, Yucatán · Soporte en todo México</p>
+      <h1>Soporte especializado en <em>redes</em>, <em>telecomunicaciones</em> y <em>seguridad</em></h1>
+      <p class="lead">Instalamos, configuramos y damos soporte a tus cámaras, redes, enlaces y telefonía. Y si solo necesitas el equipo, te lo vendemos a precio de distribuidor.</p>
+      <div class="ctas">
+        <a class="cta main" href="#servicios">Cotizar un servicio</a>
+        <a class="cta ghost" href="#tienda">Ver tienda de equipo</a>
+      </div>
+    </div>
+    <div class="facts">
+      <div class="fact"><b>Instalación en sitio</b><span id="zoneFact">Mérida y alrededores</span></div>
+      <div class="fact"><b>Soporte remoto</b><span>AnyDesk, TeamViewer o RustDesk</span></div>
+      <div class="fact"><b id="kN">Productos en línea</b><span id="kWin">Precios revisados a diario</span></div>
+    </div>
+  </div>
+</section>
 
-  <section class="svc" id="servicios">
-    <h2>Servicios y soporte remoto especializado</h2>
-    <p class="sub">Redes, telecomunicaciones y seguridad. Instalamos en Mérida y alrededores, y damos soporte remoto a todo México.</p>
+<main>
+  <section class="blk"><div class="in">
+    <h2>¿Qué necesitas?</h2>
+    <div class="doors" style="margin-top:14px">
+      <a class="door" href="#servicios">
+        <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#0a6f96" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg>
+        <span class="t">Contratar un servicio</span>
+        <span class="d">Configuración de MikroTik, enlaces, conmutadores, Zabbix y soporte remoto.</span>
+        <span class="go">Ver servicios →</span>
+      </a>
+      <a class="door hi" href="#paquetes">
+        <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#0a6f96" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="15" height="10" rx="2"/><path d="m17 10 5-3v10l-5-3"/></svg>
+        <span class="t">Equipo con instalación</span>
+        <span class="d">Kits de cámaras listos para tu casa o negocio. Tú eliges, nosotros lo dejamos funcionando.</span>
+        <span class="go">Ver paquetes →</span>
+      </a>
+      <a class="door" href="#tienda">
+        <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#0a6f96" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h2l2.4 11.2a2 2 0 0 0 2 1.6h8.2a2 2 0 0 0 2-1.5L21 8H6"/><circle cx="10" cy="20" r="1.3"/><circle cx="18" cy="20" r="1.3"/></svg>
+        <span class="t">Comprar solo el equipo</span>
+        <span class="d" id="doorShop">Hikvision, Ubiquiti, TP-Link, MikroTik, Grandstream y más.</span>
+        <span class="go">Ir a la tienda →</span>
+      </a>
+    </div>
+  </div></section>
+
+  <section class="blk" id="servicios"><div class="in">
+    <p class="kicker">Servicios</p>
+    <h2>Soporte remoto especializado e instalación</h2>
+    <p class="sub">Cada servicio se cotiza por WhatsApp según tu proyecto.</p>
     <div class="svcgrid" id="svcGrid"></div>
     <div class="svfoot"><span>Soporte remoto por AnyDesk, TeamViewer o RustDesk.</span><a href="img/servicios.jpg" target="_blank" rel="noopener">Ver folleto de servicios</a></div>
-  </section>
+  </div></section>
 
-  <div class="note" id="note">Precios en pesos mexicanos con IVA incluido. Los precios de Mercado Libre y Amazon son los más bajos que encontramos en la fecha indicada y pueden cambiar. Existencias sujetas a confirmación.</div>
-</div>
+  <section class="blk" id="paquetes"><div class="in">
+    <p class="kicker">Paquetes con instalación</p>
+    <h2>Cámaras listas para tu casa o negocio</h2>
+    <p class="sub" id="kitSub">Precio del equipo a la vista. La instalación se cotiza según el lugar.</p>
+    <div class="kits" id="kits"></div>
+  </div></section>
+
+  <section class="blk" id="tienda"><div class="in">
+    <p class="kicker">Tienda de equipo</p>
+    <h2>Compra el equipo a precio de distribuidor</h2>
+    <p class="sub">En los productos marcados en verde te mostramos lo que cuestan hoy en Mercado Libre y Amazon, para que compares.</p>
+    <div class="shop">
+      <aside class="side">
+        <div class="h">Departamentos</div>
+        <div class="depts" id="depts"></div>
+        <label for="q">Buscar</label>
+        <input id="q" type="search" placeholder="Modelo o marca…">
+        <label for="sort">Ordenar</label>
+        <select id="sort">
+          <option value="cat">Por categoría</option>
+          <option value="save">Mayor ahorro</option>
+          <option value="low">Precio más bajo</option>
+          <option value="high">Precio más alto</option>
+        </select>
+      </aside>
+      <div class="shopmain">
+        <div class="chips" id="chips"></div>
+        <p class="count" id="count"></p>
+        <div class="grid" id="grid"></div>
+        <button class="more" id="more" hidden>Ver más productos</button>
+      </div>
+    </div>
+  </div></section>
+
+  <section class="blk"><div class="in">
+    <h2>Así trabajamos</h2>
+    <div class="steps" style="margin-top:14px">
+      <div class="step"><div class="n">1</div><b>Nos escribes por WhatsApp</b><span>Con tu pedido del carrito o con lo que necesitas resolver.</span></div>
+      <div class="step"><div class="n">2</div><b>Te cotizamos</b><span>Equipo, envío o instalación, con el precio claro antes de empezar.</span></div>
+      <div class="step"><div class="n">3</div><b>Lo dejamos funcionando</b><span>Instalación en sitio o configuración remota, y soporte después.</span></div>
+    </div>
+  </div></section>
+</main>
+
+<footer id="contacto">
+  <div class="in">
+    <div class="col"><b id="footName">IT Integraciones Tecnológicas</b><br>Redes, telecomunicaciones y seguridad.<br>Mérida, Yucatán · Soporte remoto a todo México.</div>
+    <div class="col"><b>Contacto</b><br><span id="footWa">WhatsApp</span><br>Envíos: <span id="footShip">se cotizan por WhatsApp</span><br><a id="fullCat" href="catalogo.html" hidden>Ver catálogo completo →</a></div>
+    <div class="col"><span id="note">Precios en pesos mexicanos con IVA incluido. Los precios de Mercado Libre y Amazon son los más bajos que encontramos en la fecha indicada y pueden cambiar. Existencias sujetas a confirmación.</span><br><span class="stamp" id="stamp"></span></div>
+  </div>
+</footer>
+
+<div class="mbar"><a id="waBar" href="#contacto" target="_blank" rel="noopener">WhatsApp</a><button id="openCart2">Mi pedido · <span id="cartCount2">0</span></button></div>
 
 <div class="drawer" id="drawer" hidden>
   <div class="panel" role="dialog" aria-label="Mi pedido">
@@ -158,106 +287,159 @@ a.inst{color:inherit;text-decoration:none}
 <div class="toast" id="toast" hidden></div>
 
 <script>
-const CATS = {cam:'Cámaras', acc:'Control de acceso', ptp:'Enlaces punto a punto', router:'Routers y módems', mk:'MikroTik', net:'Redes y hogar', nvr:'Grabadores NVR', kit:'Kits de cámaras', hdd:'Discos duros', solar:'Cámaras solares', lockcode:'Cerraduras con código', lockelec:'Cerraduras eléctricas', mag:'Chapas magnéticas y electroimanes', dvr:'Grabadores DVR', utp:'Cable UTP', antena:'Antenas', radio:'Radios', switch:'Switches', tel:'Telefonía IP y conmutadores', tech:'Tecnología'};
-// Orden de la página: cámaras y videovigilancia, luego redes, luego lo demás
-const ORDER=['cam','kit','solar','dvr','nvr','hdd','switch','router','net','mk','ptp','antena','utp','tel','acc','lockelec','lockcode','mag','radio','tech'];
-const rank=c=>{const i=ORDER.indexOf(c);return i<0?99:i;};
+const CATS = {cam:'Cámaras', acc:'Control de acceso', ptp:'Enlaces punto a punto', router:'Routers y módems', mk:'MikroTik', net:'Redes y hogar', nvr:'Grabadores NVR', kit:'Kits de cámaras', hdd:'Discos duros', solar:'Cámaras solares', lockcode:'Cerraduras con código', lockelec:'Cerraduras eléctricas', mag:'Chapas magnéticas', dvr:'Grabadores DVR', utp:'Cable UTP', antena:'Antenas', radio:'Radios', switch:'Switches', tel:'Telefonía IP y conmutadores', tech:'Tecnología'};
+// Departamentos de la tienda (en este orden)
+const DEPTS = [
+  ['video','Videovigilancia',['cam','kit','solar','dvr','nvr','hdd']],
+  ['redes','Redes e internet',['switch','router','net','mk','utp']],
+  ['enlaces','Enlaces inalámbricos',['ptp','antena']],
+  ['acceso','Control de acceso',['acc','lockelec','lockcode','mag']],
+  ['tel','Telefonía IP',['tel']],
+  ['otros','Otros',['tech','radio']]
+];
+const ORDER = DEPTS.flatMap(d=>d[2]);
+const rank = c => { const i=ORDER.indexOf(c); return i<0?99:i; };
+const deptOf = c => (DEPTS.find(d=>d[2].includes(c))||DEPTS[DEPTS.length-1])[0];
 const MK = {ml:{n:'Mercado Libre',c:'var(--ml)'}, amz:{n:'Amazon',c:'var(--amz)'}};
-const ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="#e63956" stroke-width="1.6" stroke-linecap="round"><rect x="4" y="5" width="16" height="14" rx="3"/><path d="M8 10h8M8 14h5"/></svg>';
+const ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="#0a6f96" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><rect x="4" y="5" width="16" height="14" rx="3"/><path d="M8 10h8M8 14h5"/></svg>';
+const PAGE = 24;
 const $ = id => document.getElementById(id);
+const esc = s => String(s==null?'':s).replace(/[&<>"]/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const money = n => '$' + n.toLocaleString('es-MX',{minimumFractionDigits:n%1?2:0, maximumFractionDigits:2});
-let DATA=null, P=[], state={cat:'all', q:'', sort:'cat'};
+let DATA=null, P=[], state={dept:'all', cat:'all', q:'', sort:'cat', shown:PAGE};
 let cart = (()=>{ try{ return JSON.parse(localStorage.getItem('cart')||'{}'); }catch(e){ return {}; } })();
 const saveCart = () => { try{ localStorage.setItem('cart', JSON.stringify(cart)); }catch(e){} };
+const waNum = () => (DATA.store.whatsapp||'').replace(/\D/g,'');
+const waLink = t => `https://wa.me/${waNum()}?text=${encodeURIComponent(t)}`;
+const hello = () => 'Hola' + (DATA.store.name ? ' ' + DATA.store.name : '') + ', ';
 
 function lowest(p){ const v=Object.values(p.market||{}).map(o=>o.p); return v.length?Math.min(...v):0; }
 const ratio = p => p.catalog||!lowest(p) ? -1 : p.save/lowest(p);
+function addBtn(p, cls){
+  const n = cart[p.id]||0;
+  return `<button class="add ${cls||''} ${n?'in':''}" data-id="${esc(p.id)}">${n?`✓ En tu pedido (${n}) · agregar otro`:'Agregar al pedido'}</button>`;
+}
 function card(p){
-  const inCart = cart[p.id] > 0;
-  const cmp = p.catalog ? '<div class="cmp catn">Precio especial de catálogo · consulta existencias</div>' : Object.entries(p.market).map(([s,o])=>`<a href="${o.u}" target="_blank" rel="noopener"><span><span class="dot" style="background:${MK[s].c}"></span>En ${MK[s].n}</span><s>${money(o.p)}</s></a>`).join('');
+  const cmp = p.catalog ? '<div class="catn">Precio especial de catálogo · consulta existencias</div>'
+    : `<div class="cmp">${Object.entries(p.market).map(([s,o])=>`<a href="${esc(o.u)}" target="_blank" rel="noopener"><span><span class="dot" style="background:${MK[s].c}"></span>En ${MK[s].n}</span><s>${money(o.p)}</s></a>`).join('')}</div>`;
   return `<article class="card">
-    <div class="pic">${p.img?`<img src="${p.img}" alt="${p.name}" loading="lazy">`:ICON}</div>
-    ${p.catalog?'':`<span class="save">Ahorras ${money(Math.round(p.save))}</span>`}
-    <div><div class="cat">${CATS[p.cat]||''}</div><h3>${p.name}</h3></div>
-    <div class="spec">${p.spec}</div>
-    <div class="price"><span class="ours">${money(p.price)}</span><span class="lbl">nuestro precio</span></div>
-    ${p.catalog?cmp:`<div class="cmp">${cmp}</div>`}
-    <button class="add ${inCart?'in':''}" data-id="${p.id}">${inCart?`✓ En tu pedido (${cart[p.id]}) · agregar`:'Agregar al pedido'}</button>
+    <div class="pic">${p.img?`<img src="${esc(p.img)}" alt="${esc(p.name)}" loading="lazy">`:ICON}</div>
+    ${p.catalog?'':`<span class="badge">Ahorras ${money(Math.round(p.save))} vs. ML y Amazon</span>`}
+    <div class="cat">${esc(CATS[p.cat]||'')}</div>
+    <h3>${esc(p.name)}</h3>
+    <div class="spec">${esc(p.spec)}</div>
+    <div class="price">${money(p.price)}</div>
+    ${cmp}
+    ${addBtn(p)}
   </article>`;
 }
-function render(){
+function filtered(){
   const q=state.q.trim().toLowerCase();
-  let list=P.filter(p=>state.cat==='all'||p.cat===state.cat).filter(p=>!q||(p.name+' '+p.spec+' '+(CATS[p.cat]||'')).toLowerCase().includes(q));
-  const by={cat:(a,b)=>rank(a.cat)-rank(b.cat)||ratio(b)-ratio(a)||a.price-b.price, save:(a,b)=>ratio(b)-ratio(a), low:(a,b)=>a.price-b.price, high:(a,b)=>b.price-a.price};
+  return P.filter(p=>state.dept==='all'||deptOf(p.cat)===state.dept)
+    .filter(p=>state.cat==='all'||p.cat===state.cat)
+    .filter(p=>!q||(p.name+' '+p.spec+' '+(CATS[p.cat]||'')).toLowerCase().includes(q));
+}
+function renderChips(){
+  const pool = P.filter(p=>state.dept==='all'||deptOf(p.cat)===state.dept);
+  const cats=[...new Set(pool.map(p=>p.cat))].sort((a,b)=>rank(a)-rank(b));
+  $('chips').innerHTML=[['all','Todo'],...cats.map(c=>[c,CATS[c]||c])].map(([k,v])=>`<button class="chip" data-cat="${k}" aria-pressed="${k===state.cat}">${esc(v)}</button>`).join('');
+}
+function renderDepts(){
+  const n = id => id==='all' ? P.length : P.filter(p=>deptOf(p.cat)===id).length;
+  const list=[['all','Todos']].concat(DEPTS.map(d=>[d[0],d[1]])).filter(([id])=>n(id)>0);
+  $('depts').innerHTML=list.map(([id,name])=>`<button class="dept" data-dept="${id}" aria-pressed="${id===state.dept}">${name}<span>${n(id)}</span></button>`).join('');
+}
+function render(){
+  let list=filtered();
+  const by={cat:(a,b)=>rank(a.cat)-rank(b.cat)||ratio(b)-ratio(a)||a.price-b.price, save:(a,b)=>ratio(b)-ratio(a)||a.price-b.price, low:(a,b)=>a.price-b.price, high:(a,b)=>b.price-a.price};
   list.sort(by[state.sort]);
-  $('grid').innerHTML = list.length ? list.map(card).join('') : '<div class="empty">No encontramos productos con esa búsqueda.</div>';
+  $('count').textContent = list.length===1 ? '1 producto' : `${list.length} productos`;
+  $('grid').innerHTML = list.length ? list.slice(0,state.shown).map(card).join('') : '<div class="empty">No encontramos productos con esa búsqueda. Escríbenos por WhatsApp y te lo conseguimos.</div>';
+  $('more').hidden = list.length <= state.shown;
+  renderKits();
   renderCart();
+}
+function renderKits(){
+  const kits = P.filter(p=>p.cat==='kit').sort((a,b)=>a.price-b.price);
+  $('paquetes').hidden = !kits.length;
+  $('kits').innerHTML = kits.map(p=>`<div class="kit"><div class="ph">${p.img?`<img src="${esc(p.img)}" alt="${esc(p.name)}" loading="lazy">`:ICON}</div>
+    <div class="bd"><span class="nm">${esc(p.name)}</span><span class="pr">${money(p.price)} <small>equipo</small></span><span class="ins">+ instalación por cotizar</span>${addBtn(p,'kitadd')}</div></div>`).join('');
 }
 function renderCart(){
   const ids=Object.keys(cart).filter(id=>cart[id]>0 && P.find(p=>p.id===id));
   const n=ids.reduce((s,id)=>s+cart[id],0);
-  $('cartCount').textContent=n;
+  $('cartCount').textContent=n; $('cartCount2').textContent=n;
   if (!ids.length){ $('items').innerHTML='<p class="empty">Tu pedido está vacío. Agrega productos para armar tu cotización.</p>'; $('tot').innerHTML=''; return; }
   let total=0, saved=0;
   $('items').innerHTML=ids.map(id=>{ const p=P.find(x=>x.id===id); total+=p.price*cart[id]; saved+=(p.save||0)*cart[id];
-    return `<div class="it"><div class="th">${p.img?`<img src="${p.img}" alt="">`:ICON}</div><div><div class="nm">${p.name}</div><div class="pp">${money(p.price)} c/u</div></div>
-      <div class="qty"><button data-q="${id}" data-d="-1" aria-label="Quitar uno">−</button><span>${cart[id]}</span><button data-q="${id}" data-d="1" aria-label="Agregar uno">+</button></div></div>`; }).join('');
-  const wa=(DATA.store.whatsapp||'').replace(/\D/g,'');
+    return `<div class="it"><div class="th">${p.img?`<img src="${esc(p.img)}" alt="">`:ICON}</div><div><div class="nm">${esc(p.name)}</div><div class="pp">${money(p.price)} c/u</div></div>
+      <div class="qty"><button data-q="${esc(id)}" data-d="-1" aria-label="Quitar uno">−</button><span>${cart[id]}</span><button data-q="${esc(id)}" data-d="1" aria-label="Agregar uno">+</button></div></div>`; }).join('');
+  const wa=waNum();
   const shipTxt=DATA.store.shipping||'Se cotiza por WhatsApp';
   let ship=''; try{ ship=localStorage.getItem('shipTo')||''; }catch(e){}
   let inst=false; try{ inst=localStorage.getItem('inst')==='1'; }catch(e){}
   const instZone=DATA.store.installZone||'Mérida y alrededores';
   const msg=orderText(ids,total,ship,inst);
   $('tot').innerHTML=`<div class="row big"><span>Subtotal</span><span>${money(+total.toFixed(2))}</span></div>
-    <div class="row"><span>Envío</span><span>${shipTxt}</span></div>
+    <div class="row"><span>Envío</span><span>${esc(shipTxt)}</span></div>
     ${saved>0?`<div class="row good"><span>Ahorras contra marketplaces</span><span>${money(Math.round(saved))}</span></div>`:''}
-    <label class="instchk"><input type="checkbox" id="inst" ${inst?'checked':''}><span>Quiero que me lo instalen<small>${instZone}. Te cotizamos la instalación por WhatsApp.</small></span></label>
+    <label class="instchk"><input type="checkbox" id="inst" ${inst?'checked':''}><span>Quiero que me lo instalen<small>${esc(instZone)}. Te cotizamos la instalación por WhatsApp.</small></span></label>
     <label class="shiplbl" for="shipTo">¿Dónde lo recibes? Ciudad o código postal</label>
-    <input class="shipin" id="shipTo" placeholder="Ej. Mérida, 97000" value="${ship.replace(/"/g,'&quot;')}">
-    ${wa?`<a class="send" id="waSend" href="https://wa.me/${wa}?text=${encodeURIComponent(msg)}" target="_blank" rel="noopener">Enviar pedido por WhatsApp</a>`:''}
+    <input class="shipin" id="shipTo" placeholder="Ej. Mérida, 97000" value="${esc(ship)}">
+    ${wa?`<a class="send" id="waSend" href="${waLink(msg)}" target="_blank" rel="noopener">Enviar pedido por WhatsApp</a>`:''}
     <button class="send ${wa?'alt':''}" id="copyOrder">${wa?'Copiar pedido':'Copiar pedido para enviarlo'}</button>
-    ${wa?`<div class="row" style="justify-content:center">WhatsApp: ${DATA.store.whatsapp}</div>`:''}`;
-  const upd=()=>{ if($('waSend')) $('waSend').href=`https://wa.me/${wa}?text=${encodeURIComponent(orderText(ids,total,$('shipTo').value,$('inst').checked))}`; };
+    ${wa?`<div class="row" style="justify-content:center">WhatsApp: ${esc(DATA.store.whatsapp)}</div>`:''}`;
+  const upd=()=>{ if($('waSend')) $('waSend').href=waLink(orderText(ids,total,$('shipTo').value,$('inst').checked)); };
   $('shipTo').oninput=e=>{ try{ localStorage.setItem('shipTo',e.target.value); }catch(_){} upd(); };
   $('inst').onchange=e=>{ try{ localStorage.setItem('inst',e.target.checked?'1':'0'); }catch(_){} upd(); };
-  $('copyOrder').onclick = async ()=>{ const msg=orderText(ids,total,$('shipTo').value,$('inst').checked); try{ await navigator.clipboard.writeText(msg); toast('Pedido copiado. Pégalo en tu mensaje.'); }catch(e){ toast('No se pudo copiar automáticamente.'); } };
+  $('copyOrder').onclick = async ()=>{ const m=orderText(ids,total,$('shipTo').value,$('inst').checked); try{ await navigator.clipboard.writeText(m); toast('Pedido copiado. Pégalo en tu mensaje.'); }catch(e){ toast('No se pudo copiar automáticamente.'); } };
 }
 function orderText(ids,total,ship,inst){
   const lines=ids.map(id=>{const p=P.find(x=>x.id===id); return `• ${cart[id]} x ${p.name} — ${money(p.price)} c/u`;});
-  return `Hola${DATA.store.name?' '+DATA.store.name:''}, quiero cotizar:\n${lines.join('\n')}\nSubtotal: ${money(+total.toFixed(2))}\n${inst?'Instalación: sí, quiero que me lo instalen (por cotizar)':'Envío: '+((ship||'').trim()?'a '+ship.trim()+' (por cotizar)':'por cotizar, te digo mi ciudad')}${inst&&(ship||'').trim()?'\nLugar: '+ship.trim():''}\n(Precios vistos el ${DATA.updatedLabel})`;
+  return `${hello()}quiero cotizar:\n${lines.join('\n')}\nSubtotal: ${money(+total.toFixed(2))}\n${inst?'Instalación: sí, quiero que me lo instalen (por cotizar)':'Envío: '+((ship||'').trim()?'a '+ship.trim()+' (por cotizar)':'por cotizar, te digo mi ciudad')}${inst&&(ship||'').trim()?'\nLugar: '+ship.trim():''}\n(Precios vistos el ${DATA.updatedLabel})`;
 }
 function toast(t){ const el=$('toast'); el.textContent=t; el.hidden=false; clearTimeout(el._t); el._t=setTimeout(()=>el.hidden=true,2200); }
 
 const SERVICES=[
-  ['📷','Instalación de cámaras y control de acceso',['Instalación en Mérida y alrededores','Cámaras, DVR/NVR, cerraduras y chapas','Dahua, Hikvision, HiLook, Ezviz']],
-  ['📞','Telefonía y networking Grandstream',['Teléfonos IP y conmutadores','Configuración de extensiones y líneas','Switches y redes de oficina']],
-  ['🛜','Soporte a MikroTik',['Venta de fichas por Hotspot','Balanceo de carga','Respaldo failover','VPN (OpenVPN)']],
-  ['☎️','Instalación de Issabel PBX',['Conmutador IP para tu empresa','Extensiones, troncales y menús de voz']],
-  ['📊','Instalaciones de Zabbix',['Monitoreo de red, enlaces y servidores','Alertas cuando algo se cae']],
-  ['🔐','Control de acceso y CCTV',['Dahua y Hikvision','Cámaras de seguridad','Control biométrico y de tarjetas']],
-  ['📡','Configuración de enlaces inalámbricos',['Ubiquiti, Cambium, Mimosa','LigoWave e Infinet','Punto a punto y punto a multipunto']]
+  ['Instalación de cámaras y control de acceso',['Instalación en Mérida y alrededores','Cámaras, DVR/NVR, cerraduras y chapas','Dahua, Hikvision, HiLook y Ezviz']],
+  ['Soporte a MikroTik',['Venta de fichas por Hotspot','Balanceo de carga y respaldo failover','VPN (OpenVPN)']],
+  ['Configuración de enlaces inalámbricos',['Ubiquiti, Cambium y Mimosa','LigoWave e Infinet','Punto a punto y punto a multipunto']],
+  ['Telefonía y networking Grandstream',['Teléfonos IP y conmutadores','Extensiones y líneas','Switches y redes de oficina']],
+  ['Instalación de Issabel PBX',['Conmutador IP para tu empresa','Extensiones, troncales y menús de voz']],
+  ['Monitoreo con Zabbix',['Red, enlaces y servidores','Alertas cuando algo se cae']]
 ];
 function renderServices(){
-  const wa=(DATA.store.whatsapp||'').replace(/\D/g,'');
-  $('svcGrid').innerHTML=SERVICES.map(([ic,t,l])=>`<div class="sv"><div class="ic">${ic}</div><b>${t}</b><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul>${wa?`<a href="https://wa.me/${wa}?text=${encodeURIComponent('Hola'+(DATA.store.name?' '+DATA.store.name:'')+', me interesa: '+t)}" target="_blank" rel="noopener">Cotizar por WhatsApp</a>`:''}</div>`).join('');
+  const wa=waNum();
+  $('svcGrid').innerHTML=SERVICES.map(([t,l])=>`<div class="sv"><b>${t}</b><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul>${wa?`<a href="${waLink(hello()+'me interesa: '+t)}" target="_blank" rel="noopener">Cotizar por WhatsApp →</a>`:''}</div>`).join('');
 }
+function addToCart(id){ cart[id]=(cart[id]||0)+1; saveCart(); render(); toast('Agregado a tu pedido'); }
 function boot(){
-  if (DATA.store.name){ $('storeName').textContent=DATA.store.name; document.title=DATA.store.name+' — Soporte especializado en redes y seguridad'; }
-  if (DATA.store.logo){ const b=document.querySelector('.brand'); b.innerHTML=`<img class="logo" src="${DATA.store.logo}" alt="${DATA.store.name||'Logo'}">`; }
-  renderServices();
-  if (DATA.store.note) $('note').textContent=DATA.store.note+' '+$('note').textContent;
-  $('stamp').textContent='Precios comparados el '+DATA.updatedLabel;
-  $('kN').textContent=P.length;
-  const C=P.filter(p=>!p.catalog); const avg=C.length?C.reduce((s,p)=>s+p.save/lowest(p),0)/C.length:0;
-  $('kAvg').textContent=Math.round(avg*100)+'%';
-  const cats=[...new Set(P.map(p=>p.cat))].sort((a,b)=>rank(a)-rank(b));
-  $('chips').innerHTML=[['all','Todo'],...cats.map(c=>[c,CATS[c]])].map(([k,v])=>`<button class="chip" data-cat="${k}" aria-pressed="${k==='all'}">${v}</button>`).join('');
-  $('chips').onclick=e=>{const b=e.target.closest('.chip'); if(!b) return; state.cat=b.dataset.cat; document.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',c===b)); render();};
-  $('q').oninput=e=>{state.q=e.target.value; render();};
+  const st=DATA.store||{};
+  if (st.name){ $('storeName').textContent=st.name; $('footName').textContent=st.name; document.title=st.name+' — Soporte especializado en redes, telecomunicaciones y seguridad'; }
+  if (st.logo){ $('brand').innerHTML=`<img src="${esc(st.logo)}" alt="${esc(st.name||'Inicio')}">`; }
+  const wa=waNum();
+  const general = wa ? waLink(hello()+'quiero información.') : '#contacto';
+  ['waTop','waBar'].forEach(id=>{ $(id).href=general; if(!wa) $(id).hidden=true; });
+  $('footWa').textContent = st.whatsapp ? 'WhatsApp: '+st.whatsapp : '';
+  if (st.shipping) $('footShip').textContent = st.shipping.charAt(0).toLowerCase()+st.shipping.slice(1);
+  if (st.installZone){ $('zoneFact').textContent=st.installZone; $('kitSub').textContent='Precio del equipo a la vista. La instalación se cotiza según el lugar ('+st.installZone+').'; }
+  else $('kitSub').textContent='Precio del equipo a la vista. La instalación se cotiza según el lugar (Mérida y alrededores).';
+  if (st.note) $('note').textContent=st.note+' '+$('note').textContent;
+  $('stamp').textContent='Precios revisados el '+DATA.updatedLabel+'.';
+  const wins=P.filter(p=>!p.catalog).length;
+  $('kN').textContent=`${P.length} productos en línea`;
+  $('kWin').textContent= wins ? `${wins} más baratos que en Mercado Libre y Amazon` : 'Precios revisados a diario';
+  $('doorShop').textContent=`${P.length} productos de Hikvision, Ubiquiti, TP-Link, MikroTik, Grandstream y más.`;
+  renderServices(); renderDepts(); renderChips();
+  $('depts').onclick=e=>{const b=e.target.closest('.dept'); if(!b) return; state.dept=b.dataset.dept; state.cat='all'; state.shown=PAGE; renderDepts(); renderChips(); render();};
+  $('chips').onclick=e=>{const b=e.target.closest('.chip'); if(!b) return; state.cat=b.dataset.cat; state.shown=PAGE; renderChips(); render();};
+  $('q').oninput=e=>{state.q=e.target.value; state.shown=PAGE; render();};
   $('sort').onchange=e=>{state.sort=e.target.value; render();};
-  $('grid').onclick=e=>{const b=e.target.closest('.add'); if(!b) return; cart[b.dataset.id]=(cart[b.dataset.id]||0)+1; saveCart(); render(); toast('Agregado a tu pedido');};
+  $('more').onclick=()=>{ state.shown+=PAGE; render(); };
+  document.body.addEventListener('click', e=>{ const b=e.target.closest('.add'); if(b) addToCart(b.dataset.id); });
   $('items').onclick=e=>{const b=e.target.closest('[data-q]'); if(!b) return; const id=b.dataset.q; cart[id]=Math.max(0,(cart[id]||0)+(+b.dataset.d)); saveCart(); render();};
-  $('openCart').onclick=()=>{$('drawer').hidden=false;};
+  const open=()=>{$('drawer').hidden=false;};
+  $('openCart').onclick=open; $('openCart2').onclick=open;
   $('closeCart').onclick=()=>{$('drawer').hidden=true;};
   $('drawer').onclick=e=>{ if(e.target.id==='drawer') $('drawer').hidden=true; };
   render();
@@ -266,6 +448,7 @@ fetch('catalogo/index.json').then(r=>r.ok?r.json():null).then(d=>{ if(d&&d.total
 fetch('client.json?v='+Date.now()).then(r=>{if(!r.ok) throw new Error(r.status); return r.json();})
   .then(d=>{DATA=d; P=d.products; boot();})
   .catch(e=>{$('grid').innerHTML=`<div class="err">No se pudieron cargar los precios (${e.message}). Recarga la página.</div>`;});
+
 </script>
 </body>
 </html>
