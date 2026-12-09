@@ -10,6 +10,30 @@
  },
  "products": [
   {
+   "id": "c200",
+   "cat": "cam",
+   "icon": "cam",
+   "name": "TP-Link Tapo C200",
+   "spec": "Cámara Wi-Fi interior 1080p, giro 360°, visión nocturna, audio bidireccional",
+   "img": "img/c200.webp",
+   "price": 619,
+   "market": {},
+   "save": 0,
+   "catalog": true
+  },
+  {
+   "id": "c310",
+   "cat": "cam",
+   "icon": "cam",
+   "name": "TP-Link Tapo C310",
+   "spec": "Cámara Wi-Fi exterior 3 MP, IP66, visión nocturna a color, alarma de luz y sonido",
+   "img": "img/c310.webp",
+   "price": 829,
+   "market": {},
+   "save": 0,
+   "catalog": true
+  },
+  {
    "id": "ranger",
    "cat": "cam",
    "icon": "cam",
@@ -46,6 +70,18 @@
    "save": 413
   },
   {
+   "id": "k40",
+   "cat": "acc",
+   "icon": "finger",
+   "name": "ZKTeco K40",
+   "spec": "Checador biométrico de huella, TCP/IP y USB, 1,000 huellas",
+   "img": null,
+   "price": 1779,
+   "market": {},
+   "save": 0,
+   "catalog": true
+  },
+  {
    "id": "mb10",
    "cat": "acc",
    "icon": "face",
@@ -60,6 +96,66 @@
     }
    },
    "save": 731
+  },
+  {
+   "id": "p100",
+   "cat": "net",
+   "icon": "plug",
+   "name": "TP-Link Tapo P100 (2 piezas)",
+   "spec": "Mini enchufe inteligente Wi-Fi, horarios y control desde el celular",
+   "img": "img/p100.webp",
+   "price": 579,
+   "market": {},
+   "save": 0,
+   "catalog": true
+  },
+  {
+   "id": "decox20",
+   "cat": "net",
+   "icon": "wifi",
+   "name": "TP-Link Deco X20 (3 piezas)",
+   "spec": "Sistema Wi-Fi 6 mesh AX1800 para toda la casa",
+   "img": "img/decox20.webp",
+   "price": 4459,
+   "market": {},
+   "save": 0,
+   "catalog": true
+  },
+  {
+   "id": "lbe",
+   "cat": "ptp",
+   "icon": "antenna",
+   "name": "Ubiquiti LiteBeam 5AC Gen2",
+   "spec": "Antena/radio airMAX AC 5 GHz, 23 dBi, hasta 450 Mbps, para enlaces punto a punto",
+   "img": "img/lbe.jpg",
+   "price": 1839,
+   "market": {},
+   "save": 0,
+   "catalog": true
+  },
+  {
+   "id": "loco",
+   "cat": "ptp",
+   "icon": "antenna",
+   "name": "Ubiquiti NanoStation 5AC Loco",
+   "spec": "Radio airMAX AC 5 GHz con antena de 13 dBi, ideal para enlaces cortos",
+   "img": "img/loco.jpg",
+   "price": 1399,
+   "market": {},
+   "save": 0,
+   "catalog": true
+  },
+  {
+   "id": "pbe",
+   "cat": "ptp",
+   "icon": "antenna",
+   "name": "Ubiquiti PowerBeam 5AC Gen2",
+   "spec": "Radio airMAX AC 5 GHz con plato de 25 dBi para enlaces de larga distancia",
+   "img": "img/pbe.jpg",
+   "price": 3519,
+   "market": {},
+   "save": 0,
+   "catalog": true
   },
   {
    "id": "cpe510",
@@ -102,6 +198,54 @@
    "save": 95
   },
   {
+   "id": "c6",
+   "cat": "router",
+   "icon": "router",
+   "name": "TP-Link Archer C6",
+   "spec": "Router Wi-Fi 5 AC1200 doble banda, puertos Gigabit, MU-MIMO",
+   "img": "img/c6.jpg",
+   "price": 759,
+   "market": {},
+   "save": 0,
+   "catalog": true
+  },
+  {
+   "id": "ax23",
+   "cat": "router",
+   "icon": "router",
+   "name": "TP-Link Archer AX23",
+   "spec": "Router Wi-Fi 6 AX1800 doble banda, 4 antenas",
+   "img": "img/ax23.jpg",
+   "price": 1239,
+   "market": {},
+   "save": 0,
+   "catalog": true
+  },
+  {
+   "id": "ax53",
+   "cat": "router",
+   "icon": "router",
+   "name": "TP-Link Archer AX53",
+   "spec": "Router Wi-Fi 6 AX3000 doble banda, puertos Gigabit",
+   "img": "img/ax53.jpg",
+   "price": 1219,
+   "market": {},
+   "save": 0,
+   "catalog": true
+  },
+  {
+   "id": "hapax2",
+   "cat": "mk",
+   "icon": "router",
+   "name": "MikroTik hAP ax²",
+   "spec": "Router Wi-Fi 6 doble banda, 5 puertos Gigabit, PoE-out, RouterOS v7",
+   "img": "img/hapax2.jpg",
+   "price": 2889,
+   "market": {},
+   "save": 0,
+   "catalog": true
+  },
+  {
    "id": "hapaxlite",
    "cat": "mk",
    "icon": "router",
@@ -120,6 +264,42 @@
     }
    },
    "save": 246.8
+  },
+  {
+   "id": "hapaclite",
+   "cat": "mk",
+   "icon": "router",
+   "name": "MikroTik hAP ac lite",
+   "spec": "Router doble banda AC, 5 puertos Fast Ethernet (RB952Ui-5ac2nD)",
+   "img": "img/hapaclite.jpg",
+   "price": 1559,
+   "market": {},
+   "save": 0,
+   "catalog": true
+  },
+  {
+   "id": "hex",
+   "cat": "mk",
+   "icon": "router",
+   "name": "MikroTik hEX (RB750Gr3)",
+   "spec": "Router cableado de 5 puertos Gigabit, USB, RouterOS",
+   "img": "img/hex.jpg",
+   "price": 1969,
+   "market": {},
+   "save": 0,
+   "catalog": true
+  },
+  {
+   "id": "nvr4",
+   "cat": "nvr",
+   "icon": "nvr",
+   "name": "Hikvision NVR 4 canales PoE",
+   "spec": "DS-7104NI-Q1/4P(D): grabador IP 4 MP, 4 puertos PoE, 1 bahía de disco",
+   "img": "img/nvr4.jpg",
+   "price": 2269,
+   "market": {},
+   "save": 0,
+   "catalog": true
   },
   {
    "id": "nvr8",
@@ -180,6 +360,114 @@
     }
    },
    "save": 300
+  },
+  {
+   "id": "wd1",
+   "cat": "hdd",
+   "icon": "hdd",
+   "name": "Disco WD Purple 1 TB",
+   "spec": "WD11PURZ: disco de 3.5\" para videovigilancia 24/7, SATA",
+   "img": "img/wd1.jpg",
+   "price": 3669,
+   "market": {},
+   "save": 0,
+   "catalog": true
+  },
+  {
+   "id": "wd2",
+   "cat": "hdd",
+   "icon": "hdd",
+   "name": "Disco WD Purple 2 TB",
+   "spec": "WD23PURZ: disco de 3.5\" para videovigilancia 24/7, SATA",
+   "img": "img/wd2.jpg",
+   "price": 3859,
+   "market": {},
+   "save": 0,
+   "catalog": true
+  },
+  {
+   "id": "wd4",
+   "cat": "hdd",
+   "icon": "hdd",
+   "name": "Disco WD Purple 4 TB",
+   "spec": "WD44PURZ: disco de 3.5\" para videovigilancia 24/7, SATA",
+   "img": "img/wd4.jpg",
+   "price": 5049,
+   "market": {},
+   "save": 0,
+   "catalog": true
+  },
+  {
+   "id": "cb5",
+   "cat": "solar",
+   "icon": "sun",
+   "name": "Ezviz CB5 4K con panel solar",
+   "spec": "Cámara Wi-Fi 4K de batería con panel solar integrado, grabación 24/7",
+   "img": "img/cb5.jpg",
+   "price": 3159,
+   "market": {},
+   "save": 0,
+   "catalog": true
+  },
+  {
+   "id": "hiksolar",
+   "cat": "solar",
+   "icon": "sun",
+   "name": "Hikvision kit solar 4G 4 MP",
+   "spec": "DS-2CFSP4/4G/LA: cámara PT 4 MP con panel solar y batería, conexión 4G",
+   "img": "img/hiksolar.jpg",
+   "price": 3049,
+   "market": {},
+   "save": 0,
+   "catalog": true
+  },
+  {
+   "id": "c410kit",
+   "cat": "solar",
+   "icon": "sun",
+   "name": "TP-Link Tapo C410 KIT solar",
+   "spec": "Cámara 2K de batería + panel solar, exterior IP65, detección IA",
+   "img": "img/c410kit.jpg",
+   "price": 1559,
+   "market": {},
+   "save": 0,
+   "catalog": true
+  },
+  {
+   "id": "pcd265",
+   "cat": "lockcode",
+   "icon": "lock",
+   "name": "Phillips PCD-265 cerrojo digital",
+   "spec": "Cerrojo con teclado y llave, hasta 50 códigos de usuario",
+   "img": "img/pcd265.jpg",
+   "price": 1929,
+   "market": {},
+   "save": 0,
+   "catalog": true
+  },
+  {
+   "id": "ydd120",
+   "cat": "lockcode",
+   "icon": "lock",
+   "name": "Yale YDD120 cerrojo digital",
+   "spec": "Cerrojo con teclado táctil y llave para puerta residencial",
+   "img": "img/ydd120.jpg",
+   "price": 2839,
+   "market": {},
+   "save": 0,
+   "catalog": true
+  },
+  {
+   "id": "ml100",
+   "cat": "lockcode",
+   "icon": "lock",
+   "name": "ZKTeco ML100 cerradura inteligente",
+   "spec": "Huella, código, tarjeta y Wi-Fi (app ZSmart), cerradura de embutir",
+   "img": "img/ml100.jpg",
+   "price": 1909,
+   "market": {},
+   "save": 0,
+   "catalog": true
   },
   {
    "id": "a321",
