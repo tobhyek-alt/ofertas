@@ -19,7 +19,8 @@
    "price": 619,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://www.tapo.com/mx/product/tapo-c200-security-camera/v1/1-pack"
   },
   {
    "id": "c310",
@@ -31,7 +32,8 @@
    "price": 829,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://www.tapo.com/mx/product/tapo-c310-security-camera/v2/1-pack"
   },
   {
    "id": "ranger",
@@ -107,7 +109,8 @@
      "u": "https://www.mercadolibre.com.mx/up/MLMU5645096281"
     }
    },
-   "save": 413
+   "save": 413,
+   "ficha": "https://www.tapo.com/mx/product/tapo-p100-smart-plug/v1/1-pack"
   },
   {
    "id": "decox20",
@@ -123,7 +126,8 @@
      "u": "https://www.mercadolibre.com.mx/p/MLM23436897"
     }
    },
-   "save": 1767
+   "save": 1767,
+   "ficha": "https://www.tp-link.com/mx/home-networking/deco/deco-x20/"
   },
   {
    "id": "lbe",
@@ -135,7 +139,8 @@
    "price": 1839,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://techspecs.ui.com/uisp/wireless/litebeam-5ac"
   },
   {
    "id": "loco",
@@ -147,7 +152,8 @@
    "price": 1399,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://techspecs.ui.com/uisp/wireless/loco5ac"
   },
   {
    "id": "pbe",
@@ -163,7 +169,8 @@
      "u": "https://www.mercadolibre.com.mx/p/MLM31064071"
     }
    },
-   "save": 243
+   "save": 243,
+   "ficha": "https://techspecs.ui.com/uisp/wireless/powerbeam-5ac"
   },
   {
    "id": "cpe510",
@@ -179,7 +186,8 @@
      "u": "https://www.mercadolibre.com.mx/p/MLM6315552"
     }
    },
-   "save": 128
+   "save": 128,
+   "ficha": "https://www.tp-link.com/mx/business-networking/pharos-cpe/cpe510/"
   },
   {
    "id": "cpe210",
@@ -195,7 +203,8 @@
      "u": "https://www.mercadolibre.com.mx/up/MLMU445784862"
     }
    },
-   "save": 294
+   "save": 294,
+   "ficha": "https://www.tp-link.com/mx/business-networking/pharos-cpe/cpe210/"
   },
   {
    "id": "c6",
@@ -211,7 +220,8 @@
      "u": "https://www.mercadolibre.com.mx/p/MLM15910376"
     }
    },
-   "save": 40
+   "save": 40,
+   "ficha": "https://www.tp-link.com/mx/home-networking/wifi-router/archer-c6/"
   },
   {
    "id": "ax23",
@@ -223,7 +233,8 @@
    "price": 1239,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://www.tp-link.com/mx/home-networking/wifi-router/archer-ax23/"
   },
   {
    "id": "ax53",
@@ -235,7 +246,8 @@
    "price": 1219,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://www.tp-link.com/mx/home-networking/wifi-router/archer-ax53/"
   },
   {
    "id": "hapax2",
@@ -247,7 +259,8 @@
    "price": 2889,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://mikrotik.com/product/hap_ax2"
   },
   {
    "id": "hapaxlite",
@@ -263,7 +276,8 @@
      "u": "https://www.mercadolibre.com.mx/p/MLM2129318104"
     }
    },
-   "save": 365
+   "save": 365,
+   "ficha": "https://mikrotik.com/product/hap_ax_lite"
   },
   {
    "id": "hapaclite",
@@ -279,7 +293,8 @@
      "u": "https://www.mercadolibre.com.mx/p/MLM2130344948"
     }
    },
-   "save": 495
+   "save": 495,
+   "ficha": "https://mikrotik.com/product/RB952Ui-5ac2nD"
   },
   {
    "id": "hex",
@@ -291,7 +306,8 @@
    "price": 1969,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://mikrotik.com/product/RB750Gr3"
   },
   {
    "id": "nvr4",
@@ -307,7 +323,8 @@
      "u": "https://www.mercadolibre.com.mx/up/MLMU3897683634"
     }
    },
-   "save": 1
+   "save": 1,
+   "ficha": "https://www.hikvision.com/es-la/products/IP-Products/Network-Video-Recorders/Value-Series/ds-7104ni-q1-4p/"
   },
   {
    "id": "nvr8",
@@ -323,7 +340,8 @@
      "u": "https://www.mercadolibre.com.mx/up/MLMU5670899979"
     }
    },
-   "save": 1400
+   "save": 1400,
+   "ficha": "https://www.hikvision.com/es-la/products/IP-Products/Network-Video-Recorders/Pro-Series/ds-7608ni-q1-8p/"
   },
   {
    "id": "kit1080",
@@ -367,7 +385,8 @@
    "price": 3659,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://www.westerndigital.com/products/internal-drives/wd-purple-sata-hdd?sku=WD11PURZ"
   },
   {
    "id": "wd2",
@@ -379,7 +398,8 @@
    "price": 3859,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://www.westerndigital.com/products/internal-drives/wd-purple-sata-hdd?sku=WD23PURZ"
   },
   {
    "id": "wd4",
@@ -395,7 +415,8 @@
      "u": "https://www.mercadolibre.com.mx/p/MLM66287085"
     }
    },
-   "save": 1485
+   "save": 1485,
+   "ficha": "https://www.westerndigital.com/products/internal-drives/wd-purple-sata-hdd?sku=WD44PURZ"
   },
   {
    "id": "cb5",
@@ -411,7 +432,8 @@
      "u": "https://www.mercadolibre.com.mx/up/MLMU5858088949"
     }
    },
-   "save": 500
+   "save": 500,
+   "ficha": "https://www.ezviz.com/mx/product/CB5-4K/480399"
   },
   {
    "id": "hiksolar",
@@ -427,7 +449,8 @@
      "u": "https://www.mercadolibre.com.mx/up/MLMU3863521425"
     }
    },
-   "save": 1050
+   "save": 1050,
+   "ficha": "https://www.hikvision.com/es-la/products/IP-Products/wireless-cameras/aov-solarvu-4g-camera/ds-2cfsp4-4g/"
   },
   {
    "id": "c410kit",
@@ -439,7 +462,8 @@
    "price": 1559,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://www.tapo.com/mx/product/tapo-c410-kit-security-camera/v1/1-pack"
   },
   {
    "id": "pcd265",
@@ -523,7 +547,8 @@
      "u": "https://www.mercadolibre.com.mx/up/MLMU415071649"
     }
    },
-   "save": 316
+   "save": 316,
+   "ficha": "https://www.hikvision.com/es-la/products/Access-Control-Products/accessories/magnetic-locks/ds-k4h258s/"
   },
   {
    "id": "apmag600",
@@ -695,7 +720,8 @@
    "price": 4329,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://www.dahuatech.com/products/accessories/cabling/cables/network-cable/pfm920i-6un-c=v1"
   },
   {
    "id": "utp6saxext",
@@ -719,7 +745,8 @@
    "price": 839,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://www.hikvision.com/es-la/products/Turbo-HD-Products/DVR/Value-Series/ds-7204hghi-m1/"
   },
   {
    "id": "dvr4hilook",
@@ -743,7 +770,8 @@
    "price": 2419,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://www.hikvision.com/es-la/products/Turbo-HD-Products/DVR/Value-Series/ids-7208hqhi-m1-t/"
   },
   {
    "id": "dvr4k",
@@ -755,7 +783,8 @@
    "price": 2309,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://www.hikvision.com/es-la/products/Turbo-HD-Products/DVR/Value-Series/ids-7204huhi-m1-t/"
   },
   {
    "id": "dvr16hik",
@@ -767,7 +796,8 @@
    "price": 3609,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://www.hikvision.com/es-la/products/Turbo-HD-Products/DVR/AcuSense-Series/ids-7216hqhi-m1-xt/"
   },
   {
    "id": "dvr4dah",
@@ -779,7 +809,8 @@
    "price": 929,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://www.dahuatech.com/products/hdcvi-products/hdcvi-recorders/cooper-i-series/xvr1b04-i/t"
   },
   {
    "id": "dvr8dah",
@@ -791,7 +822,8 @@
    "price": 1409,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://www.dahuatech.com/products/hdcvi-products/hdcvi-recorders/cooper-i-series/xvr1b08-i/t"
   },
   {
    "id": "dvr4dah5",
@@ -803,7 +835,8 @@
    "price": 1729,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://www.dahuatech.com/products/hdcvi-products/hdcvi-recorders/5mp-value-1080p-series/xvr5104hs-i3/t"
   },
   {
    "id": "dvr4dah4k",
@@ -815,7 +848,8 @@
    "price": 2469,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://www.dahuatech.com/products/hdcvi-products/hdcvi-recorders/4k-value-5mp-series/xvr5104hs-4kl-i3/t"
   },
   {
    "id": "cbhik2",
@@ -827,7 +861,8 @@
    "price": 439,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://www.hikvision.com/es-la/products/Turbo-HD-Products/Turbo-HD-Cameras/Value-Series/ds-2ce16d0t-itf-c-/"
   },
   {
    "id": "cbhilook",
@@ -839,7 +874,8 @@
    "price": 299,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://www.hikvision.com/es-la/products/HiLook-Turbo-HD-Product/Turbo-HD-Camera/1080P/thc-b120-mc/"
   },
   {
    "id": "cbcolor",
@@ -851,7 +887,8 @@
    "price": 389,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://www.hikvision.com/es-la/products/HiLook-Turbo-HD-Product/Turbo-HD-Camera/1080P/thc-b129-p/"
   },
   {
    "id": "cbepcom",
@@ -875,7 +912,8 @@
    "price": 2149,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://www.hikvision.com/es-la/products/IP-Products/Network-Cameras/value-series/ds-2cd1143g3-liu-f---sx-/"
   },
   {
    "id": "cdepcom",
@@ -899,7 +937,8 @@
    "price": 299,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://www.dahuatech.com/products/hdcvi-products/hdcvi-cameras/cooper-series/1080p/hac-b1a21-u"
   },
   {
    "id": "cbdahcolor",
@@ -923,7 +962,8 @@
    "price": 549,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://www.dahuatech.com/products/hdcvi-products/hdcvi-cameras/cooper-series/5mp/hac-b2a51-u=s3"
   },
   {
    "id": "cbdahip",
@@ -947,7 +987,8 @@
    "price": 739,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://www.dahuatech.com/products/wireless-products/outdoor-cameras/bullet-series/f3d-il"
   },
   {
    "id": "am5g19",
@@ -959,7 +1000,8 @@
    "price": 3579,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://techspecs.ui.com/uisp/wireless/am-5g2"
   },
   {
    "id": "am5g16",
@@ -971,7 +1013,8 @@
    "price": 2109,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://techspecs.ui.com/uisp/wireless/am-5g1"
   },
   {
    "id": "amo5g13",
@@ -983,7 +1026,8 @@
    "price": 4069,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://techspecs.ui.com/uisp/wireless/amo-5g13"
   },
   {
    "id": "rd5g30",
@@ -995,7 +1039,8 @@
    "price": 2699,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://techspecs.ui.com/uisp/wireless/rd-5g30-lw"
   },
   {
    "id": "ruijie16",
@@ -1031,7 +1076,8 @@
    "price": 1169,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://techspecs.ui.com/uisp/wireless/locom2"
   },
   {
    "id": "nsm2",
@@ -1043,7 +1089,8 @@
    "price": 2449,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://techspecs.ui.com/uisp/wireless/nsm2"
   },
   {
    "id": "nsm5",
@@ -1055,7 +1102,8 @@
    "price": 2419,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://techspecs.ui.com/uisp/wireless/nsm5"
   },
   {
    "id": "locom5",
@@ -1067,7 +1115,8 @@
    "price": 2049,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://techspecs.ui.com/uisp/wireless/locom5"
   },
   {
    "id": "lbem5",
@@ -1079,7 +1128,8 @@
    "price": 1169,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://techspecs.ui.com/uisp/wireless/lbe-m5-23"
   },
   {
    "id": "nbe5ac",
@@ -1091,7 +1141,8 @@
    "price": 3029,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://techspecs.ui.com/uisp/wireless/nanobeam-5ac"
   },
   {
    "id": "pbeiso",
@@ -1103,7 +1154,8 @@
    "price": 4229,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://techspecs.ui.com/uisp/wireless/pbe-5ac-iso"
   },
   {
    "id": "lap120",
@@ -1115,7 +1167,8 @@
    "price": 2659,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://techspecs.ui.com/uisp/wireless/lap-120"
   },
   {
    "id": "lapgps",
@@ -1127,7 +1180,8 @@
    "price": 3289,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://techspecs.ui.com/uisp/wireless/lite-ap-gps"
   },
   {
    "id": "is5ac",
@@ -1139,7 +1193,8 @@
    "price": 3629,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://techspecs.ui.com/uisp/wireless/is-5ac"
   },
   {
    "id": "r5aclite",
@@ -1151,7 +1206,8 @@
    "price": 3599,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://techspecs.ui.com/uisp/wireless/r5ac-lite"
   },
   {
    "id": "rp5ac",
@@ -1163,7 +1219,8 @@
    "price": 7529,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://techspecs.ui.com/uisp/wireless/rocket-5ac-prism"
   },
   {
    "id": "ltupro",
@@ -1175,7 +1232,8 @@
    "price": 5479,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://techspecs.ui.com/uisp/wireless/ltu-pro"
   },
   {
    "id": "af5xhd",
@@ -1187,7 +1245,8 @@
    "price": 11429,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://techspecs.ui.com/uisp/wireless/airfiber-5xhd-1"
   },
   {
    "id": "af5xhd30",
@@ -1199,7 +1258,8 @@
    "price": 14799,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://techspecs.ui.com/uisp/wireless/airfiber-5xhd-1"
   },
   {
    "id": "af5xhd34",
@@ -1211,7 +1271,8 @@
    "price": 19839,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://techspecs.ui.com/uisp/wireless/airfiber-5xhd-1"
   },
   {
    "id": "af60xg",
@@ -1223,7 +1284,8 @@
    "price": 28529,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://techspecs.ui.com/uisp/60ghz-wireless/af60-xg"
   },
   {
    "id": "am2g15",
@@ -1235,7 +1297,8 @@
    "price": 3529,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://techspecs.ui.com/uisp/wireless/am-2g15-120"
   },
   {
    "id": "amo5g10",
@@ -1247,7 +1310,8 @@
    "price": 3089,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://techspecs.ui.com/uisp/wireless/amo-5g10"
   },
   {
    "id": "uisphorn",
@@ -1259,7 +1323,8 @@
    "price": 5809,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://techspecs.ui.com/uisp/wireless/uisp-horn"
   },
   {
    "id": "rd5g34",
@@ -1271,7 +1336,8 @@
    "price": 7139,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://techspecs.ui.com/uisp/wireless/rd-5g"
   },
   {
    "id": "af5g30",
@@ -1283,7 +1349,8 @@
    "price": 3679,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://techspecs.ui.com/uisp/wireless/airfiber-x-antenna-5ghz-30dbi-slant-45"
   },
   {
    "id": "af5g34",
@@ -1295,7 +1362,8 @@
    "price": 8729,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://techspecs.ui.com/uisp/wireless/af-5g34-s45"
   },
   {
    "id": "tlsg1005d",
@@ -1307,7 +1375,8 @@
    "price": 239,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://www.tp-link.com/mx/home-networking/soho-switch/tl-sg1005d/"
   },
   {
    "id": "tlsg1008d",
@@ -1319,7 +1388,8 @@
    "price": 439,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://www.tp-link.com/mx/home-networking/soho-switch/tl-sg1008d/"
   },
   {
    "id": "tlsg1016d",
@@ -1331,7 +1401,8 @@
    "price": 1419,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://www.tp-link.com/mx/business-networking/soho-switch-unmanaged/tl-sg1016d/"
   },
   {
    "id": "tlsg1008p",
@@ -1343,7 +1414,8 @@
    "price": 889,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://www.tp-link.com/mx/business-networking/soho-switch-unmanaged/tl-sg1008p/"
   },
   {
    "id": "tlsg1210p",
@@ -1355,7 +1427,8 @@
    "price": 1659,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://www.tp-link.com/mx/business-networking/soho-switch-unmanaged/tl-sg1210p/"
   },
   {
    "id": "tlsg2008p",
@@ -1367,7 +1440,8 @@
    "price": 2389,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://www.omadanetworks.com/mx/business-networking/omada-switch-access/tl-sg2008p/"
   },
   {
    "id": "tapoc210",
@@ -1379,7 +1453,8 @@
    "price": 579,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://www.tapo.com/mx/product/tapo-c210-security-camera/v1/1-pack"
   },
   {
    "id": "tapoc320ws",
@@ -1391,7 +1466,8 @@
    "price": 1059,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://www.tapo.com/mx/product/tapo-c320ws-security-camera/v1/1-pack"
   },
   {
    "id": "tapoc520ws",
@@ -1403,7 +1479,8 @@
    "price": 1199,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://www.tapo.com/mx/product/tapo-c520ws-security-camera/v1/1-pack"
   },
   {
    "id": "archerc50",
@@ -1415,7 +1492,8 @@
    "price": 539,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://www.tp-link.com/mx/home-networking/wifi-router/archer-c50/"
   },
   {
    "id": "archerc80",
@@ -1427,7 +1505,8 @@
    "price": 869,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://www.tp-link.com/mx/home-networking/wifi-router/archer-c80/"
   },
   {
    "id": "er605",
@@ -1439,7 +1518,8 @@
    "price": 1389,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://www.omadanetworks.com/mx/business-networking/omada-router-wired-router/er605/"
   },
   {
    "id": "eap225",
@@ -1451,7 +1531,8 @@
    "price": 1449,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://www.omadanetworks.com/mx/business-networking/omada-wifi-ceiling-mount/eap225/"
   },
   {
    "id": "dc2hik",
@@ -1463,7 +1544,8 @@
    "price": 719,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://www.hikvision.com/es-la/products/Turbo-HD-Products/Turbo-HD-Cameras/Value-Series/ds-2ce57d3t-vpitf/"
   },
   {
    "id": "tcolor2hik",
@@ -1475,7 +1557,8 @@
    "price": 529,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://www.hikvision.com/es-la/products/Turbo-HD-Products/Turbo-HD-Cameras/smart-hybrid-light-series/ds-2ce76d0t-lmfs/"
   },
   {
    "id": "bcolor3k",
@@ -1487,7 +1570,8 @@
    "price": 719,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://www.hikvision.com/es-la/products/Turbo-HD-Products/Turbo-HD-Cameras/smart-hybrid-light-series/ds-2ce17k0t-lfs/"
   },
   {
    "id": "tcolor3k",
@@ -1499,7 +1583,8 @@
    "price": 699,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://www.hikvision.com/es-la/products/Turbo-HD-Products/Turbo-HD-Cameras/ColorVu-Series/ds-2ce70kf0t-mfs/"
   },
   {
    "id": "tip2hik",
@@ -1511,7 +1596,8 @@
    "price": 1409,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://www.hikvision.com/es-la/products/IP-Products/Network-Cameras/value-series/ds-2cd1323g2-liu-f---ab-/"
   },
   {
    "id": "bip4hik",
@@ -1523,7 +1609,8 @@
    "price": 2309,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://www.hikvision.com/es-la/products/IP-Products/Network-Cameras/value-series/ds-2cd1043g2-liuf-sl/"
   },
   {
    "id": "dip4hik",
@@ -1535,7 +1622,8 @@
    "price": 2739,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://www.hikvision.com/es-la/products/IP-Products/Network-Cameras/Pro-Series-EasyIP-/ds-2cd2143g2-li-s--2u-/"
   },
   {
    "id": "ptip4hik",
@@ -1547,7 +1635,8 @@
    "price": 1569,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://www.hikvision.com/es-la/products/IP-Products/Network-Cameras/value-series/ds-2de2c400mwg-e/"
   },
   {
    "id": "dvr8hik1080",
@@ -1583,7 +1672,8 @@
    "price": 949,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://www.grandstream.com/products/ip-voice-telephony/carrier-grade-ip-phones/grp-series-essential-ip-phones/product/grp2601p-w"
   },
   {
    "id": "grp2602p",
@@ -1595,7 +1685,8 @@
    "price": 889,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://www.grandstream.com/products/ip-voice-telephony/carrier-grade-ip-phones/grp-series-essential-ip-phones/product/grp2602-p-w-g"
   },
   {
    "id": "grp2612p",
@@ -1607,7 +1698,8 @@
    "price": 1119,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://www.grandstream.com/products/ip-voice-telephony/carrier-grade-ip-phones/grp-series-professional-ip-phones/product/grp2612-p-w-g"
   },
   {
    "id": "gxp1625",
@@ -1619,7 +1711,8 @@
    "price": 819,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://www.grandstream.com/products/ip-voice-telephony/gxp-series-ip-phones/gxp-series-basic-ip-phones/product/gxp1620-gxp1625"
   },
   {
    "id": "gxp1630",
@@ -1631,7 +1724,8 @@
    "price": 1239,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://www.grandstream.com/products/ip-voice-telephony/gxp-series-ip-phones/gxp-series-basic-ip-phones/product/gxp1630"
   },
   {
    "id": "wp810",
@@ -1643,7 +1737,8 @@
    "price": 1919,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://www.grandstream.com/products/ip-voice-telephony/wifi-cordless/product/wp810"
   },
   {
    "id": "dp750",
@@ -1655,7 +1750,8 @@
    "price": 1269,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://www.grandstream.com/products/ip-voice-telephony/dect-cordless/product/dp750"
   },
   {
    "id": "dp720",
@@ -1667,7 +1763,8 @@
    "price": 1229,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://www.grandstream.com/products/ip-voice-telephony/dect-cordless/product/dp720"
   },
   {
    "id": "ucm6301",
@@ -1679,7 +1776,8 @@
    "price": 7129,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://www.grandstream.com/products/ip-pbxs/ucm-series-ip-pbxs/product/ucm6300-series-ip-pbx"
   },
   {
    "id": "ucm6302",
@@ -1691,7 +1789,8 @@
    "price": 8869,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://www.grandstream.com/products/ip-pbxs/ucm-series-ip-pbxs/product/ucm6300-series-ip-pbx"
   },
   {
    "id": "dvr4hqs1",
@@ -1751,7 +1850,8 @@
    "price": 1189,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://www.hikvision.com/es-la/products/IP-Products/Network-Cameras/value-series/ds-2cd1023g3-liu-f---sx-/"
   },
   {
    "id": "hikip4dl",
@@ -1763,7 +1863,8 @@
    "price": 2189,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://www.hikvision.com/es-la/products/IP-Products/Network-Cameras/value-series/ds-2cd1043g3-liu-f---sx-/"
   },
   {
    "id": "hikip4pro",
@@ -1911,7 +2012,8 @@
      "u": "https://www.mercadolibre.com.mx/p/MLM76065704"
     }
    },
-   "save": 39
+   "save": 39,
+   "ficha": "https://www.imou.com/es/product/detail/ranger-mini"
   },
   {
    "id": "imrmini5",
@@ -1927,7 +2029,8 @@
      "u": "https://www.mercadolibre.com.mx/p/MLM45943443"
     }
    },
-   "save": 67
+   "save": 67,
+   "ficha": "https://www.imou.com/es/product/detail/ranger-mini"
   },
   {
    "id": "imr2c5",
@@ -1939,7 +2042,8 @@
    "price": 629,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://www.imou.com/es/product/detail/ranger2c-pro-5mp"
   },
   {
    "id": "imrdual10",
@@ -1955,7 +2059,8 @@
      "u": "https://www.mercadolibre.com.mx/up/MLMU3861058328"
     }
    },
-   "save": 18
+   "save": 18,
+   "ficha": "https://www.imou.com/en/product/detail/ranger-dual-pro"
   },
   {
    "id": "imcruse3",
@@ -1967,7 +2072,8 @@
    "price": 919,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://www.imou.com/es/product/detail/cruiser-se-plus"
   },
   {
    "id": "imcruse5",
@@ -1979,7 +2085,8 @@
    "price": 1129,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://www.imou.com/es/product/detail/cruiser-se-plus"
   },
   {
    "id": "imcrusc5",
@@ -2007,7 +2114,8 @@
      "u": "https://www.mercadolibre.com.mx/up/MLMU5694094330"
     }
    },
-   "save": 100
+   "save": 100,
+   "ficha": "https://www.imou.com/es/product/detail/cruiser-dual"
   },
   {
    "id": "imcrdual10",
@@ -2019,7 +2127,8 @@
    "price": 1499,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://www.imou.com/es/product/detail/cruiser-dual"
   },
   {
    "id": "imcrtriple",
@@ -2031,7 +2140,8 @@
    "price": 1799,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://www.imou.com/es/product/detail/cruiser-triple"
   },
   {
    "id": "imbul2e3",
@@ -2043,7 +2153,8 @@
    "price": 699,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://www.imou.com/en/product/detail/bullet2e-pro"
   },
   {
    "id": "imbul3",
@@ -2055,7 +2166,8 @@
    "price": 1169,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://www.imou.com/es/product/detail/bullet3"
   },
   {
    "id": "imbulb3",
@@ -2067,7 +2179,8 @@
    "price": 529,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://www.imou.com/es/product/detail/bulb-cam"
   },
   {
    "id": "imcell3c",
@@ -2135,7 +2248,8 @@
    "price": 1529,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://www.imou.com/es/product/detail/n110w-n118w"
   },
   {
    "id": "imsd64",
@@ -2195,7 +2309,8 @@
      "u": "https://www.mercadolibre.com.mx/p/MLM73208875"
     }
    },
-   "save": 80
+   "save": 80,
+   "ficha": "https://www.imou.com/en/product/detail/ps3d-5mp"
   },
   {
    "id": "imnvr4p",
@@ -2207,7 +2322,8 @@
    "price": 2249,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "ficha": "https://www.imou.com/en/product/detail/n110-4p"
   },
   {
    "id": "imsw4p",
@@ -2223,7 +2339,8 @@
      "u": "https://www.mercadolibre.com.mx/up/MLMU6262537290"
     }
    },
-   "save": 220
+   "save": 220,
+   "ficha": "https://www.imou.com/en/product/detail/sf106p"
   }
  ]
 }

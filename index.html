@@ -103,6 +103,8 @@ section.blk{padding:52px 0 8px}
 .cat{font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
 .card h3{margin:0;font-family:Inter,sans-serif;font-size:15px;font-weight:600;line-height:1.35}
 .spec{color:var(--muted);font-size:13px;line-height:1.4}
+.ficha{align-self:flex-start;font-size:13px;font-weight:600;color:var(--link);text-decoration:none;border-bottom:1px dashed currentColor}
+.ficha:hover{border-bottom-style:solid}
 .price{font-family:"Space Grotesk",Inter,sans-serif;font-weight:700;font-size:24px}
 .pzone{font-size:12px;color:var(--muted);margin-top:-4px}
 .cmp{display:flex;flex-direction:column;gap:4px;background:var(--soft);border-radius:12px;padding:8px 10px}
@@ -330,6 +332,7 @@ function card(p){
     <div class="cat">${esc(CATS[p.cat]||'')}</div>
     <h3>${esc(p.name)}</h3>
     <div class="spec">${esc(p.spec)}</div>
+    ${p.ficha?`<a class="ficha" href="${esc(p.ficha)}" target="_blank" rel="noopener">Ver ficha del fabricante ↗</a>`:''}
     <div class="price">${money(p.price)}</div>
     <div class="pzone">Precio en ${esc(zone().split(" y ")[0])} · envío aparte</div>
     ${cmp}
