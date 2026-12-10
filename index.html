@@ -104,6 +104,7 @@ section.blk{padding:52px 0 8px}
 .card h3{margin:0;font-family:Inter,sans-serif;font-size:15px;font-weight:600;line-height:1.35}
 .spec{color:var(--muted);font-size:13px;line-height:1.4}
 .price{font-family:"Space Grotesk",Inter,sans-serif;font-weight:700;font-size:24px}
+.pzone{font-size:12px;color:var(--muted);margin-top:-4px}
 .cmp{display:flex;flex-direction:column;gap:4px;background:var(--soft);border-radius:12px;padding:8px 10px}
 .cmp a{display:flex;justify-content:space-between;align-items:center;font-size:13px;text-decoration:none;color:var(--muted)}
 .cmp a:hover{color:var(--ink)}
@@ -233,7 +234,7 @@ footer .stamp{color:#a9bfd9;font-size:13px}
   <section class="blk" id="tienda"><div class="in">
     <p class="kicker">Tienda de equipo</p>
     <h2>Compra el equipo a precio de distribuidor</h2>
-    <p class="sub">En los productos marcados en verde te mostramos lo que cuestan hoy en Mercado Libre, para que compares.</p>
+    <p class="sub">Precios para <b class="zoneTxt">Mérida y alrededores</b>. Si estás en otra ciudad, te cotizamos el envío por WhatsApp. En los productos marcados en verde te mostramos lo que cuestan hoy en Mercado Libre, para que compares.</p>
     <div class="shop">
       <aside class="side">
         <div class="h">Departamentos</div>
@@ -271,7 +272,7 @@ footer .stamp{color:#a9bfd9;font-size:13px}
   <div class="in">
     <div class="col"><b id="footName">IT Integraciones Tecnológicas</b><br>Redes, telecomunicaciones y seguridad.<br>Mérida, Yucatán · Soporte remoto a todo México.</div>
     <div class="col"><b>Contacto</b><br><span id="footWa">WhatsApp</span><br>Envíos: <span id="footShip">se cotizan por WhatsApp</span><br><a id="fullCat" href="catalogo.html" hidden>Ver catálogo completo →</a></div>
-    <div class="col"><span id="note">Precios en pesos mexicanos con IVA incluido. Los precios de Mercado Libre son los más bajos que encontramos en la fecha indicada y pueden cambiar. Existencias sujetas a confirmación.</span><br><span class="stamp" id="stamp"></span></div>
+    <div class="col"><span id="note">Precios en pesos mexicanos con IVA incluido, para entrega en <span class="zoneTxt">Mérida y alrededores</span>; el envío a otras ciudades se cotiza aparte. Los precios de Mercado Libre son los más bajos que encontramos en la fecha indicada y pueden cambiar. Existencias sujetas a confirmación.</span><br><span class="stamp" id="stamp"></span></div>
   </div>
 </footer>
 
@@ -319,6 +320,7 @@ function addBtn(p, cls){
   const n = cart[p.id]||0;
   return `<button class="add ${cls||''} ${n?'in':''}" data-id="${esc(p.id)}">${n?`✓ En tu pedido (${n}) · agregar otro`:'Agregar al pedido'}</button>`;
 }
+const zone = () => (DATA.store.priceZone||DATA.store.installZone||'Mérida y alrededores');
 function card(p){
   const cmp = p.catalog ? '<div class="catn">Precio especial de catálogo · consulta existencias</div>'
     : `<div class="cmp">${Object.entries(p.market).map(([s,o])=>`<a href="${esc(o.u)}" target="_blank" rel="noopener"><span><span class="dot" style="background:${MK[s].c}"></span>En ${MK[s].n}</span><s>${money(o.p)}</s></a>`).join('')}</div>`;
@@ -329,6 +331,7 @@ function card(p){
     <h3>${esc(p.name)}</h3>
     <div class="spec">${esc(p.spec)}</div>
     <div class="price">${money(p.price)}</div>
+    <div class="pzone">Precio en ${esc(zone().split(" y ")[0])} · envío aparte</div>
     ${cmp}
     ${addBtn(p)}
   </article>`;
@@ -381,7 +384,7 @@ function renderCart(){
   const instZone=DATA.store.installZone||'Mérida y alrededores';
   const msg=orderText(ids,total,ship,inst);
   $('tot').innerHTML=`<div class="row big"><span>Subtotal</span><span>${money(+total.toFixed(2))}</span></div>
-    <div class="row"><span>Envío</span><span>${esc(shipTxt)}</span></div>
+    <div class="row"><span>Envío fuera de ${esc(zone().split(' y ')[0])}</span><span>${esc(shipTxt)}</span></div>
     ${saved>0?`<div class="row good"><span>Ahorras contra Mercado Libre</span><span>${money(Math.round(saved))}</span></div>`:''}
     <label class="instchk"><input type="checkbox" id="inst" ${inst?'checked':''}><span>Quiero que me lo instalen<small>${esc(instZone)}. Te cotizamos la instalación por WhatsApp.</small></span></label>
     <label class="shiplbl" for="shipTo">¿Dónde lo recibes? Ciudad o código postal</label>
@@ -424,6 +427,7 @@ function boot(){
   if (st.shipping) $('footShip').textContent = st.shipping.charAt(0).toLowerCase()+st.shipping.slice(1);
   if (st.installZone){ $('zoneFact').textContent=st.installZone; $('kitSub').textContent='Precio del equipo a la vista. La instalación se cotiza según el lugar ('+st.installZone+').'; }
   else $('kitSub').textContent='Precio del equipo a la vista. La instalación se cotiza según el lugar (Mérida y alrededores).';
+  document.querySelectorAll('.zoneTxt').forEach(e=>e.textContent=zone());
   if (st.note) $('note').textContent=st.note+' '+$('note').textContent;
   $('stamp').textContent='Precios revisados el '+DATA.updatedLabel+'.';
   const wins=P.filter(p=>!p.catalog).length;
