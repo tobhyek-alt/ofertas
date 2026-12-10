@@ -1904,6 +1904,334 @@
    "market": {},
    "save": 0,
    "catalog": true
+  },
+  {
+   "id": "imrmini3",
+   "cat": "cam",
+   "icon": "cam",
+   "name": "Imou Ranger Mini 3MP",
+   "spec": "IPC-K2MN-3H1WE: domo Wi-Fi motorizado, seguimiento automático con IA, audio bidireccional",
+   "img": "img/imrmini3.jpg",
+   "price": 539,
+   "market": {
+    "ml": {
+     "p": 578,
+     "u": "https://www.mercadolibre.com.mx/p/MLM76065704"
+    }
+   },
+   "save": 39
+  },
+  {
+   "id": "imrmini5",
+   "cat": "cam",
+   "icon": "cam",
+   "name": "Imou Ranger Mini 5MP",
+   "spec": "IPC-K2MN-5H1WE: domo Wi-Fi motorizado 5 MP, seguimiento automático con IA, audio bidireccional",
+   "img": "img/imrmini5.jpg",
+   "price": 609,
+   "market": {
+    "ml": {
+     "p": 676,
+     "u": "https://www.mercadolibre.com.mx/p/MLM45943443"
+    }
+   },
+   "save": 67
+  },
+  {
+   "id": "imr2c5",
+   "cat": "cam",
+   "icon": "cam",
+   "name": "Imou Ranger 2C Pro 5MP",
+   "spec": "IPC-S2CN-5R1S: Wi-Fi interior 5 MP, detección de sonidos, llamada con un botón",
+   "img": "img/imr2c5.jpg",
+   "price": 629,
+   "market": {},
+   "save": 0,
+   "catalog": true
+  },
+  {
+   "id": "imrdual10",
+   "cat": "cam",
+   "icon": "cam",
+   "name": "Imou Ranger Dual Pro 10MP",
+   "spec": "IPC-S2XEN-10M0S: Wi-Fi interior doble lente 10 MP, detección de sonidos, llamada con un botón",
+   "img": "img/imrdual10.jpg",
+   "price": 1129,
+   "market": {
+    "ml": {
+     "p": 1147,
+     "u": "https://www.mercadolibre.com.mx/up/MLMU3861058328"
+    }
+   },
+   "save": 18
+  },
+  {
+   "id": "imcruse3",
+   "cat": "cam",
+   "icon": "cam",
+   "name": "Imou Cruiser SE+ 3MP",
+   "spec": "IPC-K7CN-3H1WE: exterior Wi-Fi con giro, color de noche, audio bidireccional, IR 30 m",
+   "img": "img/imcruse3.jpg",
+   "price": 919,
+   "market": {},
+   "save": 0,
+   "catalog": true
+  },
+  {
+   "id": "imcruse5",
+   "cat": "cam",
+   "icon": "cam",
+   "name": "Imou Cruiser SE+ 5MP",
+   "spec": "IPC-K7CN-5H1WE: exterior Wi-Fi con giro 5 MP, color de noche, audio bidireccional, IR 30 m",
+   "img": "img/imcruse5.jpg",
+   "price": 1129,
+   "market": {},
+   "save": 0,
+   "catalog": true
+  },
+  {
+   "id": "imcrusc5",
+   "cat": "cam",
+   "icon": "cam",
+   "name": "Imou Cruiser SC 5MP",
+   "spec": "IPC-K7FN-5H0WE: exterior Wi-Fi con giro 5 MP, color de noche, luces disuasivas rojo-azul",
+   "img": "img/imcrusc5.jpg",
+   "price": 1179,
+   "market": {},
+   "save": 0,
+   "catalog": true
+  },
+  {
+   "id": "imcrdual8",
+   "cat": "cam",
+   "icon": "cam",
+   "name": "Imou Cruiser Dual 8MP",
+   "spec": "IPC-S7XN-8M0WED: exterior Wi-Fi doble lente (fijo + giratorio), visión nocturna a color",
+   "img": "img/imcrdual8.jpg",
+   "price": 1489,
+   "market": {
+    "ml": {
+     "p": 1589,
+     "u": "https://www.mercadolibre.com.mx/up/MLMU5694094330"
+    }
+   },
+   "save": 100
+  },
+  {
+   "id": "imcrdual10",
+   "cat": "cam",
+   "icon": "cam",
+   "name": "Imou Cruiser Dual 10MP",
+   "spec": "IPC-S7XN-10M0WED: exterior doble lente 5 + 5 MP, Wi-Fi 6, visión nocturna a color",
+   "img": "img/imcrdual10.jpg",
+   "price": 1499,
+   "market": {},
+   "save": 0,
+   "catalog": true
+  },
+  {
+   "id": "imcrtriple",
+   "cat": "cam",
+   "icon": "cam",
+   "name": "Imou Cruiser Triple 11MP",
+   "spec": "IPC-S7UN-11M0WED: exterior Wi-Fi triple lente, color de noche, seguimiento automático",
+   "img": "img/imcrtriple.jpg",
+   "price": 1799,
+   "market": {},
+   "save": 0,
+   "catalog": true
+  },
+  {
+   "id": "imbul2e3",
+   "cat": "cam",
+   "icon": "cam",
+   "name": "Imou Bullet 2E Pro 3MP",
+   "spec": "IPC-K3DN-3V0W: bala Wi-Fi 6 exterior, color 24/7, micrófono, lente 2.8 mm",
+   "img": "img/imbul2e3.jpg",
+   "price": 699,
+   "market": {},
+   "save": 0,
+   "catalog": true
+  },
+  {
+   "id": "imbul3",
+   "cat": "cam",
+   "icon": "cam",
+   "name": "Imou Bullet 3 5MP",
+   "spec": "IPC-S3EN-5M0WE: bala Wi-Fi exterior 5 MP, color de noche, IMOU Sense",
+   "img": "img/imbul3.jpg",
+   "price": 1169,
+   "market": {},
+   "save": 0,
+   "catalog": true
+  },
+  {
+   "id": "imbulb3",
+   "cat": "cam",
+   "icon": "cam",
+   "name": "Imou BulbCam 3MP (cámara foco)",
+   "spec": "IPC-K6C-3H1WEB: cámara en foco E27 con Wi-Fi, giro 360°, detección de personas, disuasión",
+   "img": "img/imbulb3.jpg",
+   "price": 529,
+   "market": {},
+   "save": 0,
+   "catalog": true
+  },
+  {
+   "id": "imcell3c",
+   "cat": "solar",
+   "icon": "cam",
+   "name": "Imou Cell 3C con panel solar 3MP",
+   "spec": "IPC-K9DCN-3T0WE: cámara Wi-Fi con batería y panel solar incluido, sin cables",
+   "img": "img/imcell3c.jpg",
+   "price": 2039,
+   "market": {
+    "ml": {
+     "p": 2135,
+     "u": "https://www.mercadolibre.com.mx/up/MLMU5037927094"
+    }
+   },
+   "save": 96
+  },
+  {
+   "id": "imcellpt4g",
+   "cat": "solar",
+   "icon": "cam",
+   "name": "Imou Cell PT 4G con panel solar 3MP",
+   "spec": "IPC-K9EN-3T0TE: cámara con giro y chip 4G (sin Wi-Fi), batería y panel solar incluido",
+   "img": "img/imcellpt4g.jpg",
+   "price": 2029,
+   "market": {
+    "ml": {
+     "p": 2311,
+     "u": "https://www.mercadolibre.com.mx/up/MLMU3965531069"
+    }
+   },
+   "save": 282
+  },
+  {
+   "id": "imkitbulsd",
+   "cat": "kit",
+   "icon": "cam",
+   "name": "Kit Imou Bullet 3MP + memoria 64 GB",
+   "spec": "Cámara bala Wi-Fi 3 MP color 24/7 más memoria microSD de 64 GB",
+   "img": "img/imkitbulsd.jpg",
+   "price": 1229,
+   "market": {},
+   "save": 0,
+   "catalog": true
+  },
+  {
+   "id": "imkitcrsd",
+   "cat": "kit",
+   "icon": "cam",
+   "name": "Kit Imou Cruiser 5MP + memoria 64 GB",
+   "spec": "Cámara Wi-Fi exterior con giro 5 MP, color de noche, más memoria microSD de 64 GB",
+   "img": "img/imkitcrsd.jpg",
+   "price": 1549,
+   "market": {},
+   "save": 0,
+   "catalog": true
+  },
+  {
+   "id": "imnvrw10",
+   "cat": "nvr",
+   "icon": "nvr",
+   "name": "Imou NVR Wi-Fi 10 canales",
+   "spec": "NVR-N110W-8A0E: se enlaza solo con cámaras Imou, Wi-Fi 6, disco hasta 16 TB",
+   "img": "img/imnvrw10.jpg",
+   "price": 1529,
+   "market": {},
+   "save": 0,
+   "catalog": true
+  },
+  {
+   "id": "imsd64",
+   "cat": "hdd",
+   "icon": "hdd",
+   "name": "Memoria microSD Imou 64 GB",
+   "spec": "ST2-64-S1: clase 10, U3, V30, ideal para cámaras",
+   "img": "img/imsd64.jpg",
+   "price": 599,
+   "market": {
+    "ml": {
+     "p": 777,
+     "u": "https://www.mercadolibre.com.mx/p/MLM75354639"
+    }
+   },
+   "save": 178
+  },
+  {
+   "id": "imsd128",
+   "cat": "hdd",
+   "icon": "hdd",
+   "name": "Memoria microSD Imou 128 GB",
+   "spec": "ST2-128-S1: clase 10, U3, V30, ideal para cámaras",
+   "img": "img/imsd128.jpg",
+   "price": 849,
+   "market": {
+    "ml": {
+     "p": 996,
+     "u": "https://www.mercadolibre.com.mx/up/MLMU3389037639"
+    }
+   },
+   "save": 147
+  },
+  {
+   "id": "imkitpoe4",
+   "cat": "kit",
+   "icon": "cam",
+   "name": "Kit Imou PoE: NVR + 4 cámaras 3MP",
+   "spec": "NVR N110-4P de 10 canales con 4 PoE + 4 cámaras bala PS3D 3 MP color 24/7",
+   "img": "img/imkitpoe4.jpg",
+   "price": 4209,
+   "market": {},
+   "save": 0,
+   "catalog": true
+  },
+  {
+   "id": "imps3d3",
+   "cat": "cam",
+   "icon": "cam",
+   "name": "Imou bala PoE PS3D 3MP",
+   "spec": "IPC-PS3D-3M0: PoE, IP67, color 24/7, detección de personas y vehículos",
+   "img": "img/imps3d3.jpg",
+   "price": 639,
+   "market": {
+    "ml": {
+     "p": 719,
+     "u": "https://www.mercadolibre.com.mx/p/MLM73208875"
+    }
+   },
+   "save": 80
+  },
+  {
+   "id": "imnvr4p",
+   "cat": "nvr",
+   "icon": "nvr",
+   "name": "Imou NVR 10 canales con 4 PoE",
+   "spec": "NVR-N110-4P-8A0E: H.265, 4 puertos PoE, búsqueda inteligente",
+   "img": "img/imnvr4p.jpg",
+   "price": 2249,
+   "market": {},
+   "save": 0,
+   "catalog": true
+  },
+  {
+   "id": "imsw4p",
+   "cat": "switch",
+   "icon": "router",
+   "name": "Imou switch PoE 4 puertos",
+   "spec": "SF106P: 4 puertos PoE + 2 de subida, no administrable",
+   "img": "img/imsw4p.jpg",
+   "price": 479,
+   "market": {
+    "ml": {
+     "p": 699,
+     "u": "https://www.mercadolibre.com.mx/up/MLMU6262537290"
+    }
+   },
+   "save": 220
   }
  ]
 }
