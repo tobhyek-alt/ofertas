@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08T13:05:00-06:00",
- "updatedLabel": "8 de diciembre de 2026, 13:05 h",
+ "updated": "2026-12-09T19:59:00-06:00",
+ "updatedLabel": "9 de diciembre de 2026, 19:59 h",
  "store": {
   "name": "IT Integraciones Tecnológicas",
   "whatsapp": "+52 999 348 8801",
@@ -45,10 +45,6 @@
     "ml": {
      "p": 599,
      "u": "https://www.mercadolibre.com.mx/p/MLM66992755"
-    },
-    "amz": {
-     "p": 632.8,
-     "u": "https://www.amazon.com.mx/dp/B0G77VD9MK"
     }
    },
    "save": 40
@@ -63,11 +59,11 @@
    "price": 2109,
    "market": {
     "ml": {
-     "p": 2522,
+     "p": 2899,
      "u": "https://www.mercadolibre.com.mx/p/MLM44591878"
     }
    },
-   "save": 413
+   "save": 790
   },
   {
    "id": "k40",
@@ -88,14 +84,14 @@
    "name": "ZKTeco MB10",
    "spec": "Terminal de asistencia y acceso con rostro y huella",
    "img": "img/mb10.webp",
-   "price": 2469,
+   "price": 2459,
    "market": {
     "ml": {
      "p": 3200,
      "u": "https://www.mercadolibre.com.mx/p/MLM39369173"
     }
    },
-   "save": 731
+   "save": 741
   },
   {
    "id": "p100",
@@ -105,9 +101,13 @@
    "spec": "Mini enchufe inteligente Wi-Fi, horarios y control desde el celular",
    "img": "img/p100.webp",
    "price": 579,
-   "market": {},
-   "save": 0,
-   "catalog": true
+   "market": {
+    "ml": {
+     "p": 992,
+     "u": "https://www.mercadolibre.com.mx/up/MLMU5645096281"
+    }
+   },
+   "save": 413
   },
   {
    "id": "decox20",
@@ -117,9 +117,13 @@
    "spec": "Sistema Wi-Fi 6 mesh AX1800 para toda la casa",
    "img": "img/decox20.webp",
    "price": 4459,
-   "market": {},
-   "save": 0,
-   "catalog": true
+   "market": {
+    "ml": {
+     "p": 6226,
+     "u": "https://www.mercadolibre.com.mx/p/MLM23436897"
+    }
+   },
+   "save": 1767
   },
   {
    "id": "lbe",
@@ -153,9 +157,13 @@
    "spec": "Radio airMAX AC 5 GHz con plato de 25 dBi para enlaces de larga distancia",
    "img": "img/pbe.jpg",
    "price": 3519,
-   "market": {},
-   "save": 0,
-   "catalog": true
+   "market": {
+    "ml": {
+     "p": 3762,
+     "u": "https://www.mercadolibre.com.mx/p/MLM31064071"
+    }
+   },
+   "save": 243
   },
   {
    "id": "cpe510",
@@ -164,18 +172,14 @@
    "name": "TP-Link CPE510",
    "spec": "CPE de exterior 5 GHz, 13 dBi, 300 Mbps, Pharos",
    "img": "img/cpe510.jpg",
-   "price": 1449,
+   "price": 1439,
    "market": {
     "ml": {
      "p": 1567,
      "u": "https://www.mercadolibre.com.mx/p/MLM6315552"
-    },
-    "amz": {
-     "p": 1489.75,
-     "u": "https://www.amazon.com.mx/dp/B00N2RO63U"
     }
    },
-   "save": 40.75
+   "save": 128
   },
   {
    "id": "cpe210",
@@ -189,13 +193,9 @@
     "ml": {
      "p": 1193,
      "u": "https://www.mercadolibre.com.mx/up/MLMU445784862"
-    },
-    "amz": {
-     "p": 994,
-     "u": "https://www.amazon.com.mx/dp/B00P4JKQGK"
     }
    },
-   "save": 95
+   "save": 294
   },
   {
    "id": "c6",
@@ -205,9 +205,13 @@
    "spec": "Router Wi-Fi 5 AC1200 doble banda, puertos Gigabit, MU-MIMO",
    "img": "img/c6.jpg",
    "price": 759,
-   "market": {},
-   "save": 0,
-   "catalog": true
+   "market": {
+    "ml": {
+     "p": 799,
+     "u": "https://www.mercadolibre.com.mx/p/MLM15910376"
+    }
+   },
+   "save": 40
   },
   {
    "id": "ax23",
@@ -255,15 +259,11 @@
    "price": 1459,
    "market": {
     "ml": {
-     "p": 1822,
+     "p": 1824,
      "u": "https://www.mercadolibre.com.mx/p/MLM2129318104"
-    },
-    "amz": {
-     "p": 1705.8,
-     "u": "https://www.amazon.com.mx/dp/B0BVV8RPVQ"
     }
    },
-   "save": 246.8
+   "save": 365
   },
   {
    "id": "hapaclite",
@@ -273,9 +273,13 @@
    "spec": "Router doble banda AC, 5 puertos Fast Ethernet (RB952Ui-5ac2nD)",
    "img": "img/hapaclite.jpg",
    "price": 1559,
-   "market": {},
-   "save": 0,
-   "catalog": true
+   "market": {
+    "ml": {
+     "p": 2054,
+     "u": "https://www.mercadolibre.com.mx/p/MLM2130344948"
+    }
+   },
+   "save": 495
   },
   {
    "id": "hex",
@@ -296,10 +300,14 @@
    "name": "Hikvision NVR 4 canales PoE",
    "spec": "DS-7104NI-Q1/4P(D): grabador IP 4 MP, 4 puertos PoE, 1 bahía de disco",
    "img": "img/nvr4.jpg",
-   "price": 2269,
-   "market": {},
-   "save": 0,
-   "catalog": true
+   "price": 2259,
+   "market": {
+    "ml": {
+     "p": 2260,
+     "u": "https://www.mercadolibre.com.mx/up/MLMU3897683634"
+    }
+   },
+   "save": 1
   },
   {
    "id": "nvr8",
@@ -308,18 +316,14 @@
    "name": "Hikvision NVR 8 canales PoE 4K",
    "spec": "DS-7608NI-Q1/8P(E): grabador IP 8 MP (4K), 8 puertos PoE, AcuSense",
    "img": "img/nvr8.jpg",
-   "price": 3989,
+   "price": 3979,
    "market": {
     "ml": {
      "p": 5379,
      "u": "https://www.mercadolibre.com.mx/up/MLMU5670899979"
-    },
-    "amz": {
-     "p": 4612.99,
-     "u": "https://www.amazon.com.mx/dp/B0GQXY6WNJ"
     }
    },
-   "save": 623.99
+   "save": 1400
   },
   {
    "id": "kit1080",
@@ -333,10 +337,6 @@
     "ml": {
      "p": 2000,
      "u": "https://www.mercadolibre.com.mx/p/MLM33999108"
-    },
-    "amz": {
-     "p": 2000,
-     "u": "https://www.amazon.com.mx/dp/B0H3XB4YM6"
     }
    },
    "save": 181
@@ -348,18 +348,14 @@
    "name": "Kit Hikvision 3K (5 MP) 4 cámaras",
    "spec": "KIT-3K-DL: DVR 4 canales + 4 cámaras bala Dual Light 5 MP con micrófono",
    "img": "img/kit3k.jpg",
-   "price": 3749,
+   "price": 3739,
    "market": {
     "ml": {
      "p": 4049,
      "u": "https://www.mercadolibre.com.mx/up/MLMU3568540022"
-    },
-    "amz": {
-     "p": 4578.46,
-     "u": "https://www.amazon.com.mx/dp/B0G75262B2"
     }
    },
-   "save": 300
+   "save": 310
   },
   {
    "id": "wd1",
@@ -368,7 +364,7 @@
    "name": "Disco WD Purple 1 TB",
    "spec": "WD11PURZ: disco de 3.5\" para videovigilancia 24/7, SATA",
    "img": "img/wd1.jpg",
-   "price": 3669,
+   "price": 3659,
    "market": {},
    "save": 0,
    "catalog": true
@@ -393,9 +389,13 @@
    "spec": "WD44PURZ: disco de 3.5\" para videovigilancia 24/7, SATA",
    "img": "img/wd4.jpg",
    "price": 5049,
-   "market": {},
-   "save": 0,
-   "catalog": true
+   "market": {
+    "ml": {
+     "p": 6534,
+     "u": "https://www.mercadolibre.com.mx/p/MLM66287085"
+    }
+   },
+   "save": 1485
   },
   {
    "id": "cb5",
@@ -405,9 +405,13 @@
    "spec": "Cámara Wi-Fi 4K de batería con panel solar integrado, grabación 24/7",
    "img": "img/cb5.jpg",
    "price": 3159,
-   "market": {},
-   "save": 0,
-   "catalog": true
+   "market": {
+    "ml": {
+     "p": 3659,
+     "u": "https://www.mercadolibre.com.mx/up/MLMU5858088949"
+    }
+   },
+   "save": 500
   },
   {
    "id": "hiksolar",
@@ -417,9 +421,13 @@
    "spec": "DS-2CFSP4/4G/LA: cámara PT 4 MP con panel solar y batería, conexión 4G",
    "img": "img/hiksolar.jpg",
    "price": 3049,
-   "market": {},
-   "save": 0,
-   "catalog": true
+   "market": {
+    "ml": {
+     "p": 4099,
+     "u": "https://www.mercadolibre.com.mx/up/MLMU3863521425"
+    }
+   },
+   "save": 1050
   },
   {
    "id": "c410kit",
@@ -452,7 +460,7 @@
    "name": "Yale YDD120 cerrojo digital",
    "spec": "Cerrojo con teclado táctil y llave para puerta residencial",
    "img": "img/ydd120.jpg",
-   "price": 2839,
+   "price": 2829,
    "market": {},
    "save": 0,
    "catalog": true
@@ -476,18 +484,14 @@
    "name": "Cerradura eléctrica Phillips/Assa Abloy 321",
    "spec": "321-DCBI-ABG: cerradura eléctrica de sobreponer, izquierda, con botón",
    "img": "img/a321.jpg",
-   "price": 979,
+   "price": 969,
    "market": {
     "ml": {
      "p": 1088,
      "u": "https://www.mercadolibre.com.mx/p/MLM42735401"
-    },
-    "amz": {
-     "p": 1150.69,
-     "u": "https://www.amazon.com.mx/dp/B08876ZTCF"
     }
    },
-   "save": 109
+   "save": 119
   },
   {
    "id": "accessrim",
@@ -501,10 +505,6 @@
     "ml": {
      "p": 770,
      "u": "https://www.mercadolibre.com.mx/p/MLM35014119"
-    },
-    "amz": {
-     "p": 891.6,
-     "u": "https://www.amazon.com.mx/dp/B0C8LTJNPD"
     }
    },
    "save": 151
@@ -521,13 +521,9 @@
     "ml": {
      "p": 1035,
      "u": "https://www.mercadolibre.com.mx/up/MLMU415071649"
-    },
-    "amz": {
-     "p": 843.58,
-     "u": "https://www.amazon.com.mx/dp/B09R42H4QR"
     }
    },
-   "save": 124.58
+   "save": 316
   },
   {
    "id": "apmag600",
@@ -539,15 +535,11 @@
    "price": 669,
    "market": {
     "ml": {
-     "p": 1074,
+     "p": 1082,
      "u": "https://www.mercadolibre.com.mx/up/MLMU5186179124"
-    },
-    "amz": {
-     "p": 721.79,
-     "u": "https://www.amazon.com.mx/dp/B07W4FJX71"
     }
    },
-   "save": 52.79
+   "save": 413
   },
   {
    "id": "ym280",
@@ -591,11 +583,11 @@
    "price": 699,
    "market": {
     "ml": {
-     "p": 925,
+     "p": 901,
      "u": "https://www.mercadolibre.com.mx/p/MLM36266205"
     }
    },
-   "save": 226
+   "save": 202
   },
   {
    "id": "utp6lp",
@@ -604,7 +596,7 @@
    "name": "Bobina UTP Cat6 Linkedpro 305 m",
    "spec": "PRO-CAT-6-PLUSW: cobre, alto desempeño, flexible, certificada UL, blanca",
    "img": "img/s88746.jpg",
-   "price": 4209,
+   "price": 4199,
    "market": {},
    "save": 0,
    "catalog": true
@@ -616,7 +608,7 @@
    "name": "Bobina UTP Cat6 exterior Linkedpro 305 m",
    "spec": "PRO-CAT-6-EXT-LITEW: para exterior, certificada UL, blanca",
    "img": "img/s166499.jpg",
-   "price": 4499,
+   "price": 4489,
    "market": {},
    "save": 0,
    "catalog": true
@@ -640,7 +632,7 @@
    "name": "Bobina UTP Cat6 Hikvision 305 m (CCA)",
    "spec": "DS-1LN6U-W/CCA: 24 AWG, uso interior, cobre con aluminio",
    "img": "img/s165752.jpg",
-   "price": 1639,
+   "price": 1629,
    "market": {},
    "save": 0,
    "catalog": true
@@ -664,7 +656,7 @@
    "name": "Bobina UTP Cat5e Saxxon 305 m",
    "spec": "OUTPCAT5E: 100% cobre, bobinado Reelex, gris, interior",
    "img": "img/t10482.jpg",
-   "price": 3559,
+   "price": 3549,
    "market": {},
    "save": 0,
    "catalog": true
@@ -700,7 +692,7 @@
    "name": "Bobina UTP Cat6 Dahua 305 m",
    "spec": "PFM920I-6UN-C: 100% cobre, blanca, interior",
    "img": "img/t79085.jpg",
-   "price": 4339,
+   "price": 4329,
    "market": {},
    "save": 0,
    "catalog": true
@@ -712,7 +704,7 @@
    "name": "Bobina UTP Cat6 exterior Saxxon 305 m",
    "spec": "OUTP6COP305NE: 100% cobre, cubierta LDPE para exterior",
    "img": "img/t21454.jpg",
-   "price": 4239,
+   "price": 4229,
    "market": {},
    "save": 0,
    "catalog": true
@@ -772,7 +764,7 @@
    "name": "Hikvision DVR 16 canales 3K Lite",
    "spec": "IDS-7216HQHI-M1/XT: 5 MP Lite, + 8 IP, reconocimiento facial",
    "img": "img/s230034.jpg",
-   "price": 3619,
+   "price": 3609,
    "market": {},
    "save": 0,
    "catalog": true
@@ -796,7 +788,7 @@
    "name": "Dahua DVR 8 canales 1080p",
    "spec": "XVR1B08-I/T: WizSense Lite, + 2 IP, audio bidireccional",
    "img": "img/t75780.jpg",
-   "price": 1419,
+   "price": 1409,
    "market": {},
    "save": 0,
    "catalog": true
@@ -880,7 +872,7 @@
    "name": "Hikvision domo IP 4 MP",
    "spec": "DS-2CD1143G3-LIU: 2.8 mm, IR 30 m, PoE, exterior IP67",
    "img": "img/s257189.jpg",
-   "price": 2159,
+   "price": 2149,
    "market": {},
    "save": 0,
    "catalog": true
@@ -964,7 +956,7 @@
    "name": "Ubiquiti antena sectorial 5 GHz 19 dBi",
    "spec": "AM-5G19-120: airMAX, 120°, para estación base",
    "img": "img/s10413.jpg",
-   "price": 3589,
+   "price": 3579,
    "market": {},
    "save": 0,
    "catalog": true
@@ -1024,7 +1016,7 @@
    "name": "TXPRO antena parabólica 5 GHz 28 dBi",
    "spec": "TXP-D4865-28: 4.8–6.5 GHz, conectores RP-SMA",
    "img": "img/s153445.jpg",
-   "price": 4149,
+   "price": 4139,
    "market": {},
    "save": 0,
    "catalog": true
@@ -1096,7 +1088,7 @@
    "name": "Ubiquiti NanoBeam 5AC Gen2",
    "spec": "NBE-5AC-GEN2: airMAX AC 5 GHz, antena 19 dBi, hasta 450 Mbps",
    "img": "img/t10569.jpg",
-   "price": 3039,
+   "price": 3029,
    "market": {},
    "save": 0,
    "catalog": true
@@ -1108,7 +1100,7 @@
    "name": "Ubiquiti PowerBeam 5AC ISO Gen2",
    "spec": "PBE-5AC-ISO-GEN2: airMAX AC 5 GHz, 25 dBi, aislamiento de ruido, 450 Mbps",
    "img": "img/t21856.jpg",
-   "price": 4239,
+   "price": 4229,
    "market": {},
    "save": 0,
    "catalog": true
@@ -1168,7 +1160,7 @@
    "name": "Ubiquiti Rocket Prism 5AC Gen2",
    "spec": "RP-5AC-GEN2: radio conectorizado airMAX AC Prism 5 GHz, hasta 500 Mbps",
    "img": "img/t10723.jpg",
-   "price": 7539,
+   "price": 7529,
    "market": {},
    "save": 0,
    "catalog": true
@@ -1192,7 +1184,7 @@
    "name": "Ubiquiti airFiber 5XHD",
    "spec": "AF-5XHD: radio carrier 5 GHz conectorizado, hasta 1 Gbps",
    "img": "img/t19057.jpg",
-   "price": 11439,
+   "price": 11429,
    "market": {},
    "save": 0,
    "catalog": true
@@ -1204,7 +1196,7 @@
    "name": "Ubiquiti airFiber 5XHD kit 30 dBi",
    "spec": "AF-5XHD-30-S45: radio AF-5XHD + antena 30 dBi, enlace PtP hasta 500 Mbps",
    "img": "img/t63792.jpg",
-   "price": 14819,
+   "price": 14799,
    "market": {},
    "save": 0,
    "catalog": true
@@ -1216,7 +1208,7 @@
    "name": "Ubiquiti airFiber 5XHD kit 34 dBi",
    "spec": "AF-5XHD-34-S45: radio AF-5XHD + antena 34 dBi, enlace PtP hasta 500 Mbps",
    "img": "img/t63797.jpg",
-   "price": 19859,
+   "price": 19839,
    "market": {},
    "save": 0,
    "catalog": true
@@ -1228,7 +1220,7 @@
    "name": "Ubiquiti airFiber 60 XG",
    "spec": "AF60-XG: radio 60 GHz de largo alcance, hasta 6 Gbps",
    "img": "img/t68275.jpg",
-   "price": 28559,
+   "price": 28529,
    "market": {},
    "save": 0,
    "catalog": true
@@ -1252,7 +1244,7 @@
    "name": "Ubiquiti antena omni 5 GHz 10 dBi",
    "spec": "AMO-5G10: omnidireccional airMAX 2x2 MIMO",
    "img": "img/t14985.jpg",
-   "price": 3099,
+   "price": 3089,
    "market": {},
    "save": 0,
    "catalog": true
@@ -1264,7 +1256,7 @@
    "name": "Ubiquiti UISP Horn 30°",
    "spec": "UISP-HORN: sectorial tipo horn 19.5 dBi, alto aislamiento",
    "img": "img/t63562.jpg",
-   "price": 5819,
+   "price": 5809,
    "market": {},
    "save": 0,
    "catalog": true
@@ -1276,7 +1268,7 @@
    "name": "Ubiquiti RocketDish 5 GHz 34 dBi",
    "spec": "RD-5G34: antena direccional para enlaces de largo alcance",
    "img": "img/t8289.jpg",
-   "price": 7149,
+   "price": 7139,
    "market": {},
    "save": 0,
    "catalog": true
@@ -1300,7 +1292,7 @@
    "name": "Ubiquiti antena airFiber 5 GHz 34 dBi",
    "spec": "AF-5G34-S45: direccional para AF-5X / AF-5XHD",
    "img": "img/t8688.jpg",
-   "price": 8739,
+   "price": 8729,
    "market": {},
    "save": 0,
    "catalog": true
@@ -1408,7 +1400,7 @@
    "name": "TP-Link Tapo C520WS",
    "spec": "Cámara Wi-Fi exterior PTZ 2K (4 MP), seguimiento de movimiento, IP65",
    "img": "img/s250364.jpg",
-   "price": 1209,
+   "price": 1199,
    "market": {},
    "save": 0,
    "catalog": true
@@ -1540,7 +1532,7 @@
    "name": "Hikvision domo IP 4 MP con micrófonos",
    "spec": "DS-2CD2143G2-LIS2U: AcuSense, Dual Light 30 m, 2 micrófonos, PoE",
    "img": "img/s228599.jpg",
-   "price": 2749,
+   "price": 2739,
    "market": {},
    "save": 0,
    "catalog": true
@@ -1576,7 +1568,7 @@
    "name": "Hikvision NVR 16 canales PoE 8K",
    "spec": "DS-7616NI-M2/16P: 16 puertos PoE, 2 discos duros, AcuSense",
    "img": "img/s213741.jpg",
-   "price": 19019,
+   "price": 18999,
    "market": {},
    "save": 0,
    "catalog": true
@@ -1612,7 +1604,7 @@
    "name": "Grandstream GRP2612P",
    "spec": "Teléfono IP 4 líneas, pantalla a color 2.4\", PoE",
    "img": "img/s169712.jpg",
-   "price": 1129,
+   "price": 1119,
    "market": {},
    "save": 0,
    "catalog": true
@@ -1648,7 +1640,7 @@
    "name": "Grandstream WP810",
    "spec": "Teléfono IP inalámbrico Wi-Fi, 2 líneas, batería recargable",
    "img": "img/s185726.jpg",
-   "price": 1929,
+   "price": 1919,
    "market": {},
    "save": 0,
    "catalog": true
@@ -1660,7 +1652,7 @@
    "name": "Grandstream DP750",
    "spec": "Estación base DECT VoIP, hasta 5 teléfonos inalámbricos",
    "img": "img/s86817.jpg",
-   "price": 1279,
+   "price": 1269,
    "market": {},
    "save": 0,
    "catalog": true
@@ -1684,7 +1676,7 @@
    "name": "Grandstream conmutador UCM6301",
    "spec": "IP-PBX hasta 500 usuarios y 75 llamadas simultáneas, 1 FXO / 1 FXS",
    "img": "img/s192162.jpg",
-   "price": 7139,
+   "price": 7129,
    "market": {},
    "save": 0,
    "catalog": true
@@ -1696,7 +1688,7 @@
    "name": "Grandstream conmutador UCM6302",
    "spec": "IP-PBX hasta 1000 usuarios y 150 llamadas simultáneas, 2 FXO / 2 FXS",
    "img": "img/s192217.jpg",
-   "price": 8879,
+   "price": 8869,
    "market": {},
    "save": 0,
    "catalog": true
@@ -1708,7 +1700,7 @@
    "name": "Hikvision DVR 4 canales 3K Lite (serie S1)",
    "spec": "DS-7204HQHI-S1/XT: 5 MP Lite, + 2 IP, reconocimiento facial, audio bidireccional, salida 4K",
    "img": "img/s255326.jpg",
-   "price": 1999,
+   "price": 2019,
    "market": {},
    "save": 0,
    "catalog": true
@@ -1720,7 +1712,7 @@
    "name": "Hikvision DVR 8 canales 3K Lite (serie S1)",
    "spec": "DS-7208HQHI-S1/XT: 5 MP Lite, + 4 IP, reconocimiento facial, audio bidireccional, salida 4K",
    "img": "img/s255327.jpg",
-   "price": 3029,
+   "price": 3059,
    "market": {},
    "save": 0,
    "catalog": true
@@ -1732,7 +1724,7 @@
    "name": "Hikvision DVR 4 canales 4K (serie S1)",
    "spec": "DS-7204HUHI-S1/XT: 8 MP (4K), + 4 IP, reconocimiento facial, audio bidireccional",
    "img": "img/s255329.jpg",
-   "price": 3059,
+   "price": 3089,
    "market": {},
    "save": 0,
    "catalog": true
@@ -1744,7 +1736,7 @@
    "name": "Hikvision DVR 8 canales 4K (serie S1)",
    "spec": "DS-7208HUHI-S1/XT: 8 MP (4K), + 8 IP, reconocimiento facial, audio bidireccional",
    "img": "img/s255330.jpg",
-   "price": 5269,
+   "price": 5329,
    "market": {},
    "save": 0,
    "catalog": true
@@ -1756,7 +1748,7 @@
    "name": "Hikvision bala IP 2 MP Dual Light",
    "spec": "DS-2CD1023G3-LIU: lente 2.8 mm, luz dual 30 m, AcuSense Lite, IP67, PoE",
    "img": "img/s257186.jpg",
-   "price": 1179,
+   "price": 1189,
    "market": {},
    "save": 0,
    "catalog": true
@@ -1768,7 +1760,7 @@
    "name": "Hikvision bala IP 4 MP Dual Light con micrófono",
    "spec": "DS-2CD1043G3-LIUF: lente 2.8 mm, IR + luz blanca 30 m, micrófono, AcuSense Lite, IP67, PoE",
    "img": "img/s257188.jpg",
-   "price": 2159,
+   "price": 2189,
    "market": {},
    "save": 0,
    "catalog": true
@@ -1780,7 +1772,7 @@
    "name": "Hikvision bala IP 4 MP Smart Hybrid Light",
    "spec": "DS-2CD3041G3-LIUF: HikAI-ISP, WDR 120 dB, detección de personas y vehículos, micrófono, IP67, PoE",
    "img": "img/s256309.jpg",
-   "price": 3609,
+   "price": 3649,
    "market": {},
    "save": 0,
    "catalog": true
@@ -1792,7 +1784,7 @@
    "name": "HiLook domo PTZ TurboHD 1080p 15X",
    "spec": "DX2-360TURBO-15X(E): zoom óptico 15X, 100 m IR, exterior IP66, WDR 120 dB",
    "img": "img/s256046.jpg",
-   "price": 4569,
+   "price": 4619,
    "market": {},
    "save": 0,
    "catalog": true
@@ -1804,7 +1796,7 @@
    "name": "Kit HiLook IP 2 MP 4 cámaras bala",
    "spec": "KIT-IP4B-2MP: NVR 4 canales con 4 puertos PoE + 4 cámaras IP bala para exterior",
    "img": "img/s263592.jpg",
-   "price": 3829,
+   "price": 3869,
    "market": {},
    "save": 0,
    "catalog": true
@@ -1816,7 +1808,7 @@
    "name": "Kit HiLook IP 2 MP 4 cámaras turret",
    "spec": "KIT-IP4T-2MP: NVR 4 canales con 4 PoE+ + 4 cámaras IP turret exterior, IR 20 m, IP67",
    "img": "img/s263586.jpg",
-   "price": 3939,
+   "price": 3979,
    "market": {},
    "save": 0,
    "catalog": true
@@ -1828,7 +1820,7 @@
    "name": "Kit EZVIZ Wi-Fi 4 cámaras 2 MP",
    "spec": "KIT/CSX5S/4W: NVR Wi-Fi 4 canales + 4 cámaras bala exterior IP67, visión nocturna a color",
    "img": "img/s255241.jpg",
-   "price": 3649,
+   "price": 3749,
    "market": {},
    "save": 0,
    "catalog": true
@@ -1840,7 +1832,7 @@
    "name": "Kit EZVIZ Wi-Fi 8 cámaras 3 MP",
    "spec": "KIT/CSX5S/8W: NVR Wi-Fi 8 canales + 4 cámaras interior y 4 exterior, detección de personas",
    "img": "img/s255266.jpg",
-   "price": 6309,
+   "price": 6289,
    "market": {},
    "save": 0,
    "catalog": true
@@ -1852,7 +1844,7 @@
    "name": "TP-Link Wi-Fi Mesh AC1200 (2 piezas)",
    "spec": "HC220-G5 2-pack: doble banda 1.2 Gbps, EasyMesh, MU-MIMO, puertos Gigabit",
    "img": "img/s255046.jpg",
-   "price": 1979,
+   "price": 1999,
    "market": {},
    "save": 0,
    "catalog": true
@@ -1876,7 +1868,7 @@
    "name": "Ruijie switch PoE+ 7 puertos (4 PoE+)",
    "spec": "RG-ES207GS-LP: 4 PoE+ 40 W, 1 SFP, gestión cloud, modo CCTV, sin ventilador",
    "img": "img/s254648.jpg",
-   "price": 849,
+   "price": 859,
    "market": {},
    "save": 0,
    "catalog": true
@@ -1888,7 +1880,7 @@
    "name": "Ruijie switch PoE+ 11 puertos (8 PoE+)",
    "spec": "RG-ES211GS-P: 8 PoE+ 120 W, 1 SFP, gestión cloud, sin ventilador, metálico",
    "img": "img/s254643.jpg",
-   "price": 2129,
+   "price": 2149,
    "market": {},
    "save": 0,
    "catalog": true
@@ -1900,7 +1892,7 @@
    "name": "Ruijie switch PoE para exterior 7 puertos",
    "spec": "RG-ES207GS-PI-OD: IP65, PoE/PoE+/PoE++ 60 W, 2 SFP, gestión cloud",
    "img": "img/s254645.jpg",
-   "price": 1359,
+   "price": 1379,
    "market": {},
    "save": 0,
    "catalog": true

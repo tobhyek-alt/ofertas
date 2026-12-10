@@ -233,7 +233,7 @@ footer .stamp{color:#a9bfd9;font-size:13px}
   <section class="blk" id="tienda"><div class="in">
     <p class="kicker">Tienda de equipo</p>
     <h2>Compra el equipo a precio de distribuidor</h2>
-    <p class="sub">En los productos marcados en verde te mostramos lo que cuestan hoy en Mercado Libre y Amazon, para que compares.</p>
+    <p class="sub">En los productos marcados en verde te mostramos lo que cuestan hoy en Mercado Libre, para que compares.</p>
     <div class="shop">
       <aside class="side">
         <div class="h">Departamentos</div>
@@ -271,7 +271,7 @@ footer .stamp{color:#a9bfd9;font-size:13px}
   <div class="in">
     <div class="col"><b id="footName">IT Integraciones Tecnológicas</b><br>Redes, telecomunicaciones y seguridad.<br>Mérida, Yucatán · Soporte remoto a todo México.</div>
     <div class="col"><b>Contacto</b><br><span id="footWa">WhatsApp</span><br>Envíos: <span id="footShip">se cotizan por WhatsApp</span><br><a id="fullCat" href="catalogo.html" hidden>Ver catálogo completo →</a></div>
-    <div class="col"><span id="note">Precios en pesos mexicanos con IVA incluido. Los precios de Mercado Libre y Amazon son los más bajos que encontramos en la fecha indicada y pueden cambiar. Existencias sujetas a confirmación.</span><br><span class="stamp" id="stamp"></span></div>
+    <div class="col"><span id="note">Precios en pesos mexicanos con IVA incluido. Los precios de Mercado Libre son los más bajos que encontramos en la fecha indicada y pueden cambiar. Existencias sujetas a confirmación.</span><br><span class="stamp" id="stamp"></span></div>
   </div>
 </footer>
 
@@ -324,7 +324,7 @@ function card(p){
     : `<div class="cmp">${Object.entries(p.market).map(([s,o])=>`<a href="${esc(o.u)}" target="_blank" rel="noopener"><span><span class="dot" style="background:${MK[s].c}"></span>En ${MK[s].n}</span><s>${money(o.p)}</s></a>`).join('')}</div>`;
   return `<article class="card">
     <div class="pic">${p.img?`<img src="${esc(p.img)}" alt="${esc(p.name)}" loading="lazy">`:ICON}</div>
-    ${p.catalog?'':`<span class="badge">Ahorras ${money(Math.round(p.save))} vs. ML y Amazon</span>`}
+    ${p.catalog?'':`<span class="badge">Ahorras ${money(Math.round(p.save))} vs. Mercado Libre</span>`}
     <div class="cat">${esc(CATS[p.cat]||'')}</div>
     <h3>${esc(p.name)}</h3>
     <div class="spec">${esc(p.spec)}</div>
@@ -382,7 +382,7 @@ function renderCart(){
   const msg=orderText(ids,total,ship,inst);
   $('tot').innerHTML=`<div class="row big"><span>Subtotal</span><span>${money(+total.toFixed(2))}</span></div>
     <div class="row"><span>Envío</span><span>${esc(shipTxt)}</span></div>
-    ${saved>0?`<div class="row good"><span>Ahorras contra marketplaces</span><span>${money(Math.round(saved))}</span></div>`:''}
+    ${saved>0?`<div class="row good"><span>Ahorras contra Mercado Libre</span><span>${money(Math.round(saved))}</span></div>`:''}
     <label class="instchk"><input type="checkbox" id="inst" ${inst?'checked':''}><span>Quiero que me lo instalen<small>${esc(instZone)}. Te cotizamos la instalación por WhatsApp.</small></span></label>
     <label class="shiplbl" for="shipTo">¿Dónde lo recibes? Ciudad o código postal</label>
     <input class="shipin" id="shipTo" placeholder="Ej. Mérida, 97000" value="${esc(ship)}">
@@ -428,7 +428,7 @@ function boot(){
   $('stamp').textContent='Precios revisados el '+DATA.updatedLabel+'.';
   const wins=P.filter(p=>!p.catalog).length;
   $('kN').textContent=`${P.length} productos en línea`;
-  $('kWin').textContent= wins ? `${wins} más baratos que en Mercado Libre y Amazon` : 'Precios revisados a diario';
+  $('kWin').textContent= wins ? `${wins} más baratos que en Mercado Libre` : 'Precios revisados a diario';
   $('doorShop').textContent=`${P.length} productos de Hikvision, Ubiquiti, TP-Link, MikroTik, Grandstream y más.`;
   renderServices(); renderDepts(); renderChips();
   $('depts').onclick=e=>{const b=e.target.closest('.dept'); if(!b) return; state.dept=b.dataset.dept; state.cat='all'; state.shown=PAGE; renderDepts(); renderChips(); render();};
