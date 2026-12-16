@@ -401,7 +401,7 @@ function renderCart(){
   $('copyOrder').onclick = async ()=>{ const m=orderText(ids,total,$('shipTo').value,$('inst').checked); try{ await navigator.clipboard.writeText(m); toast('Pedido copiado. Pégalo en tu mensaje.'); }catch(e){ toast('No se pudo copiar automáticamente.'); } };
 }
 function orderText(ids,total,ship,inst){
-  const lines=ids.map(id=>{const p=P.find(x=>x.id===id); return `• ${cart[id]} x ${p.name} — ${money(p.price)} c/u`;});
+  const lines=ids.map(id=>{const p=P.find(x=>x.id===id); return `• ${cart[id]} x ${p.name} — ${money(p.price)} c/u (Ref: ${String(p.id).toUpperCase()})`;});
   return `${hello()}quiero cotizar:\n${lines.join('\n')}\nSubtotal: ${money(+total.toFixed(2))}\n${inst?'Instalación: sí, quiero que me lo instalen (por cotizar)':'Envío: '+((ship||'').trim()?'a '+ship.trim()+' (por cotizar)':'por cotizar, te digo mi ciudad')}${inst&&(ship||'').trim()?'\nLugar: '+ship.trim():''}\n(Precios vistos el ${DATA.updatedLabel})`;
 }
 function toast(t){ const el=$('toast'); el.textContent=t; el.hidden=false; clearTimeout(el._t); el._t=setTimeout(()=>el.hidden=true,2200); }
