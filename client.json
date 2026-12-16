@@ -68,22 +68,6 @@
    "save": 780
   },
   {
-   "id": "k40",
-   "cat": "acc",
-   "icon": "finger",
-   "name": "ZKTeco K40",
-   "spec": "Checador biométrico de huella, TCP/IP y USB, 1,000 huellas",
-   "img": null,
-   "price": 1779,
-   "market": {
-    "ml": {
-     "p": 1968.0,
-     "u": "https://www.mercadolibre.com.mx/up/MLMU6372808468"
-    }
-   },
-   "save": 189.0
-  },
-  {
    "id": "mb10",
    "cat": "acc",
    "icon": "face",
