@@ -337,7 +337,13 @@
      "u": "https://www.mercadolibre.com.mx/p/MLM33999108"
     }
    },
-   "save": 171.0
+   "save": 171.0,
+   "disco": [
+    "wd1",
+    "wd2"
+   ],
+   "discoTxt": "Disco duro no incluido. Elige uno:",
+   "graba": 6.0
   },
   {
    "id": "wd1",
@@ -1864,7 +1870,13 @@
    "price": 3899,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "disco": [
+    "wd1",
+    "wd2"
+   ],
+   "discoTxt": "Disco duro no incluido. Elige uno:",
+   "graba": 6.0
   },
   {
    "id": "kitip4t",
@@ -1876,7 +1888,13 @@
    "price": 4009,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "disco": [
+    "wd1",
+    "wd2"
+   ],
+   "discoTxt": "Disco duro no incluido. Elige uno:",
+   "graba": 6.0
   },
   {
    "id": "ezkit4w",
@@ -1888,7 +1906,13 @@
    "price": 3779,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "disco": [
+    "wd1",
+    "wd2"
+   ],
+   "discoTxt": "Disco duro no incluido. Elige uno:",
+   "graba": 6.0
   },
   {
    "id": "ezkit8w",
@@ -1900,7 +1924,14 @@
    "price": 6329,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "disco": [
+    "wd1",
+    "wd2"
+   ],
+   "discoTxt": "Disco duro no incluido. Elige uno:",
+   "discoRec": "wd2",
+   "graba": 16
   },
   {
    "id": "deco220",
@@ -2253,7 +2284,13 @@
    "price": 4229,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "disco": [
+    "wd1",
+    "wd2"
+   ],
+   "discoTxt": "Disco duro no incluido. Elige uno:",
+   "graba": 8
   },
   {
    "id": "imps3d3",
@@ -2313,7 +2350,13 @@
    "market": {},
    "save": 0,
    "catalog": true,
-   "g": "cam"
+   "g": "cam",
+   "disco": [
+    "wd1",
+    "wd2"
+   ],
+   "discoTxt": "Disco duro no incluido. Elige uno:",
+   "graba": 3.0
   },
   {
    "id": "hik2wifi",
@@ -2326,7 +2369,13 @@
    "market": {},
    "save": 0,
    "catalog": true,
-   "g": "cam"
+   "g": "cam",
+   "disco": [
+    "imsd64",
+    "imsd128"
+   ],
+   "discoTxt": "Graba en memoria microSD, no incluida. Elige una:",
+   "discoRec": "imsd128"
   },
   {
    "id": "dah4ia",
@@ -2339,7 +2388,13 @@
    "market": {},
    "save": 0,
    "catalog": true,
-   "g": "cam"
+   "g": "cam",
+   "disco": [
+    "wd1",
+    "wd2"
+   ],
+   "discoTxt": "Disco duro no incluido. Elige uno:",
+   "graba": 6.0
   },
   {
    "id": "dah4color",
@@ -2352,7 +2407,13 @@
    "market": {},
    "save": 0,
    "catalog": true,
-   "g": "cam"
+   "g": "cam",
+   "disco": [
+    "wd1",
+    "wd2"
+   ],
+   "discoTxt": "Disco duro no incluido. Elige uno:",
+   "graba": 6.0
   },
   {
    "id": "hik4cv",
@@ -2365,7 +2426,13 @@
    "market": {},
    "save": 0,
    "catalog": true,
-   "g": "cam"
+   "g": "cam",
+   "disco": [
+    "wd1",
+    "wd2"
+   ],
+   "discoTxt": "Disco duro no incluido. Elige uno:",
+   "graba": 6.0
   },
   {
    "id": "hik3kdl",
@@ -2378,7 +2445,14 @@
    "market": {},
    "save": 0,
    "catalog": true,
-   "g": "cam"
+   "g": "cam",
+   "disco": [
+    "wd1",
+    "wd2"
+   ],
+   "discoTxt": "Disco duro no incluido. Elige uno:",
+   "discoRec": "wd2",
+   "graba": 12
   },
   {
    "id": "hl8cam",
@@ -2391,7 +2465,14 @@
    "market": {},
    "save": 0,
    "catalog": true,
-   "g": "cam"
+   "g": "cam",
+   "disco": [
+    "wd1",
+    "wd2"
+   ],
+   "discoTxt": "Disco duro no incluido. Elige uno:",
+   "discoRec": "wd2",
+   "graba": 12.0
   },
   {
    "id": "hikwifi4tb",
@@ -2430,7 +2511,12 @@
    "market": {},
    "save": 0,
    "catalog": true,
-   "g": "cam"
+   "g": "cam",
+   "disco": [
+    "imsd64",
+    "imsd128"
+   ],
+   "discoTxt": "Graba en memoria microSD o en la nube; la memoria no viene incluida. Elige una:"
   },
   {
    "id": "rjenl500",

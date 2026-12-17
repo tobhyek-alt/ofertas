@@ -86,6 +86,7 @@ section.blk{padding:52px 0 8px}
 .svfoot{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin-top:14px;color:var(--muted);font-size:14px}
 .svfoot a{font-weight:700}
 .kg{margin:26px 0 12px;font-size:19px}.kit .sp{display:block;color:var(--muted);font-size:13px;line-height:1.35;margin:2px 0 4px}
+.rec{background:#fff7e6;border:1px solid #f3d9a4;border-radius:10px;padding:7px 10px;font-size:12.5px;line-height:1.4;margin:6px 0 8px;color:#5a4a2a}.rec b{font-weight:700}.rec a{color:var(--link);font-weight:700}.rec .ok{color:#11823b;font-weight:700}.rec ul{list-style:none;margin:5px 0 3px;padding:0}.rec li{padding:3px 0}.rec li.rec1 a{font-weight:800}.rec .star{background:#11823b;color:#fff;border-radius:999px;padding:1px 7px;font-size:11px;font-weight:700;white-space:nowrap}.rec .mas,.rec .dd,.rec small{color:#7a6a4a}.rec small{display:block;font-size:11px}
 .kits{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
 .kit{background:#fff;border:1px solid var(--line);border-radius:20px;padding:18px;display:flex;gap:16px;align-items:center}
 .kit .ph{width:112px;height:112px;flex:none;display:grid;place-items:center}
@@ -387,12 +388,24 @@ function render(){
   renderKits();
   renderCart();
 }
+// Disco duro o memoria que el kit no incluye: se recomienda uno de la tienda y se agrega con un clic
+function recBox(p){
+  if(!p.disco) return '';
+  const opts=[].concat(p.disco).map(id=>P.find(x=>x.id===id)).filter(Boolean);   // precios vivos de la tienda
+  if(!opts.length) return '';
+  const tb=r=>{const m=r.name.match(/(\d+)\s*TB/i); return m?+m[1]:0;};
+  const dias=r=>{ const t=tb(r); if(!t||!p.graba) return ''; const d=Math.floor(t*931/(p.graba*10.8)); return ` · aprox. ${d} días`; };
+  const base=opts[0].price;
+  const row=(r,i)=>{ const n=cart[r.id]||0, rec=p.discoRec===r.id, extra=i&&r.price>base?` <span class="mas">(+${money(r.price-base)})</span>`:'';
+    return `<li class="${rec?'rec1':''}"><a href="#" class="recadd" data-id="${esc(r.id)}">${esc(r.name.replace(/^Disco /,''))} · ${money(r.price)}</a>${extra}<span class="dd">${dias(r)}</span>${rec?' <span class="star">★ Recomendado</span>':''}${n?' <span class="ok">✓ En tu pedido</span>':''}</li>`; };
+  return `<div class="rec"><b>💾 ${esc(p.discoTxt||'Disco duro no incluido.')}</b><ul>${opts.map(row).join('')}</ul>${p.graba?'<small>Días estimados grabando las 24 h; con grabación por movimiento dura más.</small>':''}</div>`;
+}
 function renderKits(){
   const kits = P.filter(p=>p.cat==='kit');
   $('paquetes').hidden = !kits.length;
   const G=[['cam','Cámaras de seguridad'],['ptp','Enlaces inalámbricos (internet o cámaras entre edificios)'],['wifi','Wi-Fi para toda la casa o negocio'],['acc','Control de acceso y cerraduras']];
   const card=p=>`<div class="kit"><div class="ph">${p.img?`<img src="${esc(p.img)}" alt="${esc(p.name)}" loading="lazy">`:ICON}</div>
-    <div class="bd"><span class="nm">${esc(p.name)}</span><span class="sp">${esc(p.spec||'')}</span><span class="pr">${money(p.price)} <small>equipo</small></span><span class="ins">+ instalación por cotizar</span>${addBtn(p,'kitadd')}</div></div>`;
+    <div class="bd"><span class="nm">${esc(p.name)}</span><span class="sp">${esc(p.spec||'')}</span><span class="pr">${money(p.price)} <small>equipo</small></span><span class="ins">+ instalación por cotizar</span>${recBox(p)}${addBtn(p,'kitadd')}</div></div>`;
   $('kits').className='';
   $('kits').innerHTML = G.map(([g,t])=>{const L=kits.filter(p=>(p.g||'cam')===g).sort((a,b)=>a.price-b.price); return L.length?`<h3 class="kg">${t}</h3><div class="kits">${L.map(card).join('')}</div>`:''}).join('');
 }
@@ -483,7 +496,7 @@ function boot(){
   $('q').oninput=e=>{state.q=e.target.value; state.shown=PAGE; render();};
   $('sort').onchange=e=>{state.sort=e.target.value; render();};
   $('more').onclick=()=>{ state.shown+=PAGE; render(); };
-  document.body.addEventListener('click', e=>{ const b=e.target.closest('.add'); if(b) addToCart(b.dataset.id); });
+  document.body.addEventListener('click', e=>{ const b=e.target.closest('.add'); if(b) addToCart(b.dataset.id); const r=e.target.closest('.recadd'); if(r){ e.preventDefault(); addToCart(r.dataset.id); } });
   $('items').onclick=e=>{const b=e.target.closest('[data-q]'); if(!b) return; const id=b.dataset.q; cart[id]=Math.max(0,(cart[id]||0)+(+b.dataset.d)); saveCart(); render();};
   const open=()=>{$('drawer').hidden=false;};
   $('openCart').onclick=open; $('openCart2').onclick=open;
