@@ -248,7 +248,7 @@
    "icon": "router",
    "name": "MikroTik hAP ax lite",
    "spec": "Router Wi-Fi 6 2.4 GHz, 4 puertos Gigabit (L41G-2axD)",
-   "img": null,
+   "img": "img/hapaxlite.jpg",
    "price": 1469,
    "market": {
     "ml": {
