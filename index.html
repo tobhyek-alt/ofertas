@@ -68,6 +68,8 @@ section.blk{padding:52px 0 8px}
 .kicker{margin:0;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--link)}
 .blk h2{margin:6px 0 6px;font-size:clamp(24px,3vw,32px)}
 .blk .sub{margin:0 0 22px;color:var(--muted);font-size:16px;line-height:1.5}
+.soon{background:#fff;border:1px dashed var(--line);border-radius:20px;padding:34px 28px;text-align:center}
+.soon h2{margin:8px 0 10px}.soon .sub{max-width:640px;margin:0 auto 22px!important}.soon .cta{display:inline-block}
 .doors{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:16px}
 .door{text-decoration:none;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:8px}
 .door.hi{border:2px solid var(--link);padding:23px}
@@ -83,6 +85,7 @@ section.blk{padding:52px 0 8px}
 .sv a{margin-top:auto;padding-top:8px;font-weight:700;font-size:14px;text-decoration:none}
 .svfoot{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin-top:14px;color:var(--muted);font-size:14px}
 .svfoot a{font-weight:700}
+.kg{margin:26px 0 12px;font-size:19px}.kit .sp{display:block;color:var(--muted);font-size:13px;line-height:1.35;margin:2px 0 4px}
 .kits{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
 .kit{background:#fff;border:1px solid var(--line);border-radius:20px;padding:18px;display:flex;gap:16px;align-items:center}
 .kit .ph{width:112px;height:112px;flex:none;display:grid;place-items:center}
@@ -222,7 +225,7 @@ footer .stamp{color:#a9bfd9;font-size:13px}
       <a class="door hi" href="#paquetes">
         <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#0a6f96" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="15" height="10" rx="2"/><path d="m17 10 5-3v10l-5-3"/></svg>
         <span class="t">Equipo con instalación</span>
-        <span class="d">Kits de cámaras listos para tu casa o negocio. Tú eliges, nosotros lo dejamos funcionando.</span>
+        <span class="d">Kits de cámaras, Wi-Fi, enlaces y control de acceso. Tú eliges, nosotros lo dejamos funcionando.</span>
         <span class="go">Ver paquetes →</span>
       </a>
       <a class="door" href="#tienda">
@@ -244,7 +247,7 @@ footer .stamp{color:#a9bfd9;font-size:13px}
 
   <section class="blk" id="paquetes"><div class="in">
     <p class="kicker">Paquetes con instalación</p>
-    <h2>Cámaras listas para tu casa o negocio</h2>
+    <h2>Paquetes listos para tu casa o negocio</h2>
     <p class="sub" id="kitSub">Precio del equipo a la vista. La instalación se cotiza según el lugar.</p>
     <div class="kits" id="kits"></div>
   </div></section>
@@ -319,6 +322,9 @@ const DEPTS = [
 const ORDER = DEPTS.flatMap(d=>d[2]);
 const rank = c => { const i=ORDER.indexOf(c); return i<0?99:i; };
 const deptOf = c => (DEPTS.find(d=>d[2].includes(c))||DEPTS[DEPTS.length-1])[0];
+// Los kits de enlaces, Wi-Fi y acceso van en su departamento (g), no en Videovigilancia
+const KITDEPT = {ptp:'enlaces', wifi:'redes', acc:'acceso'};
+const deptP = p => (p.cat==='kit' && KITDEPT[p.g]) || deptOf(p.cat);
 const MK = {ml:{n:'Mercado Libre',c:'var(--ml)'}, amz:{n:'Amazon',c:'var(--amz)'}};
 const ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="#0a6f96" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><rect x="4" y="5" width="16" height="14" rx="3"/><path d="M8 10h8M8 14h5"/></svg>';
 const PAGE = 24;
@@ -357,17 +363,17 @@ function card(p){
 }
 function filtered(){
   const q=state.q.trim().toLowerCase();
-  return P.filter(p=>state.dept==='all'||deptOf(p.cat)===state.dept)
+  return P.filter(p=>state.dept==='all'||deptP(p)===state.dept)
     .filter(p=>state.cat==='all'||p.cat===state.cat)
     .filter(p=>!q||(p.name+' '+p.spec+' '+(CATS[p.cat]||'')).toLowerCase().includes(q));
 }
 function renderChips(){
-  const pool = P.filter(p=>state.dept==='all'||deptOf(p.cat)===state.dept);
+  const pool = P.filter(p=>state.dept==='all'||deptP(p)===state.dept);
   const cats=[...new Set(pool.map(p=>p.cat))].sort((a,b)=>rank(a)-rank(b));
   $('chips').innerHTML=[['all','Todo'],...cats.map(c=>[c,CATS[c]||c])].map(([k,v])=>`<button class="chip" data-cat="${k}" aria-pressed="${k===state.cat}">${esc(v)}</button>`).join('');
 }
 function renderDepts(){
-  const n = id => id==='all' ? P.length : P.filter(p=>deptOf(p.cat)===id).length;
+  const n = id => id==='all' ? P.length : P.filter(p=>deptP(p)===id).length;
   const list=[['all','Todos']].concat(DEPTS.map(d=>[d[0],d[1]])).filter(([id])=>n(id)>0);
   $('depts').innerHTML=list.map(([id,name])=>`<button class="dept" data-dept="${id}" aria-pressed="${id===state.dept}">${name}<span>${n(id)}</span></button>`).join('');
 }
@@ -382,10 +388,13 @@ function render(){
   renderCart();
 }
 function renderKits(){
-  const kits = P.filter(p=>p.cat==='kit').sort((a,b)=>a.price-b.price);
+  const kits = P.filter(p=>p.cat==='kit');
   $('paquetes').hidden = !kits.length;
-  $('kits').innerHTML = kits.map(p=>`<div class="kit"><div class="ph">${p.img?`<img src="${esc(p.img)}" alt="${esc(p.name)}" loading="lazy">`:ICON}</div>
-    <div class="bd"><span class="nm">${esc(p.name)}</span><span class="pr">${money(p.price)} <small>equipo</small></span><span class="ins">+ instalación por cotizar</span>${addBtn(p,'kitadd')}</div></div>`).join('');
+  const G=[['cam','Cámaras de seguridad'],['ptp','Enlaces inalámbricos (internet o cámaras entre edificios)'],['wifi','Wi-Fi para toda la casa o negocio'],['acc','Control de acceso y cerraduras']];
+  const card=p=>`<div class="kit"><div class="ph">${p.img?`<img src="${esc(p.img)}" alt="${esc(p.name)}" loading="lazy">`:ICON}</div>
+    <div class="bd"><span class="nm">${esc(p.name)}</span><span class="sp">${esc(p.spec||'')}</span><span class="pr">${money(p.price)} <small>equipo</small></span><span class="ins">+ instalación por cotizar</span>${addBtn(p,'kitadd')}</div></div>`;
+  $('kits').className='';
+  $('kits').innerHTML = G.map(([g,t])=>{const L=kits.filter(p=>(p.g||'cam')===g).sort((a,b)=>a.price-b.price); return L.length?`<h3 class="kg">${t}</h3><div class="kits">${L.map(card).join('')}</div>`:''}).join('');
 }
 function renderCart(){
   const ids=Object.keys(cart).filter(id=>cart[id]>0 && P.find(p=>p.id===id));
@@ -435,6 +444,20 @@ function renderServices(){
   $('svcGrid').innerHTML=SERVICES.map(([t,l])=>`<div class="sv"><b>${t}</b><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul>${wa?`<a href="${waLink(hello()+'me interesa: '+t)}" target="_blank" rel="noopener">Cotizar por WhatsApp →</a>`:''}</div>`).join('');
 }
 function addToCart(id){ cart[id]=(cart[id]||0)+1; saveCart(); render(); toast('Agregado a tu pedido'); }
+// Interruptor de la tienda (store.tienda=false en data.json): oculta la venta de equipo suelto y deja un aviso.
+function shopOff(){
+  const ask=waNum()?waLink(hello()+'quiero cotizar un equipo.'):'#contacto';
+  const tgt=waNum()?' target="_blank" rel="noopener"':'';
+  document.querySelectorAll('nav a[href="#tienda"]').forEach(a=>a.remove());
+  const g=document.querySelector('.hero .cta.ghost'); if(g){ g.href='#paquetes'; g.textContent='Ver paquetes con instalación'; }
+  const lead=document.querySelector('.hero .lead'); if(lead) lead.textContent='Instalamos, configuramos y damos soporte a tus cámaras, redes, enlaces y telefonía. Si necesitas equipo, también te lo conseguimos: pídenos precio por WhatsApp.';
+  $('kN').textContent='Equipo de marcas líderes'; $('kWin').textContent='Hikvision, Ubiquiti, TP-Link, MikroTik';
+  const d=document.querySelector('.door[href="#tienda"]');
+  if(d){ d.href=ask; if(waNum()){d.target='_blank'; d.rel='noopener';}
+    d.querySelector('.t').textContent='Cotizar equipo'; $('doorShop').textContent='Dinos la marca o el modelo que buscas y te pasamos precio y disponibilidad.'; d.querySelector('.go').textContent='Cotizar por WhatsApp →'; }
+  const box=document.querySelector('#tienda .in'); [...box.children].forEach(c=>c.hidden=true);
+  box.insertAdjacentHTML('beforeend',`<div class="soon"><p class="kicker">Tienda de equipo</p><h2>Nuestra tienda en línea abre muy pronto</h2><p class="sub">Mientras tanto, cotiza cualquier equipo por WhatsApp: cámaras, grabadores, redes, enlaces inalámbricos, control de acceso y telefonía IP. Te respondemos con precio y disponibilidad.</p><a class="cta main" href="${ask}"${tgt}>Cotizar equipo por WhatsApp</a></div>`);
+}
 function boot(){
   const st=DATA.store||{};
   if (st.name){ $('storeName').textContent=st.name; $('footName').textContent=st.name; document.title=st.name+' — Soporte especializado en redes, telecomunicaciones y seguridad'; }
@@ -453,6 +476,7 @@ function boot(){
   $('kN').textContent=`${P.length} productos en línea`;
   $('kWin').textContent= wins ? `${wins} más baratos que en Mercado Libre` : 'Precios revisados a diario';
   $('doorShop').textContent=`${P.length} productos de Hikvision, Ubiquiti, TP-Link, MikroTik, Grandstream y más.`;
+  if (st.tienda===false) shopOff();
   renderServices(); renderDepts(); renderChips();
   $('depts').onclick=e=>{const b=e.target.closest('.dept'); if(!b) return; state.dept=b.dataset.dept; state.cat='all'; state.shown=PAGE; renderDepts(); renderChips(); render();};
   $('chips').onclick=e=>{const b=e.target.closest('.chip'); if(!b) return; state.cat=b.dataset.cat; state.shown=PAGE; renderChips(); render();};
