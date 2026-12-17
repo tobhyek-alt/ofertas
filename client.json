@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16T16:30:00-06:00",
- "updatedLabel": "16 de diciembre de 2026, 16:30 h",
+ "updated": "2026-12-17T12:14:00-06:00",
+ "updatedLabel": "17 de diciembre de 2026, 12:14 h",
  "store": {
   "name": "IT Integraciones Tecnológicas",
   "whatsapp": "+52 999 348 8801",
@@ -74,14 +74,14 @@
    "name": "ZKTeco MB10",
    "spec": "Terminal de asistencia y acceso con rostro y huella",
    "img": "img/mb10.jpg",
-   "price": 2469,
+   "price": 2479,
    "market": {
     "ml": {
      "p": 4360.0,
      "u": "https://www.mercadolibre.com.mx/p/MLM39369173"
     }
    },
-   "save": 1891.0
+   "save": 1881.0
   },
   {
    "id": "p100",
@@ -106,11 +106,11 @@
    "price": 4489,
    "market": {
     "ml": {
-     "p": 5619.0,
+     "p": 6099.0,
      "u": "https://www.mercadolibre.com.mx/p/MLM23436897"
     }
    },
-   "save": 1130.0,
+   "save": 1610.0,
    "ficha": "https://www.tp-link.com/mx/home-networking/deco/deco-x20/"
   },
   {
@@ -146,14 +146,14 @@
    "name": "Ubiquiti PowerBeam 5AC Gen2",
    "spec": "Radio airMAX AC 5 GHz con plato de 25 dBi para enlaces de larga distancia",
    "img": "img/pbe.jpg",
-   "price": 3529,
+   "price": 3539,
    "market": {
     "ml": {
      "p": 3762.0,
      "u": "https://www.mercadolibre.com.mx/p/MLM31064071"
     }
    },
-   "save": 233.0,
+   "save": 223.0,
    "ficha": "https://techspecs.ui.com/uisp/wireless/powerbeam-5ac"
   },
   {
@@ -176,10 +176,14 @@
    "name": "TP-Link CPE210",
    "spec": "CPE de exterior 2.4 GHz, 9 dBi, 300 Mbps, Pharos",
    "img": "img/cpe210.jpg",
-   "price": 899,
-   "market": {},
-   "save": 0,
-   "catalog": true,
+   "price": 909,
+   "market": {
+    "ml": {
+     "p": 1092.0,
+     "u": "https://articulo.mercadolibre.com.mx/MLM-1976464297"
+    }
+   },
+   "save": 183.0,
    "ficha": "https://www.tp-link.com/mx/business-networking/pharos-cpe/cpe210/"
   },
   {
@@ -206,14 +210,14 @@
    "name": "TP-Link Archer AX23",
    "spec": "Router Wi-Fi 6 AX1800 doble banda, 4 antenas",
    "img": "img/ax23.jpg",
-   "price": 1239,
+   "price": 1249,
    "market": {
     "ml": {
      "p": 1549.0,
      "u": "https://www.mercadolibre.com.mx/p/MLM19864195"
     }
    },
-   "save": 310.0,
+   "save": 300.0,
    "ficha": "https://www.tp-link.com/mx/home-networking/wifi-router/archer-ax23/"
   },
   {
@@ -223,7 +227,7 @@
    "name": "TP-Link Archer AX53",
    "spec": "Router Wi-Fi 6 AX3000 doble banda, puertos Gigabit",
    "img": "img/ax53.jpg",
-   "price": 1219,
+   "price": 1229,
    "market": {},
    "save": 0,
    "catalog": true,
@@ -236,7 +240,7 @@
    "name": "MikroTik hAP ax²",
    "spec": "Router Wi-Fi 6 doble banda, 5 puertos Gigabit, PoE-out, RouterOS v7",
    "img": "img/hapax2.jpg",
-   "price": 2909,
+   "price": 3849,
    "market": {},
    "save": 0,
    "catalog": true,
@@ -252,11 +256,11 @@
    "price": 1469,
    "market": {
     "ml": {
-     "p": 1830.0,
+     "p": 1835.0,
      "u": "https://www.mercadolibre.com.mx/p/MLM2129318104"
     }
    },
-   "save": 361.0,
+   "save": 366.0,
    "ficha": "https://mikrotik.com/product/hap_ax_lite"
   },
   {
@@ -269,11 +273,11 @@
    "price": 1569,
    "market": {
     "ml": {
-     "p": 2061.0,
+     "p": 2066.0,
      "u": "https://www.mercadolibre.com.mx/p/MLM2130344948"
     }
    },
-   "save": 492.0,
+   "save": 497.0,
    "ficha": "https://mikrotik.com/product/RB952Ui-5ac2nD"
   },
   {
@@ -316,11 +320,11 @@
    "price": 4009,
    "market": {
     "ml": {
-     "p": 5379,
+     "p": 5379.0,
      "u": "https://www.mercadolibre.com.mx/up/MLMU5670899979"
     }
    },
-   "save": 1370,
+   "save": 1370.0,
    "ficha": "https://www.hikvision.com/es-la/products/IP-Products/Network-Video-Recorders/Pro-Series/ds-7608ni-q1-8p/"
   },
   {
@@ -352,7 +356,7 @@
    "name": "Disco WD Purple 1 TB",
    "spec": "WD11PURZ: disco de 3.5\" para videovigilancia 24/7, SATA",
    "img": "img/wd1.jpg",
-   "price": 3679,
+   "price": 3689,
    "market": {},
    "save": 0,
    "catalog": true,
@@ -365,7 +369,7 @@
    "name": "Disco WD Purple 2 TB",
    "spec": "WD23PURZ: disco de 3.5\" para videovigilancia 24/7, SATA",
    "img": "img/wd2.jpg",
-   "price": 3869,
+   "price": 3879,
    "market": {},
    "save": 0,
    "catalog": true,
@@ -378,14 +382,14 @@
    "name": "Disco WD Purple 4 TB",
    "spec": "WD44PURZ: disco de 3.5\" para videovigilancia 24/7, SATA",
    "img": "img/wd4.jpg",
-   "price": 5069,
+   "price": 5079,
    "market": {
     "ml": {
-     "p": 6562.0,
+     "p": 6565.0,
      "u": "https://www.mercadolibre.com.mx/p/MLM66287085"
     }
    },
-   "save": 1493.0,
+   "save": 1486.0,
    "ficha": "https://www.westerndigital.com/products/internal-drives/wd-purple-sata-hdd?sku=WD44PURZ"
   },
   {
@@ -479,13 +483,9 @@
    "spec": "321-DCBI-ABG: cerradura eléctrica de sobreponer, izquierda, con botón",
    "img": "img/a321.jpg",
    "price": 979,
-   "market": {
-    "ml": {
-     "p": 1033.0,
-     "u": "https://www.mercadolibre.com.mx/p/MLM42735401"
-    }
-   },
-   "save": 54.0
+   "market": {},
+   "save": 0,
+   "catalog": true
   },
   {
    "id": "accessrim",
@@ -513,11 +513,11 @@
    "price": 719,
    "market": {
     "ml": {
-     "p": 1035,
+     "p": 1035.0,
      "u": "https://www.mercadolibre.com.mx/up/MLMU415071649"
     }
    },
-   "save": 316,
+   "save": 316.0,
    "ficha": "https://www.hikvision.com/es-la/products/Access-Control-Products/accessories/magnetic-locks/ds-k4h258s/"
   },
   {
@@ -578,11 +578,11 @@
    "price": 699,
    "market": {
     "ml": {
-     "p": 903.0,
+     "p": 894.0,
      "u": "https://www.mercadolibre.com.mx/p/MLM36266205"
     }
    },
-   "save": 204.0
+   "save": 195.0
   },
   {
    "id": "utp6lp",
@@ -651,7 +651,7 @@
    "name": "Bobina UTP Cat5e Saxxon 305 m",
    "spec": "OUTPCAT5E: 100% cobre, bobinado Reelex, gris, interior",
    "img": "img/utp5sax.jpg",
-   "price": 3569,
+   "price": 3579,
    "market": {},
    "save": 0,
    "catalog": true
@@ -663,7 +663,7 @@
    "name": "Bobina UTP Cat6 Saxxon 305 m",
    "spec": "OUTP6COP305BC: 100% cobre, bobinado Reelex, blanca, interior",
    "img": "img/utp6sax.jpg",
-   "price": 4089,
+   "price": 4099,
    "market": {},
    "save": 0,
    "catalog": true
@@ -675,7 +675,7 @@
    "name": "Bobina UTP Cat5e Saxxon 305 m (CCA)",
    "spec": "OUTP5ECCA305BC: cobre con aluminio, blanca, interior",
    "img": "img/utp5cca.jpg",
-   "price": 989,
+   "price": 999,
    "market": {},
    "save": 0,
    "catalog": true
@@ -687,7 +687,7 @@
    "name": "Bobina UTP Cat6 Dahua 305 m",
    "spec": "PFM920I-6UN-C: 100% cobre, blanca, interior",
    "img": "img/utp6dah.jpg",
-   "price": 4349,
+   "price": 4359,
    "market": {},
    "save": 0,
    "catalog": true,
@@ -700,7 +700,7 @@
    "name": "Bobina UTP Cat6 exterior Saxxon 305 m",
    "spec": "OUTP6COP305NE: 100% cobre, cubierta LDPE para exterior",
    "img": "img/utp6saxext.jpg",
-   "price": 4249,
+   "price": 4259,
    "market": {},
    "save": 0,
    "catalog": true
@@ -802,7 +802,7 @@
    "name": "Dahua DVR 4 canales 5 MP Lite",
    "spec": "XVR5104HS-I3/T: WizSense, + 2 IP, audio bidireccional",
    "img": "img/dvr4dah5.jpg",
-   "price": 1729,
+   "price": 1739,
    "market": {},
    "save": 0,
    "catalog": true,
@@ -815,7 +815,7 @@
    "name": "Dahua DVR 4 canales 4K",
    "spec": "XVR5104HS-4KL-I3/T: WizSense, H.265+, audio bidireccional",
    "img": "img/dvr4dah4k.jpg",
-   "price": 2479,
+   "price": 2489,
    "market": {},
    "save": 0,
    "catalog": true,
@@ -967,7 +967,7 @@
    "name": "Ubiquiti antena sectorial 5 GHz 19 dBi",
    "spec": "AM-5G19-120: airMAX, 120°, para estación base",
    "img": "img/am5g19.jpg",
-   "price": 3599,
+   "price": 3609,
    "market": {},
    "save": 0,
    "catalog": true,
@@ -993,7 +993,7 @@
    "name": "Ubiquiti antena omni 5 GHz 13 dBi",
    "spec": "AMO-5G13: omnidireccional airMAX 2x2 MIMO",
    "img": "img/amo5g13.jpg",
-   "price": 4089,
+   "price": 4099,
    "market": {},
    "save": 0,
    "catalog": true,
@@ -1006,7 +1006,7 @@
    "name": "Ubiquiti RocketDish 5 GHz 30 dBi",
    "spec": "RD-5G30-LW: antena direccional para enlaces de largo alcance",
    "img": "img/rd5g30.jpg",
-   "price": 2709,
+   "price": 2719,
    "market": {},
    "save": 0,
    "catalog": true,
@@ -1069,7 +1069,7 @@
    "name": "Ubiquiti NanoStation M5",
    "spec": "NSM5: airMAX 5 GHz, antena 16 dBi, 2 puertos, hasta 150 Mbps",
    "img": "img/nsm5.jpg",
-   "price": 2429,
+   "price": 2439,
    "market": {},
    "save": 0,
    "catalog": true,
@@ -1121,7 +1121,7 @@
    "name": "Ubiquiti PowerBeam 5AC ISO Gen2",
    "spec": "PBE-5AC-ISO-GEN2: airMAX AC 5 GHz, 25 dBi, aislamiento de ruido, 450 Mbps",
    "img": "img/pbeiso.jpg",
-   "price": 4249,
+   "price": 4259,
    "market": {},
    "save": 0,
    "catalog": true,
@@ -1134,7 +1134,7 @@
    "name": "Ubiquiti LiteAP AC 120°",
    "spec": "LAP-120: punto de acceso airMAX AC 5 GHz, sectorial 16 dBi 120°",
    "img": "img/lap120.jpg",
-   "price": 2669,
+   "price": 2679,
    "market": {},
    "save": 0,
    "catalog": true,
@@ -1147,7 +1147,7 @@
    "name": "Ubiquiti LiteAP GPS 90°",
    "spec": "LAP-GPS: punto de acceso airMAX AC 5 GHz, sectorial 17 dBi 90°, sincronía GPS",
    "img": "img/lapgps.jpg",
-   "price": 3299,
+   "price": 3309,
    "market": {},
    "save": 0,
    "catalog": true,
@@ -1186,7 +1186,7 @@
    "name": "Ubiquiti Rocket Prism 5AC Gen2",
    "spec": "RP-5AC-GEN2: radio conectorizado airMAX AC Prism 5 GHz, hasta 500 Mbps",
    "img": "img/rp5ac.jpg",
-   "price": 7559,
+   "price": 7579,
    "market": {},
    "save": 0,
    "catalog": true,
@@ -1199,7 +1199,7 @@
    "name": "Ubiquiti LTU Pro",
    "spec": "LTU-PRO: cliente PtMP LTU 5 GHz, antena 24 dBi",
    "img": "img/ltupro.jpg",
-   "price": 5499,
+   "price": 5519,
    "market": {},
    "save": 0,
    "catalog": true,
@@ -1264,7 +1264,7 @@
    "name": "Ubiquiti antena sectorial 2.4 GHz 15 dBi",
    "spec": "AM-2G15-120: airMAX, 120°, compatible con Rocket M2",
    "img": "img/am2g15.jpg",
-   "price": 3539,
+   "price": 3549,
    "market": {},
    "save": 0,
    "catalog": true,
@@ -1290,7 +1290,7 @@
    "name": "Ubiquiti UISP Horn 30°",
    "spec": "UISP-HORN: sectorial tipo horn 19.5 dBi, alto aislamiento",
    "img": "img/uisphorn.jpg",
-   "price": 7779,
+   "price": 7799,
    "market": {},
    "save": 0,
    "catalog": true,
@@ -1303,7 +1303,7 @@
    "name": "Ubiquiti RocketDish 5 GHz 34 dBi",
    "spec": "RD-5G34: antena direccional para enlaces de largo alcance",
    "img": "img/rd5g34.jpg",
-   "price": 8339,
+   "price": 8359,
    "market": {},
    "save": 0,
    "catalog": true,
@@ -1329,7 +1329,7 @@
    "name": "Ubiquiti antena airFiber 5 GHz 34 dBi",
    "spec": "AF-5G34-S45: direccional para AF-5X / AF-5XHD",
    "img": "img/af5g34.jpg",
-   "price": 8759,
+   "price": 8779,
    "market": {},
    "save": 0,
    "catalog": true,
@@ -2020,11 +2020,11 @@
    "price": 579,
    "market": {
     "ml": {
-     "p": 707.0,
+     "p": 663.0,
      "u": "https://www.mercadolibre.com.mx/p/MLM45943443"
     }
    },
-   "save": 128.0,
+   "save": 84.0,
    "ficha": "https://www.imou.com/es/product/detail/ranger-mini"
   },
   {
@@ -2034,7 +2034,7 @@
    "name": "Imou Ranger 2C Pro 5MP",
    "spec": "IPC-S2CN-5R1S: Wi-Fi interior 5 MP, detección de sonidos, llamada con un botón",
    "img": "img/imr2c5.jpg",
-   "price": 629,
+   "price": 639,
    "market": {},
    "save": 0,
    "catalog": true,
@@ -2047,14 +2047,14 @@
    "name": "Imou Ranger Dual Pro 10MP",
    "spec": "IPC-S2XEN-10M0S: Wi-Fi interior doble lente 10 MP, detección de sonidos, llamada con un botón",
    "img": "img/imrdual10.jpg",
-   "price": 1129,
+   "price": 1139,
    "market": {
     "ml": {
-     "p": 1147,
-     "u": "https://www.mercadolibre.com.mx/up/MLMU3861058328"
+     "p": 1265.0,
+     "u": "https://articulo.mercadolibre.com.mx/MLM-4731161464"
     }
    },
-   "save": 18,
+   "save": 126.0,
    "ficha": "https://www.imou.com/en/product/detail/ranger-dual-pro"
   },
   {
@@ -2091,9 +2091,13 @@
    "spec": "IPC-K7FN-5H0WE: exterior Wi-Fi con giro 5 MP, color de noche, luces disuasivas rojo-azul",
    "img": "img/imcrusc5.jpg",
    "price": 1179,
-   "market": {},
-   "save": 0,
-   "catalog": true
+   "market": {
+    "ml": {
+     "p": 1679.0,
+     "u": "https://articulo.mercadolibre.com.mx/MLM-3907011267"
+    }
+   },
+   "save": 500.0
   },
   {
    "id": "imcrdual8",
@@ -2102,14 +2106,10 @@
    "name": "Imou Cruiser Dual 8MP",
    "spec": "IPC-S7XN-8M0WED: exterior Wi-Fi doble lente (fijo + giratorio), visión nocturna a color",
    "img": "img/imcrdual8.jpg",
-   "price": 1489,
-   "market": {
-    "ml": {
-     "p": 1699.0,
-     "u": "https://www.mercadolibre.com.mx/p/MLM47790251"
-    }
-   },
-   "save": 210.0,
+   "price": 1499,
+   "market": {},
+   "save": 0,
+   "catalog": true,
    "ficha": "https://www.imou.com/es/product/detail/cruiser-dual"
   },
   {
@@ -2119,7 +2119,7 @@
    "name": "Imou Cruiser Dual 10MP",
    "spec": "IPC-S7XN-10M0WED: exterior doble lente 5 + 5 MP, Wi-Fi 6, visión nocturna a color",
    "img": "img/imcrdual10.jpg",
-   "price": 1499,
+   "price": 1509,
    "market": {},
    "save": 0,
    "catalog": true,
@@ -2132,7 +2132,7 @@
    "name": "Imou Cruiser Triple 11MP",
    "spec": "IPC-S7UN-11M0WED: exterior Wi-Fi triple lente, color de noche, seguimiento automático",
    "img": "img/imcrtriple.jpg",
-   "price": 1809,
+   "price": 1819,
    "market": {},
    "save": 0,
    "catalog": true,
@@ -2185,9 +2185,13 @@
    "spec": "IPC-K9DCN-3T0WE: cámara Wi-Fi con batería y panel solar incluido, sin cables",
    "img": "img/imcell3c.jpg",
    "price": 2049,
-   "market": {},
-   "save": 0,
-   "catalog": true
+   "market": {
+    "ml": {
+     "p": 2135.0,
+     "u": "https://articulo.mercadolibre.com.mx/MLM-6131776584"
+    }
+   },
+   "save": 86.0
   },
   {
    "id": "imcellpt4g",
@@ -2196,14 +2200,14 @@
    "name": "Imou Cell PT 4G con panel solar 3MP",
    "spec": "IPC-K9EN-3T0TE: cámara con giro y chip 4G (sin Wi-Fi), batería y panel solar incluido",
    "img": "img/imcellpt4g.jpg",
-   "price": 2039,
+   "price": 2049,
    "market": {
     "ml": {
-     "p": 2094.0,
+     "p": 2084.0,
      "u": "https://www.mercadolibre.com.mx/up/MLMU5473019179"
     }
    },
-   "save": 55.0
+   "save": 35.0
   },
   {
    "id": "imkitbulsd",
@@ -2281,7 +2285,7 @@
    "name": "Kit Imou PoE: NVR + 4 cámaras 3MP",
    "spec": "NVR N110-4P de 10 canales con 4 PoE + 4 cámaras bala PS3D 3 MP color 24/7",
    "img": "img/imkitpoe4.jpg",
-   "price": 4229,
+   "price": 4239,
    "market": {},
    "save": 0,
    "catalog": true,
@@ -2302,11 +2306,11 @@
    "price": 639,
    "market": {
     "ml": {
-     "p": 712.0,
+     "p": 847.0,
      "u": "https://www.mercadolibre.com.mx/p/MLM73208875"
     }
    },
-   "save": 73.0,
+   "save": 208.0,
    "ficha": "https://www.imou.com/en/product/detail/ps3d-5mp"
   },
   {
@@ -2316,7 +2320,7 @@
    "name": "Imou NVR 10 canales con 4 PoE",
    "spec": "NVR-N110-4P-8A0E: H.265, 4 puertos PoE, búsqueda inteligente",
    "img": "img/imnvr4p.jpg",
-   "price": 2249,
+   "price": 2259,
    "market": {},
    "save": 0,
    "catalog": true,
@@ -2332,11 +2336,11 @@
    "price": 489,
    "market": {
     "ml": {
-     "p": 667.0,
+     "p": 691.0,
      "u": "https://www.mercadolibre.com.mx/p/MLM77927536"
     }
    },
-   "save": 178.0,
+   "save": 202.0,
    "ficha": "https://www.imou.com/en/product/detail/sf106p"
   },
   {
@@ -2403,7 +2407,7 @@
    "name": "Kit Dahua 4 cámaras a color con audio",
    "spec": "DVR 4 canales + 4 cámaras Full Color 2 MP con micrófono: imagen a color de noche",
    "img": "img/dah4color.jpg",
-   "price": 3199,
+   "price": 3209,
    "market": {},
    "save": 0,
    "catalog": true,
@@ -2494,7 +2498,7 @@
    "name": "Kit Imou Omni (PoE + Wi-Fi)",
    "spec": "NVR 10 canales + 2 cámaras PoE + 2 cámaras Wi-Fi PT, con disco duro",
    "img": "img/imouomni.jpg",
-   "price": 8379,
+   "price": 8399,
    "market": {},
    "save": 0,
    "catalog": true,
@@ -2551,7 +2555,7 @@
    "name": "Enlace TP-Link Omada 5 GHz hasta 1 km",
    "spec": "EAP211-Bridge KIT: par preconfigurado, 867 Mbps, exterior IP65",
    "img": "img/eap211k.jpg",
-   "price": 3399,
+   "price": 3409,
    "market": {},
    "save": 0,
    "catalog": true,
@@ -2577,7 +2581,7 @@
    "name": "Enlace TP-Link Omada 5 GHz hasta 5 km",
    "spec": "EAP215-Bridge KIT: par preconfigurado, 867 Mbps, exterior IP65",
    "img": "img/eap215k.jpg",
-   "price": 4019,
+   "price": 4029,
    "market": {},
    "save": 0,
    "catalog": true,
@@ -2733,7 +2737,7 @@
    "name": "Control de acceso Dahua Wi-Fi + 50 tarjetas",
    "spec": "ASI2201H-DW: lector con teclado, app y 50 tarjetas de regalo",
    "img": "img/dahasi.jpg",
-   "price": 2679,
+   "price": 2689,
    "market": {},
    "save": 0,
    "catalog": true,
