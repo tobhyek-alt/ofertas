@@ -347,7 +347,13 @@
     "wd2"
    ],
    "discoTxt": "Disco duro no incluido. Elige uno:",
-   "graba": 6.0
+   "graba": 6.0,
+   "incluye": [
+    "1 DVR de 4 canales 1080p Lite",
+    "4 cámaras bala metálicas 1080p",
+    "1 fuente de poder para las 4 cámaras",
+    "4 cables siameses de 18 m (video y corriente)"
+   ]
   },
   {
    "id": "wd1",
@@ -1876,7 +1882,11 @@
     "wd2"
    ],
    "discoTxt": "Disco duro no incluido. Elige uno:",
-   "graba": 6.0
+   "graba": 6.0,
+   "incluye": [
+    "1 NVR de 4 canales con 4 puertos PoE+",
+    "4 cámaras IP bala 2 MP para exterior"
+   ]
   },
   {
    "id": "kitip4t",
@@ -1894,7 +1904,11 @@
     "wd2"
    ],
    "discoTxt": "Disco duro no incluido. Elige uno:",
-   "graba": 6.0
+   "graba": 6.0,
+   "incluye": [
+    "1 NVR de 4 canales con 4 puertos PoE+",
+    "4 cámaras IP turret 2 MP para exterior"
+   ]
   },
   {
    "id": "ezkit4w",
@@ -1912,7 +1926,11 @@
     "wd2"
    ],
    "discoTxt": "Disco duro no incluido. Elige uno:",
-   "graba": 6.0
+   "graba": 6.0,
+   "incluye": [
+    "1 NVR Wi-Fi de 4 canales",
+    "4 cámaras bala Wi-Fi 2 MP para exterior"
+   ]
   },
   {
    "id": "ezkit8w",
@@ -1931,7 +1949,12 @@
    ],
    "discoTxt": "Disco duro no incluido. Elige uno:",
    "discoRec": "wd2",
-   "graba": 16
+   "graba": 16,
+   "incluye": [
+    "1 NVR Wi-Fi de 8 canales",
+    "4 cámaras Wi-Fi 3 MP para exterior",
+    "4 cámaras Wi-Fi 3 MP para interior"
+   ]
   },
   {
    "id": "deco220",
@@ -2219,7 +2242,11 @@
    "price": 1239,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "incluye": [
+    "1 cámara bullet Wi-Fi 3 MP",
+    "1 memoria microSD de 64 GB"
+   ]
   },
   {
    "id": "imkitcrsd",
@@ -2231,7 +2258,11 @@
    "price": 1559,
    "market": {},
    "save": 0,
-   "catalog": true
+   "catalog": true,
+   "incluye": [
+    "1 cámara PT Wi-Fi 5 MP (gira y sigue movimiento)",
+    "1 memoria microSD de 64 GB"
+   ]
   },
   {
    "id": "imnvrw10",
@@ -2294,7 +2325,17 @@
     "wd2"
    ],
    "discoTxt": "Disco duro no incluido. Elige uno:",
-   "graba": 8
+   "graba": 8,
+   "incluye": [
+    "4 cámaras IP PoE de 3 MP",
+    "1 NVR con 4 puertos PoE",
+    "1 adaptador de corriente para el NVR",
+    "1 mouse",
+    "1 cable de corriente y 1 cable de datos SATA (para el disco)",
+    "1 cable Ethernet",
+    "Guía de inicio rápido",
+    "Tornillería de instalación"
+   ]
   },
   {
    "id": "imps3d3",
@@ -2360,7 +2401,13 @@
     "wd2"
    ],
    "discoTxt": "Disco duro no incluido. Elige uno:",
-   "graba": 3.0
+   "graba": 3.0,
+   "incluye": [
+    "1 DVR de 4 canales 1080p Lite con detección de personas",
+    "2 cámaras bala con luz dual, micrófono y bocina",
+    "2 fuentes de poder",
+    "Accesorios de conexión"
+   ]
   },
   {
    "id": "hik2wifi",
@@ -2379,7 +2426,12 @@
     "imsd128"
    ],
    "discoTxt": "Graba en memoria microSD, no incluida. Elige una:",
-   "discoRec": "imsd128"
+   "discoRec": "imsd128",
+   "incluye": [
+    "1 grabador Wi-Fi de 4 canales (graba en microSD)",
+    "2 cámaras bala Wi-Fi 2 MP con sus 2 fuentes",
+    "1 cable de red"
+   ]
   },
   {
    "id": "dah4ia",
@@ -2398,7 +2450,12 @@
     "wd2"
    ],
    "discoTxt": "Disco duro no incluido. Elige uno:",
-   "graba": 6.0
+   "graba": 6.0,
+   "incluye": [
+    "1 DVR WizSense de 4 canales con IA",
+    "4 cámaras bala 2 MP con luz dual",
+    "Manual y póliza de garantía"
+   ]
   },
   {
    "id": "dah4color",
@@ -2417,7 +2474,12 @@
     "wd2"
    ],
    "discoTxt": "Disco duro no incluido. Elige uno:",
-   "graba": 6.0
+   "graba": 6.0,
+   "incluye": [
+    "1 DVR de 4 canales",
+    "4 cámaras bala Full Color 2 MP con micrófono",
+    "Manual y póliza de garantía"
+   ]
   },
   {
    "id": "hik4cv",
@@ -2436,7 +2498,14 @@
     "wd2"
    ],
    "discoTxt": "Disco duro no incluido. Elige uno:",
-   "graba": 6.0
+   "graba": 6.0,
+   "incluye": [
+    "1 DVR de 4 canales",
+    "4 cámaras bala ColorVu 1080p",
+    "1 fuente de poder",
+    "4 transceptores de video",
+    "4 conectores de corriente"
+   ]
   },
   {
    "id": "hik3kdl",
@@ -2456,7 +2525,13 @@
    ],
    "discoTxt": "Disco duro no incluido. Elige uno:",
    "discoRec": "wd2",
-   "graba": 12
+   "graba": 12,
+   "incluye": [
+    "1 DVR de 4 canales 3K (5 MP)",
+    "4 cámaras bala 5 MP con luz dual y audio bidireccional",
+    "1 fuente de poder tipo pulpo",
+    "4 cables siameses de 18 m (video y corriente)"
+   ]
   },
   {
    "id": "hl8cam",
@@ -2476,7 +2551,13 @@
    ],
    "discoTxt": "Disco duro no incluido. Elige uno:",
    "discoRec": "wd2",
-   "graba": 12.0
+   "graba": 12.0,
+   "incluye": [
+    "1 DVR de 8 canales 1080p Lite",
+    "8 cámaras bala metálicas 1080p",
+    "2 fuentes de poder de 4 canales",
+    "8 cables de 20 m"
+   ]
   },
   {
    "id": "hikwifi4tb",
@@ -2489,7 +2570,13 @@
    "market": {},
    "save": 0,
    "catalog": true,
-   "g": "cam"
+   "g": "cam",
+   "incluye": [
+    "1 NVR Wi-Fi de 4 canales",
+    "4 cámaras bala Wi-Fi con sus 4 fuentes",
+    "1 disco duro de 1 TB",
+    "1 cable HDMI y 1 cable de red"
+   ]
   },
   {
    "id": "imouomni",
@@ -2502,7 +2589,13 @@
    "market": {},
    "save": 0,
    "catalog": true,
-   "g": "cam"
+   "g": "cam",
+   "incluye": [
+    "1 NVR de 10 canales",
+    "2 cámaras PoE",
+    "2 cámaras Wi-Fi PT (giran)",
+    "1 disco duro de 1 TB"
+   ]
   },
   {
    "id": "tapoc425",
@@ -2520,7 +2613,13 @@
     "imsd64",
     "imsd128"
    ],
-   "discoTxt": "Graba en memoria microSD o en la nube; la memoria no viene incluida. Elige una:"
+   "discoTxt": "Graba en memoria microSD o en la nube; la memoria no viene incluida. Elige una:",
+   "incluye": [
+    "1 cámara Tapo C425 con batería",
+    "1 panel solar Tapo A201",
+    "Soporte, cable de extensión y cable de carga",
+    "Tornillería y guía de instalación"
+   ]
   },
   {
    "id": "rjenl500",
@@ -2533,7 +2632,13 @@
    "market": {},
    "save": 0,
    "catalog": true,
-   "g": "ptp"
+   "g": "ptp",
+   "incluye": [
+    "2 radios de 2.4 GHz con antena de 8 dBi (par preconfigurado)",
+    "2 adaptadores de 12 V e inyectores PoE",
+    "4 abrazaderas y plantilla de montaje",
+    "Manual de usuario"
+   ]
   },
   {
    "id": "hikenl5",
@@ -2546,7 +2651,11 @@
    "market": {},
    "save": 0,
    "catalog": true,
-   "g": "ptp"
+   "g": "ptp",
+   "incluye": [
+    "2 equipos preconfigurados (transmisor y receptor)",
+    "2 inyectores PoE con su fuente"
+   ]
   },
   {
    "id": "eap211k",
@@ -2559,7 +2668,12 @@
    "market": {},
    "save": 0,
    "catalog": true,
-   "g": "ptp"
+   "g": "ptp",
+   "incluye": [
+    "2 equipos EAP211-Bridge preconfigurados",
+    "Adaptadores PoE",
+    "Kit de montaje en poste"
+   ]
   },
   {
    "id": "rjenl5km",
@@ -2572,7 +2686,13 @@
    "market": {},
    "save": 0,
    "catalog": true,
-   "g": "ptp"
+   "g": "ptp",
+   "incluye": [
+    "2 radios de 5 GHz con antena de 16 dBi (par preconfigurado)",
+    "2 adaptadores de 24 V e inyectores PoE",
+    "2 soportes con rótula y abrazaderas",
+    "Tornillería y manual"
+   ]
   },
   {
    "id": "eap215k",
@@ -2585,7 +2705,13 @@
    "market": {},
    "save": 0,
    "catalog": true,
-   "g": "ptp"
+   "g": "ptp",
+   "incluye": [
+    "2 equipos EAP215-Bridge preconfigurados",
+    "Adaptador PoE y cable de corriente",
+    "Kit de montaje en poste",
+    "Guía rápida"
+   ]
   },
   {
    "id": "mtwire60",
@@ -2598,7 +2724,13 @@
    "market": {},
    "save": 0,
    "catalog": true,
-   "g": "ptp"
+   "g": "ptp",
+   "incluye": [
+    "2 equipos wAP 60G ya emparejados",
+    "Kit de montaje en pared",
+    "Correas para poste",
+    "2 soportes de mesa"
+   ]
   },
   {
    "id": "h50g2",
@@ -2611,7 +2743,13 @@
    "market": {},
    "save": 0,
    "catalog": true,
-   "g": "wifi"
+   "g": "wifi",
+   "incluye": [
+    "2 equipos Halo H50G",
+    "2 adaptadores de corriente",
+    "1 cable de red",
+    "Guía de instalación"
+   ]
   },
   {
    "id": "decoe4x2",
@@ -2624,7 +2762,13 @@
    "market": {},
    "save": 0,
    "catalog": true,
-   "g": "wifi"
+   "g": "wifi",
+   "incluye": [
+    "2 equipos Deco E4",
+    "2 adaptadores de corriente",
+    "1 cable de red",
+    "Guía de instalación"
+   ]
   },
   {
    "id": "decoe4x3",
@@ -2637,7 +2781,13 @@
    "market": {},
    "save": 0,
    "catalog": true,
-   "g": "wifi"
+   "g": "wifi",
+   "incluye": [
+    "3 equipos Deco E4",
+    "3 adaptadores de corriente",
+    "1 cable de red",
+    "Guía de instalación"
+   ]
   },
   {
    "id": "decox10x2",
@@ -2650,7 +2800,13 @@
    "market": {},
    "save": 0,
    "catalog": true,
-   "g": "wifi"
+   "g": "wifi",
+   "incluye": [
+    "2 equipos Deco X10",
+    "2 fuentes de poder",
+    "1 cable de red",
+    "Guía de instalación"
+   ]
   },
   {
    "id": "decox20x2",
@@ -2663,7 +2819,13 @@
    "market": {},
    "save": 0,
    "catalog": true,
-   "g": "wifi"
+   "g": "wifi",
+   "incluye": [
+    "2 equipos Deco X20",
+    "2 fuentes de poder",
+    "1 cable de red",
+    "Guía de instalación"
+   ]
   },
   {
    "id": "decobe22x2",
@@ -2676,7 +2838,13 @@
    "market": {},
    "save": 0,
    "catalog": true,
-   "g": "wifi"
+   "g": "wifi",
+   "incluye": [
+    "2 equipos Deco BE22",
+    "2 fuentes de poder",
+    "1 cable de red",
+    "Guía de instalación"
+   ]
   },
   {
    "id": "decoxm50",
@@ -2689,7 +2857,13 @@
    "market": {},
    "save": 0,
    "catalog": true,
-   "g": "wifi"
+   "g": "wifi",
+   "incluye": [
+    "3 equipos Deco XM50 para interior",
+    "1 equipo Deco XM50 para exterior (IP65)",
+    "Adaptadores y cable de corriente para el exterior",
+    "1 cable de red y kit de montaje para poste o pared"
+   ]
   },
   {
    "id": "chapa280v",
@@ -2702,7 +2876,11 @@
    "market": {},
    "save": 0,
    "catalog": true,
-   "g": "acc"
+   "g": "acc",
+   "incluye": [
+    "1 chapa magnética de 280 kg con indicador LED",
+    "1 soporte para puerta de vidrio sin marco"
+   ]
   },
   {
    "id": "hikkas7m",
@@ -2715,7 +2893,12 @@
    "market": {},
    "save": 0,
    "catalog": true,
-   "g": "acc"
+   "g": "acc",
+   "incluye": [
+    "1 fuente de 12 V / 2 A",
+    "1 chapa magnética de 600 lb con montajes Z y L",
+    "1 botón de salida sin contacto"
+   ]
   },
   {
    "id": "access7x",
@@ -2728,7 +2911,12 @@
    "market": {},
    "save": 0,
    "catalog": true,
-   "g": "acc"
+   "g": "acc",
+   "incluye": [
+    "1 cerradura inteligente (huella, tarjeta y contraseña)",
+    "1 teclado metálico para exterior (IP65)",
+    "1 control remoto"
+   ]
   },
   {
    "id": "dahasi",
@@ -2741,7 +2929,13 @@
    "market": {},
    "save": 0,
    "catalog": true,
-   "g": "acc"
+   "g": "acc",
+   "incluye": [
+    "1 control de acceso Wi-Fi con teclado",
+    "50 tarjetas de proximidad",
+    "Tornillería de instalación",
+    "Guía y póliza de garantía"
+   ]
   },
   {
    "id": "hikkas807",
@@ -2754,7 +2948,13 @@
    "market": {},
    "save": 0,
    "catalog": true,
-   "g": "acc"
+   "g": "acc",
+   "incluye": [
+    "1 terminal de huella y códigos QR",
+    "1 chapa magnética de 272 kg (600 lb)",
+    "1 botón de salida sin contacto",
+    "Montajes para la chapa"
+   ]
   },
   {
    "id": "hikkas343",
@@ -2767,7 +2967,13 @@
    "market": {},
    "save": 0,
    "catalog": true,
-   "g": "acc"
+   "g": "acc",
+   "incluye": [
+    "1 lector de rostros, QR y tarjetas con pantalla de 4.3\"",
+    "1 chapa magnética de 600 lb",
+    "1 botón de salida",
+    "Montajes Z y L"
+   ]
   },
   {
    "id": "hikkit1p",
@@ -2780,7 +2986,13 @@
    "market": {},
    "save": 0,
    "catalog": true,
-   "g": "acc"
+   "g": "acc",
+   "incluye": [
+    "1 control para 1 puerta (hasta 10,000 tarjetas)",
+    "Lector de entrada y lector de salida",
+    "1 fuente de 12 V / 8 A",
+    "Accesorios completos y software iVMS-4200"
+   ]
   },
   {
    "id": "uag3sk",
@@ -2793,7 +3005,12 @@
    "market": {},
    "save": 0,
    "catalog": true,
-   "g": "acc"
+   "g": "acc",
+   "incluye": [
+    "1 controlador UniFi Door Hub Mini (1 puerta)",
+    "1 lector NFC G3",
+    "2 llaveros NFC"
+   ]
   }
  ]
 }

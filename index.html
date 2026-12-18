@@ -86,6 +86,7 @@ section.blk{padding:52px 0 8px}
 .svfoot{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin-top:14px;color:var(--muted);font-size:14px}
 .svfoot a{font-weight:700}
 .kg{margin:26px 0 12px;font-size:19px}.kit .sp{display:block;color:var(--muted);font-size:13px;line-height:1.35;margin:2px 0 4px}
+.inc{margin:6px 0 4px;font-size:12.5px;line-height:1.4}.inc summary{cursor:pointer;font-weight:700;color:var(--ink,#0b2a55);list-style:revert}.inc ul{margin:4px 0 0;padding-left:18px}.inc li{margin:1px 0}
 .rec{background:#fff7e6;border:1px solid #f3d9a4;border-radius:10px;padding:7px 10px;font-size:12.5px;line-height:1.4;margin:6px 0 8px;color:#5a4a2a}.rec b{font-weight:700}.rec a{color:var(--link);font-weight:700}.rec .ok{color:#11823b;font-weight:700}.rec ul{list-style:none;margin:5px 0 3px;padding:0}.rec li{padding:3px 0}.rec li.rec1 a{font-weight:800}.rec .star{background:#11823b;color:#fff;border-radius:999px;padding:1px 7px;font-size:11px;font-weight:700;white-space:nowrap}.rec .mas,.rec .dd,.rec small{color:#7a6a4a}.rec small{display:block;font-size:11px}
 .kits{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
 .kit{background:#fff;border:1px solid var(--line);border-radius:20px;padding:18px;display:flex;gap:16px;align-items:center}
@@ -354,7 +355,7 @@ function card(p){
     ${p.catalog?'':`<span class="badge">Ahorras ${money(Math.round(p.save))} vs. Mercado Libre</span>`}
     <div class="cat">${esc(CATS[p.cat]||'')}</div>
     <h3>${esc(p.name)}</h3>
-    <div class="spec">${esc(p.spec)}</div>
+    <div class="spec">${esc(p.spec)}</div>${incBox(p)}
     ${p.ficha?`<a class="ficha" href="${esc(p.ficha)}" target="_blank" rel="noopener">Ver ficha del fabricante ↗</a>`:''}
     <div class="price">${money(p.price)}</div>
     <div class="pzone">Precio en ${esc(zone().split(" y ")[0])} · envío aparte</div>
@@ -389,6 +390,9 @@ function render(){
   renderCart();
 }
 // Disco duro o memoria que el kit no incluye: se recomienda uno de la tienda y se agrega con un clic
+// Lo que trae cada kit (campo incluye). Abierto en computadora, plegado en celular para no alargar la página.
+function incBox(p){ if(!p.incluye||!p.incluye.length) return '';
+  return `<details class="inc"${window.innerWidth>700?' open':''}><summary>📦 Qué incluye</summary><ul>${p.incluye.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></details>`; }
 function recBox(p){
   if(!p.disco) return '';
   const opts=[].concat(p.disco).map(id=>P.find(x=>x.id===id)).filter(Boolean);   // precios vivos de la tienda
@@ -405,7 +409,7 @@ function renderKits(){
   $('paquetes').hidden = !kits.length;
   const G=[['cam','Cámaras de seguridad'],['ptp','Enlaces inalámbricos (internet o cámaras entre edificios)'],['wifi','Wi-Fi para toda la casa o negocio'],['acc','Control de acceso y cerraduras']];
   const card=p=>`<div class="kit"><div class="ph">${p.img?`<img src="${esc(p.img)}" alt="${esc(p.name)}" loading="lazy">`:ICON}</div>
-    <div class="bd"><span class="nm">${esc(p.name)}</span><span class="sp">${esc(p.spec||'')}</span><span class="pr">${money(p.price)} <small>equipo</small></span><span class="ins">+ instalación por cotizar</span>${recBox(p)}${addBtn(p,'kitadd')}</div></div>`;
+    <div class="bd"><span class="nm">${esc(p.name)}</span><span class="sp">${esc(p.spec||'')}</span>${incBox(p)}<span class="pr">${money(p.price)} <small>equipo</small></span><span class="ins">+ instalación por cotizar</span>${recBox(p)}${addBtn(p,'kitadd')}</div></div>`;
   $('kits').className='';
   $('kits').innerHTML = G.map(([g,t])=>{const L=kits.filter(p=>(p.g||'cam')===g).sort((a,b)=>a.price-b.price); return L.length?`<h3 class="kg">${t}</h3><div class="kits">${L.map(card).join('')}</div>`:''}).join('');
 }
