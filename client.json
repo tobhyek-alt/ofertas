@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17T12:14:00-06:00",
- "updatedLabel": "17 de diciembre de 2026, 12:14 h",
+ "updated": "2026-12-18T12:29:00-06:00",
+ "updatedLabel": "18 de diciembre de 2026, 12:29 h",
  "store": {
   "name": "IT Integraciones Tecnológicas",
   "whatsapp": "+52 999 348 8801",
@@ -106,11 +106,11 @@
    "price": 4489,
    "market": {
     "ml": {
-     "p": 6099.0,
+     "p": 6184.0,
      "u": "https://www.mercadolibre.com.mx/p/MLM23436897"
     }
    },
-   "save": 1610.0,
+   "save": 1695.0,
    "ficha": "https://www.tp-link.com/mx/home-networking/deco/deco-x20/"
   },
   {
@@ -164,9 +164,13 @@
    "spec": "CPE de exterior 5 GHz, 13 dBi, 300 Mbps, Pharos",
    "img": "img/cpe510.jpg",
    "price": 1449,
-   "market": {},
-   "save": 0,
-   "catalog": true,
+   "market": {
+    "ml": {
+     "p": 1567.0,
+     "u": "https://www.mercadolibre.com.mx/p/MLM6315552"
+    }
+   },
+   "save": 118.0,
    "ficha": "https://www.tp-link.com/mx/business-networking/pharos-cpe/cpe510/"
   },
   {
@@ -179,11 +183,11 @@
    "price": 909,
    "market": {
     "ml": {
-     "p": 1092.0,
+     "p": 1169.0,
      "u": "https://articulo.mercadolibre.com.mx/MLM-1976464297"
     }
    },
-   "save": 183.0,
+   "save": 260.0,
    "ficha": "https://www.tp-link.com/mx/business-networking/pharos-cpe/cpe210/"
   },
   {
@@ -196,11 +200,11 @@
    "price": 769,
    "market": {
     "ml": {
-     "p": 965.0,
+     "p": 935.0,
      "u": "https://www.mercadolibre.com.mx/p/MLM15910376"
     }
    },
-   "save": 196.0,
+   "save": 166.0,
    "ficha": "https://www.tp-link.com/mx/home-networking/wifi-router/archer-c6/"
   },
   {
@@ -213,11 +217,11 @@
    "price": 1249,
    "market": {
     "ml": {
-     "p": 1549.0,
+     "p": 1533.0,
      "u": "https://www.mercadolibre.com.mx/p/MLM19864195"
     }
    },
-   "save": 300.0,
+   "save": 284.0,
    "ficha": "https://www.tp-link.com/mx/home-networking/wifi-router/archer-ax23/"
   },
   {
@@ -256,11 +260,11 @@
    "price": 1469,
    "market": {
     "ml": {
-     "p": 1835.0,
+     "p": 1834.0,
      "u": "https://www.mercadolibre.com.mx/p/MLM2129318104"
     }
    },
-   "save": 366.0,
+   "save": 365.0,
    "ficha": "https://mikrotik.com/product/hap_ax_lite"
   },
   {
@@ -273,11 +277,11 @@
    "price": 1569,
    "market": {
     "ml": {
-     "p": 2066.0,
+     "p": 2065.0,
      "u": "https://www.mercadolibre.com.mx/p/MLM2130344948"
     }
    },
-   "save": 497.0,
+   "save": 496.0,
    "ficha": "https://mikrotik.com/product/RB952Ui-5ac2nD"
   },
   {
@@ -391,11 +395,11 @@
    "price": 5079,
    "market": {
     "ml": {
-     "p": 6565.0,
+     "p": 6553.0,
      "u": "https://www.mercadolibre.com.mx/p/MLM66287085"
     }
    },
-   "save": 1486.0,
+   "save": 1474.0,
    "ficha": "https://www.westerndigital.com/products/internal-drives/wd-purple-sata-hdd?sku=WD44PURZ"
   },
   {
@@ -536,11 +540,11 @@
    "price": 679,
    "market": {
     "ml": {
-     "p": 1082,
+     "p": 1082.0,
      "u": "https://www.mercadolibre.com.mx/up/MLMU5186179124"
     }
    },
-   "save": 403
+   "save": 403.0
   },
   {
    "id": "ym280",
@@ -552,11 +556,11 @@
    "price": 789,
    "market": {
     "ml": {
-     "p": 980.0,
+     "p": 941.0,
      "u": "https://www.mercadolibre.com.mx/p/MLM38040740"
     }
    },
-   "save": 191.0
+   "save": 152.0
   },
   {
    "id": "lm1805",
@@ -584,11 +588,11 @@
    "price": 699,
    "market": {
     "ml": {
-     "p": 894.0,
+     "p": 922.0,
      "u": "https://www.mercadolibre.com.mx/p/MLM36266205"
     }
    },
-   "save": 195.0
+   "save": 223.0
   },
   {
    "id": "utp6lp",
@@ -1556,7 +1560,7 @@
    "name": "Hikvision turret ColorVu 3K (5 MP)",
    "spec": "DS-2CE70KF0T-MFS: imagen a color 24/7, micrófono integrado",
    "img": "img/tcolor3k.jpg",
-   "price": 699,
+   "price": 739,
    "market": {},
    "save": 0,
    "catalog": true,
@@ -2026,11 +2030,11 @@
    "price": 509,
    "market": {
     "ml": {
-     "p": 561.0,
+     "p": 547.0,
      "u": "https://www.mercadolibre.com.mx/up/MLMU6143564085"
     }
    },
-   "save": 52.0,
+   "save": 38.0,
    "ficha": "https://www.imou.com/es/product/detail/ranger-mini"
   },
   {
@@ -2043,11 +2047,11 @@
    "price": 579,
    "market": {
     "ml": {
-     "p": 663.0,
+     "p": 675.0,
      "u": "https://www.mercadolibre.com.mx/p/MLM45943443"
     }
    },
-   "save": 84.0,
+   "save": 96.0,
    "ficha": "https://www.imou.com/es/product/detail/ranger-mini"
   },
   {
@@ -2226,11 +2230,11 @@
    "price": 2049,
    "market": {
     "ml": {
-     "p": 2084.0,
+     "p": 2074.0,
      "u": "https://www.mercadolibre.com.mx/up/MLMU5473019179"
     }
    },
-   "save": 35.0
+   "save": 25.0
   },
   {
    "id": "imkitbulsd",
@@ -2345,13 +2349,9 @@
    "spec": "IPC-PS3D-3M0: PoE, IP67, color 24/7, detección de personas y vehículos",
    "img": "img/imps3d3.jpg",
    "price": 639,
-   "market": {
-    "ml": {
-     "p": 847.0,
-     "u": "https://www.mercadolibre.com.mx/p/MLM73208875"
-    }
-   },
-   "save": 208.0,
+   "market": {},
+   "save": 0,
+   "catalog": true,
    "ficha": "https://www.imou.com/en/product/detail/ps3d-5mp"
   },
   {
@@ -2377,11 +2377,11 @@
    "price": 489,
    "market": {
     "ml": {
-     "p": 691.0,
+     "p": 693.0,
      "u": "https://www.mercadolibre.com.mx/p/MLM77927536"
     }
    },
-   "save": 202.0,
+   "save": 204.0,
    "ficha": "https://www.imou.com/en/product/detail/sf106p"
   },
   {
