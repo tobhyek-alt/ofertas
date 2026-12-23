@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18T12:29:00-06:00",
- "updatedLabel": "18 de diciembre de 2026, 12:29 h",
+ "updated": "2026-12-22T11:28:00-06:00",
+ "updatedLabel": "22 de diciembre de 2026, 11:28 h",
  "store": {
   "name": "IT Integraciones Tecnológicas",
   "whatsapp": "+52 999 348 8801",
@@ -77,11 +77,11 @@
    "price": 2479,
    "market": {
     "ml": {
-     "p": 4360.0,
+     "p": 2580.0,
      "u": "https://www.mercadolibre.com.mx/p/MLM39369173"
     }
    },
-   "save": 1881.0
+   "save": 101.0
   },
   {
    "id": "p100",
@@ -120,7 +120,7 @@
    "name": "Ubiquiti LiteBeam 5AC Gen2",
    "spec": "Antena/radio airMAX AC 5 GHz, 23 dBi, hasta 450 Mbps, para enlaces punto a punto",
    "img": "img/lbe.jpg",
-   "price": 1849,
+   "price": 1829,
    "market": {},
    "save": 0,
    "catalog": true,
@@ -134,9 +134,13 @@
    "spec": "Radio airMAX AC 5 GHz con antena de 13 dBi, ideal para enlaces cortos",
    "img": "img/loco.jpg",
    "price": 1399,
-   "market": {},
-   "save": 0,
-   "catalog": true,
+   "market": {
+    "ml": {
+     "p": 1446.0,
+     "u": "https://www.mercadolibre.com.mx/p/MLM19030857"
+    }
+   },
+   "save": 47.0,
    "ficha": "https://techspecs.ui.com/uisp/wireless/loco5ac"
   },
   {
@@ -183,11 +187,11 @@
    "price": 909,
    "market": {
     "ml": {
-     "p": 1169.0,
+     "p": 1102.0,
      "u": "https://articulo.mercadolibre.com.mx/MLM-1976464297"
     }
    },
-   "save": 260.0,
+   "save": 193.0,
    "ficha": "https://www.tp-link.com/mx/business-networking/pharos-cpe/cpe210/"
   },
   {
@@ -200,11 +204,11 @@
    "price": 769,
    "market": {
     "ml": {
-     "p": 935.0,
+     "p": 799.0,
      "u": "https://www.mercadolibre.com.mx/p/MLM15910376"
     }
    },
-   "save": 166.0,
+   "save": 30.0,
    "ficha": "https://www.tp-link.com/mx/home-networking/wifi-router/archer-c6/"
   },
   {
@@ -217,11 +221,11 @@
    "price": 1249,
    "market": {
     "ml": {
-     "p": 1533.0,
+     "p": 1294.0,
      "u": "https://www.mercadolibre.com.mx/p/MLM19864195"
     }
    },
-   "save": 284.0,
+   "save": 45.0,
    "ficha": "https://www.tp-link.com/mx/home-networking/wifi-router/archer-ax23/"
   },
   {
@@ -260,11 +264,11 @@
    "price": 1469,
    "market": {
     "ml": {
-     "p": 1834.0,
-     "u": "https://www.mercadolibre.com.mx/p/MLM2129318104"
+     "p": 1890.0,
+     "u": "https://www.mercadolibre.com.mx/p/MLM29236644"
     }
    },
-   "save": 365.0,
+   "save": 421.0,
    "ficha": "https://mikrotik.com/product/hap_ax_lite"
   },
   {
@@ -277,11 +281,11 @@
    "price": 1569,
    "market": {
     "ml": {
-     "p": 2065.0,
+     "p": 1848.0,
      "u": "https://www.mercadolibre.com.mx/p/MLM2130344948"
     }
    },
-   "save": 496.0,
+   "save": 279.0,
    "ficha": "https://mikrotik.com/product/RB952Ui-5ac2nD"
   },
   {
@@ -307,11 +311,11 @@
    "price": 2219,
    "market": {
     "ml": {
-     "p": 2536.0,
+     "p": 2409.0,
      "u": "https://www.mercadolibre.com.mx/up/MLMU5443067866"
     }
    },
-   "save": 317.0,
+   "save": 190.0,
    "ficha": "https://www.hikvision.com/es-la/products/IP-Products/Network-Video-Recorders/Value-Series/ds-7104ni-q1-4p/"
   },
   {
@@ -395,11 +399,11 @@
    "price": 5079,
    "market": {
     "ml": {
-     "p": 6553.0,
+     "p": 6572.0,
      "u": "https://www.mercadolibre.com.mx/p/MLM66287085"
     }
    },
-   "save": 1474.0,
+   "save": 1493.0,
    "ficha": "https://www.westerndigital.com/products/internal-drives/wd-purple-sata-hdd?sku=WD44PURZ"
   },
   {
@@ -429,11 +433,11 @@
    "price": 3069,
    "market": {
     "ml": {
-     "p": 3467.0,
+     "p": 3620.0,
      "u": "https://www.mercadolibre.com.mx/up/MLMU5211026054"
     }
    },
-   "save": 398.0,
+   "save": 551.0,
    "ficha": "https://www.hikvision.com/es-la/products/IP-Products/wireless-cameras/aov-solarvu-4g-camera/ds-2cfsp4-4g/"
   },
   {
@@ -540,11 +544,11 @@
    "price": 679,
    "market": {
     "ml": {
-     "p": 1082.0,
-     "u": "https://www.mercadolibre.com.mx/up/MLMU5186179124"
+     "p": 895.0,
+     "u": "https://www.mercadolibre.com.mx/p/MLM36182684"
     }
    },
-   "save": 403.0
+   "save": 216.0
   },
   {
    "id": "ym280",
@@ -556,11 +560,11 @@
    "price": 789,
    "market": {
     "ml": {
-     "p": 941.0,
+     "p": 995.0,
      "u": "https://www.mercadolibre.com.mx/p/MLM38040740"
     }
    },
-   "save": 152.0
+   "save": 206.0
   },
   {
    "id": "lm1805",
@@ -588,11 +592,11 @@
    "price": 699,
    "market": {
     "ml": {
-     "p": 922.0,
+     "p": 999.0,
      "u": "https://www.mercadolibre.com.mx/p/MLM36266205"
     }
    },
-   "save": 223.0
+   "save": 300.0
   },
   {
    "id": "utp6lp",
@@ -2030,11 +2034,11 @@
    "price": 509,
    "market": {
     "ml": {
-     "p": 547.0,
+     "p": 561.0,
      "u": "https://www.mercadolibre.com.mx/up/MLMU6143564085"
     }
    },
-   "save": 38.0,
+   "save": 52.0,
    "ficha": "https://www.imou.com/es/product/detail/ranger-mini"
   },
   {
@@ -2047,11 +2051,11 @@
    "price": 579,
    "market": {
     "ml": {
-     "p": 675.0,
+     "p": 605.0,
      "u": "https://www.mercadolibre.com.mx/p/MLM45943443"
     }
    },
-   "save": 96.0,
+   "save": 26.0,
    "ficha": "https://www.imou.com/es/product/detail/ranger-mini"
   },
   {
@@ -2160,9 +2164,13 @@
    "spec": "IPC-S7UN-11M0WED: exterior Wi-Fi triple lente, color de noche, seguimiento automático",
    "img": "img/imcrtriple.jpg",
    "price": 1819,
-   "market": {},
-   "save": 0,
-   "catalog": true,
+   "market": {
+    "ml": {
+     "p": 1899.0,
+     "u": "https://www.mercadolibre.com.mx/p/MLM52115760"
+    }
+   },
+   "save": 80.0,
    "ficha": "https://www.imou.com/es/product/detail/cruiser-triple"
   },
   {
@@ -2228,13 +2236,9 @@
    "spec": "IPC-K9EN-3T0TE: cámara con giro y chip 4G (sin Wi-Fi), batería y panel solar incluido",
    "img": "img/imcellpt4g.jpg",
    "price": 2049,
-   "market": {
-    "ml": {
-     "p": 2074.0,
-     "u": "https://www.mercadolibre.com.mx/up/MLMU5473019179"
-    }
-   },
-   "save": 25.0
+   "market": {},
+   "save": 0,
+   "catalog": true
   },
   {
    "id": "imkitbulsd",
@@ -2361,7 +2365,7 @@
    "name": "Imou NVR 10 canales con 4 PoE",
    "spec": "NVR-N110-4P-8A0E: H.265, 4 puertos PoE, búsqueda inteligente",
    "img": "img/imnvr4p.jpg",
-   "price": 2259,
+   "price": 2149,
    "market": {},
    "save": 0,
    "catalog": true,
@@ -2377,11 +2381,11 @@
    "price": 489,
    "market": {
     "ml": {
-     "p": 693.0,
+     "p": 694.0,
      "u": "https://www.mercadolibre.com.mx/p/MLM77927536"
     }
    },
-   "save": 204.0,
+   "save": 205.0,
    "ficha": "https://www.imou.com/en/product/detail/sf106p"
   },
   {
