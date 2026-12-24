@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22T11:28:00-06:00",
- "updatedLabel": "22 de diciembre de 2026, 11:28 h",
+ "updated": "2026-12-24T11:55:00-06:00",
+ "updatedLabel": "24 de diciembre de 2026, 11:55 h",
  "store": {
   "name": "IT Integraciones Tecnológicas",
   "whatsapp": "+52 999 348 8801",
@@ -77,11 +77,11 @@
    "price": 2479,
    "market": {
     "ml": {
-     "p": 2580.0,
+     "p": 2935.0,
      "u": "https://www.mercadolibre.com.mx/p/MLM39369173"
     }
    },
-   "save": 101.0
+   "save": 456.0
   },
   {
    "id": "p100",
@@ -136,11 +136,11 @@
    "price": 1399,
    "market": {
     "ml": {
-     "p": 1446.0,
+     "p": 1535.0,
      "u": "https://www.mercadolibre.com.mx/p/MLM19030857"
     }
    },
-   "save": 47.0,
+   "save": 136.0,
    "ficha": "https://techspecs.ui.com/uisp/wireless/loco5ac"
   },
   {
@@ -170,11 +170,11 @@
    "price": 1449,
    "market": {
     "ml": {
-     "p": 1567.0,
+     "p": 1609.0,
      "u": "https://www.mercadolibre.com.mx/p/MLM6315552"
     }
    },
-   "save": 118.0,
+   "save": 160.0,
    "ficha": "https://www.tp-link.com/mx/business-networking/pharos-cpe/cpe510/"
   },
   {
@@ -187,11 +187,11 @@
    "price": 909,
    "market": {
     "ml": {
-     "p": 1102.0,
+     "p": 1001.0,
      "u": "https://articulo.mercadolibre.com.mx/MLM-1976464297"
     }
    },
-   "save": 193.0,
+   "save": 92.0,
    "ficha": "https://www.tp-link.com/mx/business-networking/pharos-cpe/cpe210/"
   },
   {
@@ -204,11 +204,11 @@
    "price": 769,
    "market": {
     "ml": {
-     "p": 799.0,
-     "u": "https://www.mercadolibre.com.mx/p/MLM15910376"
+     "p": 800.0,
+     "u": "https://www.mercadolibre.com.mx/p/MLM25876269"
     }
    },
-   "save": 30.0,
+   "save": 31.0,
    "ficha": "https://www.tp-link.com/mx/home-networking/wifi-router/archer-c6/"
   },
   {
@@ -221,11 +221,11 @@
    "price": 1249,
    "market": {
     "ml": {
-     "p": 1294.0,
+     "p": 1549.0,
      "u": "https://www.mercadolibre.com.mx/p/MLM19864195"
     }
    },
-   "save": 45.0,
+   "save": 300.0,
    "ficha": "https://www.tp-link.com/mx/home-networking/wifi-router/archer-ax23/"
   },
   {
@@ -264,11 +264,11 @@
    "price": 1469,
    "market": {
     "ml": {
-     "p": 1890.0,
+     "p": 2023.0,
      "u": "https://www.mercadolibre.com.mx/p/MLM29236644"
     }
    },
-   "save": 421.0,
+   "save": 554.0,
    "ficha": "https://mikrotik.com/product/hap_ax_lite"
   },
   {
@@ -281,11 +281,11 @@
    "price": 1569,
    "market": {
     "ml": {
-     "p": 1848.0,
+     "p": 1843.0,
      "u": "https://www.mercadolibre.com.mx/p/MLM2130344948"
     }
    },
-   "save": 279.0,
+   "save": 274.0,
    "ficha": "https://mikrotik.com/product/RB952Ui-5ac2nD"
   },
   {
@@ -399,11 +399,11 @@
    "price": 5079,
    "market": {
     "ml": {
-     "p": 6572.0,
+     "p": 6569.0,
      "u": "https://www.mercadolibre.com.mx/p/MLM66287085"
     }
    },
-   "save": 1493.0,
+   "save": 1490.0,
    "ficha": "https://www.westerndigital.com/products/internal-drives/wd-purple-sata-hdd?sku=WD44PURZ"
   },
   {
@@ -434,7 +434,7 @@
    "market": {
     "ml": {
      "p": 3620.0,
-     "u": "https://www.mercadolibre.com.mx/up/MLMU5211026054"
+     "u": "https://www.mercadolibre.com.mx/p/MLM65632474"
     }
    },
    "save": 551.0,
@@ -560,11 +560,11 @@
    "price": 789,
    "market": {
     "ml": {
-     "p": 995.0,
+     "p": 999.0,
      "u": "https://www.mercadolibre.com.mx/p/MLM38040740"
     }
    },
-   "save": 206.0
+   "save": 210.0
   },
   {
    "id": "lm1805",
@@ -592,11 +592,11 @@
    "price": 699,
    "market": {
     "ml": {
-     "p": 999.0,
+     "p": 998.0,
      "u": "https://www.mercadolibre.com.mx/p/MLM36266205"
     }
    },
-   "save": 300.0
+   "save": 299.0
   },
   {
    "id": "utp6lp",
@@ -1925,7 +1925,7 @@
    "name": "Kit EZVIZ Wi-Fi 4 cámaras 2 MP",
    "spec": "KIT/CSX5S/4W: NVR Wi-Fi 4 canales + 4 cámaras bala exterior IP67, visión nocturna a color",
    "img": "img/ezkit4w.jpg",
-   "price": 3779,
+   "price": 4269,
    "market": {},
    "save": 0,
    "catalog": true,
@@ -1947,7 +1947,7 @@
    "name": "Kit EZVIZ Wi-Fi 8 cámaras 3 MP",
    "spec": "KIT/CSX5S/8W: NVR Wi-Fi 8 canales + 4 cámaras interior y 4 exterior, detección de personas",
    "img": "img/ezkit8w.jpg",
-   "price": 6329,
+   "price": 7729,
    "market": {},
    "save": 0,
    "catalog": true,
@@ -2034,11 +2034,11 @@
    "price": 509,
    "market": {
     "ml": {
-     "p": 561.0,
-     "u": "https://www.mercadolibre.com.mx/up/MLMU6143564085"
+     "p": 545.0,
+     "u": "https://www.mercadolibre.com.mx/p/MLM45901417"
     }
    },
-   "save": 52.0,
+   "save": 36.0,
    "ficha": "https://www.imou.com/es/product/detail/ranger-mini"
   },
   {
@@ -2066,9 +2066,13 @@
    "spec": "IPC-S2CN-5R1S: Wi-Fi interior 5 MP, detección de sonidos, llamada con un botón",
    "img": "img/imr2c5.jpg",
    "price": 639,
-   "market": {},
-   "save": 0,
-   "catalog": true,
+   "market": {
+    "ml": {
+     "p": 672.0,
+     "u": "https://www.mercadolibre.com.mx/p/MLM69730573"
+    }
+   },
+   "save": 33.0,
    "ficha": "https://www.imou.com/es/product/detail/ranger2c-pro-5mp"
   },
   {
@@ -2164,13 +2168,9 @@
    "spec": "IPC-S7UN-11M0WED: exterior Wi-Fi triple lente, color de noche, seguimiento automático",
    "img": "img/imcrtriple.jpg",
    "price": 1819,
-   "market": {
-    "ml": {
-     "p": 1899.0,
-     "u": "https://www.mercadolibre.com.mx/p/MLM52115760"
-    }
-   },
-   "save": 80.0,
+   "market": {},
+   "save": 0,
+   "catalog": true,
    "ficha": "https://www.imou.com/es/product/detail/cruiser-triple"
   },
   {
@@ -2353,9 +2353,13 @@
    "spec": "IPC-PS3D-3M0: PoE, IP67, color 24/7, detección de personas y vehículos",
    "img": "img/imps3d3.jpg",
    "price": 639,
-   "market": {},
-   "save": 0,
-   "catalog": true,
+   "market": {
+    "ml": {
+     "p": 847.0,
+     "u": "https://www.mercadolibre.com.mx/p/MLM73208875"
+    }
+   },
+   "save": 208.0,
    "ficha": "https://www.imou.com/en/product/detail/ps3d-5mp"
   },
   {
