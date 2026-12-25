@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>IT Integraciones Tecnológicas — Soporte especializado en redes, telecomunicaciones y seguridad</title>
-<meta name="description" content="Instalación, configuración y soporte de cámaras, redes, enlaces y telefonía en Mérida, Yucatán. Equipo Hikvision, Ubiquiti, TP-Link y MikroTik a precio de distribuidor. Cotiza por WhatsApp.">
+<meta name="description" content="Instalación, configuración y soporte de cámaras, redes, enlaces y telefonía en Mérida, Yucatán. Equipo Hikvision, Ubiquiti, Grandstream, Cambium y MikroTik a precio de distribuidor. Cotiza por WhatsApp.">
 <meta name="theme-color" content="#07152e">
 <link rel="icon" type="image/png" href="img/favicon.png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
@@ -13,7 +13,7 @@
 <meta property="og:locale" content="es_MX">
 <meta property="og:site_name" content="IT Integraciones Tecnológicas">
 <meta property="og:title" content="IT Integraciones Tecnológicas · Cámaras, redes y control de acceso en Mérida">
-<meta property="og:description" content="Instalación, configuración y soporte de cámaras, redes, enlaces y telefonía en Mérida, Yucatán. Equipo Hikvision, Ubiquiti, TP-Link y MikroTik a precio de distribuidor. Cotiza por WhatsApp.">
+<meta property="og:description" content="Instalación, configuración y soporte de cámaras, redes, enlaces y telefonía en Mérida, Yucatán. Equipo Hikvision, Ubiquiti, Grandstream, Cambium y MikroTik a precio de distribuidor. Cotiza por WhatsApp.">
 <meta property="og:url" content="https://integraciones-ti.github.io/ofertas/">
 <meta property="og:image" content="https://integraciones-ti.github.io/ofertas/img/og.jpg">
 <meta property="og:image:width" content="1200">
@@ -242,7 +242,7 @@ footer .stamp{color:#a9bfd9;font-size:13px}
       <a class="door" href="#tienda">
         <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#0a6f96" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h2l2.4 11.2a2 2 0 0 0 2 1.6h8.2a2 2 0 0 0 2-1.5L21 8H6"/><circle cx="10" cy="20" r="1.3"/><circle cx="18" cy="20" r="1.3"/></svg>
         <span class="t">Comprar solo el equipo</span>
-        <span class="d" id="doorShop">Hikvision, Ubiquiti, TP-Link, MikroTik, Grandstream y más.</span>
+        <span class="d" id="doorShop">Hikvision, Ubiquiti, Grandstream, Cambium, MikroTik y más.</span>
         <span class="go">Ir a la tienda →</span>
       </a>
     </div>
@@ -509,7 +509,7 @@ function shopOff(){
   document.querySelectorAll('nav a[href="#tienda"]').forEach(a=>a.remove());
   const g=document.querySelector('.hero .cta.ghost'); if(g){ g.href='#paquetes'; g.textContent='Ver paquetes con instalación'; }
   const lead=document.querySelector('.hero .lead'); if(lead) lead.textContent='Instalamos, configuramos y damos soporte a tus cámaras, redes, enlaces y telefonía. Si necesitas equipo, también te lo conseguimos: pídenos precio por WhatsApp.';
-  $('kN').textContent='Equipo de marcas líderes'; $('kWin').textContent='Hikvision, Ubiquiti, TP-Link, MikroTik';
+  $('kN').textContent='Equipo de marcas líderes'; $('kWin').textContent='Hikvision, Ubiquiti, Grandstream, Cambium, MikroTik';
   const d=document.querySelector('.door[href="#tienda"]');
   if(d){ d.href=ask; if(waNum()){d.target='_blank'; d.rel='noopener';}
     d.querySelector('.t').textContent='Cotizar equipo'; $('doorShop').textContent='Dinos la marca o el modelo que buscas y te pasamos precio y disponibilidad.'; d.querySelector('.go').textContent='Cotizar por WhatsApp →'; }
@@ -533,7 +533,7 @@ function boot(){
   const wins=P.filter(p=>!p.catalog).length;
   $('kN').textContent=`${P.length} productos en línea`;
   $('kWin').textContent= wins ? `${wins} más baratos que en Mercado Libre` : 'Precios revisados a diario';
-  $('doorShop').textContent=`${P.length} productos de Hikvision, Ubiquiti, TP-Link, MikroTik, Grandstream y más.`;
+  $('doorShop').textContent=`${P.length} productos de Hikvision, Ubiquiti, Grandstream, Cambium, MikroTik y más.`;
   if (st.tienda===false) shopOff();
   renderServices(); renderDepts(); renderChips();
   $('depts').onclick=e=>{const b=e.target.closest('.dept'); if(!b) return; state.dept=b.dataset.dept; state.cat='all'; state.shown=PAGE; renderDepts(); renderChips(); render();};
