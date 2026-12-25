@@ -1,6 +1,6 @@
 # Repo público de la tienda (GitHub Pages)
 
-Sitio público para clientes: https://tobhyek-alt.github.io/ofertas
+Sitio público para clientes: https://integraciones-ti.github.io/ofertas
 **Nunca** subir aquí costos de distribuidor, margen, data.json ni nada de `duenio/`.
 El contexto completo del proyecto (artifacts, tareas, pendientes) está en el repo privado
 `tobhyek-alt/comparador`, archivo `CLAUDE.md`. Responder al usuario en español.

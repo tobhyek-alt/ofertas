@@ -8,14 +8,14 @@
 <meta name="theme-color" content="#07152e">
 <link rel="icon" type="image/png" href="img/favicon.png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
-<link rel="canonical" href="https://tobhyek-alt.github.io/ofertas/">
+<link rel="canonical" href="https://integraciones-ti.github.io/ofertas/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_MX">
 <meta property="og:site_name" content="IT Integraciones Tecnológicas">
 <meta property="og:title" content="IT Integraciones Tecnológicas · Cámaras, redes y control de acceso en Mérida">
 <meta property="og:description" content="Instalación, configuración y soporte de cámaras, redes, enlaces y telefonía en Mérida, Yucatán. Equipo Hikvision, Ubiquiti, TP-Link y MikroTik a precio de distribuidor. Cotiza por WhatsApp.">
-<meta property="og:url" content="https://tobhyek-alt.github.io/ofertas/">
-<meta property="og:image" content="https://tobhyek-alt.github.io/ofertas/img/og.jpg">
+<meta property="og:url" content="https://integraciones-ti.github.io/ofertas/">
+<meta property="og:image" content="https://integraciones-ti.github.io/ofertas/img/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Logo de IT Integraciones Tecnológicas: cámaras, redes y control de acceso en Mérida, Yucatán">
@@ -45,8 +45,15 @@ a{color:var(--link)}
 .nav a:hover{color:var(--link)}
 .cartbtn{font:inherit;font-weight:600;font-size:15px;background:#fff;color:var(--ink);border:1px solid var(--line2);border-radius:999px;padding:10px 16px;cursor:pointer;display:flex;gap:8px;align-items:center}
 .cartbtn b{background:var(--navy);color:#fff;border-radius:999px;min-width:22px;height:22px;display:grid;place-items:center;font-size:12px;padding:0 6px}
+.sharebtn{font:inherit;font-weight:600;font-size:15px;background:#fff;color:var(--ink);border:1px solid var(--line2);border-radius:999px;padding:10px 14px;cursor:pointer;display:flex;gap:7px;align-items:center}
+.pshare{font:inherit;font-size:13px;font-weight:600;background:none;border:0;color:var(--link,#0b63ce);cursor:pointer;display:inline-flex;gap:5px;align-items:center;padding:6px 0;margin-top:2px}
+.hl{outline:3px solid #4cc9f0;outline-offset:3px;transition:outline-color 1s}
+#shareBox{position:fixed;inset:0;background:rgba(7,21,46,.45);z-index:40;display:flex;align-items:flex-end;justify-content:center}#shareBox[hidden]{display:none}
+#shareBox .sb{background:#fff;border-radius:18px 18px 0 0;padding:18px 18px 24px;width:100%;max-width:460px}#shareBox h4{margin:0 0 4px;font-size:17px}#shareBox p{margin:0 0 14px;color:var(--muted);font-size:13px}
+#shareBox .opts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}#shareBox .opts a,#shareBox .opts button{font:inherit;font-weight:700;font-size:14px;text-align:center;text-decoration:none;border-radius:12px;padding:13px 6px;border:1px solid var(--line2);background:#fff;color:var(--ink);cursor:pointer}#shareBox .opts .w{background:var(--wa);color:#fff;border-color:var(--wa)}#shareBox .opts .f{background:#1877f2;color:#fff;border-color:#1877f2}
+#shareBox .x{margin-top:12px;width:100%;font:inherit;background:none;border:0;color:var(--muted);cursor:pointer;padding:8px}
 .wabtn{background:var(--wa);color:#fff;text-decoration:none;font-weight:700;font-size:15px;border-radius:999px;padding:11px 18px}
-@media (max-width:860px){.nav,.top .wabtn{display:none}.top .in{gap:10px}.brand img{height:40px}.cartbtn{margin-left:auto}}
+@media (max-width:860px){.nav,.top .wabtn{display:none}.top .in{gap:10px}.brand img{height:40px}.sharebtn{margin-left:auto;padding:10px 12px}.sharebtn span{display:none}}
 /* portada */
 .hero{background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%27240%27%20height%3D%27240%27%20viewBox%3D%270%200%20240%20240%27%3E%3Cg%20stroke%3D%27%235fd4ff%27%20stroke-opacity%3D%27.22%27%20stroke-width%3D%271%27%20fill%3D%27none%27%3E%3Cpath%20d%3D%27M20%2030%20L90%2070%20L160%2040%20L220%2090%20M90%2070%20L70%20150%20L140%20190%20L210%20160%20M160%2040%20L140%20120%20L210%20160%20M70%20150%20L20%20200%20M140%20120%20L140%20190%20M20%2030%20L20%20110%20L70%20150%27/%3E%3Cpath%20d%3D%27M0%20120%20H30%20V100%20H60%20M180%200%20V20%20H200%20V60%20M240%20210%20H200%20V230%20H170%27%20stroke-opacity%3D%27.14%27/%3E%3C/g%3E%3Cg%20fill%3D%27%237fe0ff%27%20fill-opacity%3D%27.55%27%3E%3Ccircle%20cx%3D%2720%27%20cy%3D%2730%27%20r%3D%272.5%27/%3E%3Ccircle%20cx%3D%2790%27%20cy%3D%2770%27%20r%3D%273%27/%3E%3Ccircle%20cx%3D%27160%27%20cy%3D%2740%27%20r%3D%272.5%27/%3E%3Ccircle%20cx%3D%27220%27%20cy%3D%2790%27%20r%3D%272%27/%3E%3Ccircle%20cx%3D%2770%27%20cy%3D%27150%27%20r%3D%273%27/%3E%3Ccircle%20cx%3D%27140%27%20cy%3D%27190%27%20r%3D%272.5%27/%3E%3Ccircle%20cx%3D%27210%27%20cy%3D%27160%27%20r%3D%273%27/%3E%3Ccircle%20cx%3D%27140%27%20cy%3D%27120%27%20r%3D%272%27/%3E%3Ccircle%20cx%3D%2720%27%20cy%3D%27200%27%20r%3D%272%27/%3E%3Ccircle%20cx%3D%2720%27%20cy%3D%27110%27%20r%3D%272%27/%3E%3C/g%3E%3C/svg%3E") repeat,radial-gradient(circle at 85% 15%,rgba(56,189,248,.35),transparent 45%),radial-gradient(circle at 10% 95%,rgba(37,99,235,.45),transparent 50%),linear-gradient(135deg,#07152e 0%,#0b2a55 55%,#0a3d6b 100%);color:#fff}
 .hero .in{padding-top:56px;padding-bottom:52px;display:flex;flex-wrap:wrap;gap:36px;align-items:center}
@@ -87,6 +94,7 @@ section.blk{padding:52px 0 8px}
 .svfoot a{font-weight:700}
 .kg{margin:26px 0 12px;font-size:19px}.kit .sp{display:block;color:var(--muted);font-size:13px;line-height:1.35;margin:2px 0 4px}
 .inc{margin:6px 0 4px;font-size:12.5px;line-height:1.4}.inc summary{cursor:pointer;font-weight:700;color:var(--ink,#0b2a55);list-style:revert}.inc ul{margin:4px 0 0;padding-left:18px}.inc li{margin:1px 0}
+.rec .apart{color:#7a6a4a;font-size:12px}
 .rec{background:#fff7e6;border:1px solid #f3d9a4;border-radius:10px;padding:7px 10px;font-size:12.5px;line-height:1.4;margin:6px 0 8px;color:#5a4a2a}.rec b{font-weight:700}.rec a{color:var(--link);font-weight:700}.rec .ok{color:#11823b;font-weight:700}.rec ul{list-style:none;margin:5px 0 3px;padding:0}.rec li{padding:3px 0}.rec li.rec1 a{font-weight:800}.rec .star{background:#11823b;color:#fff;border-radius:999px;padding:1px 7px;font-size:11px;font-weight:700;white-space:nowrap}.rec .mas,.rec .dd,.rec small{color:#7a6a4a}.rec small{display:block;font-size:11px}
 .kits{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
 .kit{background:#fff;border:1px solid var(--line);border-radius:20px;padding:18px;display:flex;gap:16px;align-items:center}
@@ -190,6 +198,7 @@ footer .stamp{color:#a9bfd9;font-size:13px}
       <a href="#tienda">Tienda de equipo</a>
       <a href="#contacto">Contacto</a>
     </nav>
+    <button class="sharebtn" id="shareTop" title="Compartir esta página"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg><span>Compartir</span></button>
     <button class="cartbtn" id="openCart">Mi pedido <b id="cartCount">0</b></button>
     <a class="wabtn" id="waTop" href="#contacto" target="_blank" rel="noopener">WhatsApp</a>
   </div>
@@ -299,6 +308,7 @@ footer .stamp{color:#a9bfd9;font-size:13px}
   </div>
 </footer>
 
+<div id="shareBox" hidden><div class="sb"><h4 id="shT">Compartir</h4><p id="shS"></p><div class="opts"><a class="w" id="shWa" target="_blank" rel="noopener">WhatsApp</a><a class="f" id="shFb" target="_blank" rel="noopener">Facebook</a><button id="shCopy">Copiar enlace</button></div><button class="x" id="shClose">Cerrar</button></div></div>
 <div class="mbar"><a id="waBar" href="#contacto" target="_blank" rel="noopener">WhatsApp</a><button id="openCart2">Mi pedido · <span id="cartCount2">0</span></button></div>
 
 <div class="drawer" id="drawer" hidden>
@@ -347,10 +357,38 @@ function addBtn(p, cls){
   return `<button class="add ${cls||''} ${n?'in':''}" data-id="${esc(p.id)}">${n?`✓ En tu pedido (${n}) · agregar otro`:'Agregar al pedido'}</button>`;
 }
 const zone = () => (DATA.store.priceZone||DATA.store.installZone||'Mérida y alrededores');
+// Compartir: la página completa (encabezado) o un producto (#p=<id>); en celular abre el menú del teléfono
+const SHARE_ICON='<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg>';
+const pageUrl = () => (document.querySelector('link[rel=canonical]')||{}).href || location.href.split('#')[0];
+const shareBtn = p => `<button class="pshare" data-share="${esc(p.id)}">${SHARE_ICON}Compartir</button>`;
+function doShare(id){
+  const p = id && P.find(x=>x.id===id);
+  const url = pageUrl() + (p ? '#p='+encodeURIComponent(p.id) : '');
+  const shop = DATA.store.name||'IT Integraciones Tecnológicas';
+  const title = p ? p.name : shop;
+  const text = p ? `${p.name} — ${money(p.price)} en ${shop}` : 'Cámaras, redes y control de acceso en Mérida: instalación, soporte y equipo.';
+  if (navigator.share && /Android|iPhone|iPad|Mobi/i.test(navigator.userAgent)) { navigator.share({title, text, url}).catch(()=>{}); return; }
+  $('shT').textContent = p ? 'Compartir este producto' : 'Compartir la página';
+  $('shS').textContent = title;
+  $('shWa').href = 'https://wa.me/?text='+encodeURIComponent(text+' '+url);
+  $('shFb').href = 'https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(url);
+  $('shCopy').textContent='Copiar enlace';
+  $('shCopy').onclick = () => { (navigator.clipboard ? navigator.clipboard.writeText(url) : Promise.reject()).then(()=>{$('shCopy').textContent='✓ Copiado';}).catch(()=>{ prompt('Copia este enlace:', url); }); };
+  $('shareBox').hidden = false;
+}
+// Al abrir un enlace compartido (#p=<id>) lleva al producto y lo resalta
+function openShared(){
+  const m = location.hash.match(/^#p=([^&]+)/); if(!m) return;
+  const id = decodeURIComponent(m[1]); const p = P.find(x=>x.id===id); if(!p) return;
+  let el = $('p-'+id);
+  if (p.cat!=='kit' && DATA.store.tienda===false) { const t=$('tienda'); if(t) setTimeout(()=>t.scrollIntoView({behavior:'smooth'}),300); return; }
+  if (!el && p.cat!=='kit') { state.dept='all'; state.cat='all'; state.q=p.name; $('q').value=p.name; renderDepts(); renderChips(); render(); el=$('p-'+id); }
+  if (el) { setTimeout(()=>{ el.scrollIntoView({behavior:'smooth',block:'center'}); el.classList.add('hl'); setTimeout(()=>el.classList.remove('hl'),3500); }, 300); }
+}
 function card(p){
   const cmp = p.catalog ? '<div class="catn">Precio especial de catálogo · consulta existencias</div>'
     : `<div class="cmp">${Object.entries(p.market).map(([s,o])=>`<a href="${esc(o.u)}" target="_blank" rel="noopener"><span><span class="dot" style="background:${MK[s].c}"></span>En ${MK[s].n}</span><s>${money(o.p)}</s></a>`).join('')}</div>`;
-  return `<article class="card">
+  return `<article class="card" id="p-${esc(p.id)}">
     <div class="pic">${p.img?`<img src="${esc(p.img)}" alt="${esc(p.name)}" loading="lazy">`:ICON}</div>
     ${p.catalog?'':`<span class="badge">Ahorras ${money(Math.round(p.save))} vs. Mercado Libre</span>`}
     <div class="cat">${esc(CATS[p.cat]||'')}</div>
@@ -361,6 +399,7 @@ function card(p){
     <div class="pzone">Precio en ${esc(zone().split(" y ")[0])} · envío aparte</div>
     ${cmp}
     ${addBtn(p)}
+    ${shareBtn(p)}
   </article>`;
 }
 function filtered(){
@@ -401,15 +440,17 @@ function recBox(p){
   const dias=r=>{ const t=tb(r); if(!t||!p.graba) return ''; const d=Math.floor(t*931/(p.graba*10.8)); return ` · aprox. ${d} días`; };
   const base=opts[0].price;
   const row=(r,i)=>{ const n=cart[r.id]||0, rec=p.discoRec===r.id, extra=i&&r.price>base?` <span class="mas">(+${money(r.price-base)})</span>`:'';
-    return `<li class="${rec?'rec1':''}"><a href="#" class="recadd" data-id="${esc(r.id)}">${esc(r.name.replace(/^Disco /,''))} · ${money(r.price)}</a>${extra}<span class="dd">${dias(r)}</span>${rec?' <span class="star">★ Recomendado</span>':''}${n?' <span class="ok">✓ En tu pedido</span>':''}</li>`; };
-  return `<div class="rec"><b>💾 ${esc(p.discoTxt||'Disco duro no incluido.')}</b><ul>${opts.map(row).join('')}</ul>${p.graba?'<small>Días estimados grabando las 24 h; con grabación por movimiento dura más.</small>':''}</div>`;
+    return `<li class="${rec?'rec1':''}"><b>${esc(r.name.replace(/^Disco /,''))}</b> · ${money(r.price)}${extra}<span class="dd">${dias(r)}</span>${rec?' <span class="star">★ Recomendado</span>':''}</li>`; };
+  // Solo informativo: sin link, se cotiza aparte (18-dic: pedido del usuario)
+  const head=(p.discoTxt||'Disco duro no incluido.').replace(/\s*Elige un[oa]:\s*$/,'');
+  return `<div class="rec"><b>💾 ${esc(head)}</b> <span class="apart">Opciones (se cotizan aparte):</span><ul>${opts.map(row).join('')}</ul>${p.graba?'<small>Días estimados grabando las 24 h; con grabación por movimiento dura más.</small>':''}</div>`;
 }
 function renderKits(){
   const kits = P.filter(p=>p.cat==='kit');
   $('paquetes').hidden = !kits.length;
   const G=[['cam','Cámaras de seguridad'],['ptp','Enlaces inalámbricos (internet o cámaras entre edificios)'],['wifi','Wi-Fi para toda la casa o negocio'],['acc','Control de acceso y cerraduras']];
-  const card=p=>`<div class="kit"><div class="ph">${p.img?`<img src="${esc(p.img)}" alt="${esc(p.name)}" loading="lazy">`:ICON}</div>
-    <div class="bd"><span class="nm">${esc(p.name)}</span><span class="sp">${esc(p.spec||'')}</span>${incBox(p)}<span class="pr">${money(p.price)} <small>equipo</small></span><span class="ins">+ instalación por cotizar</span>${recBox(p)}${addBtn(p,'kitadd')}</div></div>`;
+  const card=p=>`<div class="kit" id="p-${esc(p.id)}"><div class="ph">${p.img?`<img src="${esc(p.img)}" alt="${esc(p.name)}" loading="lazy">`:ICON}</div>
+    <div class="bd"><span class="nm">${esc(p.name)}</span><span class="sp">${esc(p.spec||'')}</span>${incBox(p)}${recBox(p)}<span class="pr">${money(p.price)} <small>equipo</small></span><span class="ins">+ instalación por cotizar</span>${addBtn(p,'kitadd')}${shareBtn(p)}</div></div>`;
   $('kits').className='';
   $('kits').innerHTML = G.map(([g,t])=>{const L=kits.filter(p=>(p.g||'cam')===g).sort((a,b)=>a.price-b.price); return L.length?`<h3 class="kg">${t}</h3><div class="kits">${L.map(card).join('')}</div>`:''}).join('');
 }
@@ -473,7 +514,7 @@ function shopOff(){
   if(d){ d.href=ask; if(waNum()){d.target='_blank'; d.rel='noopener';}
     d.querySelector('.t').textContent='Cotizar equipo'; $('doorShop').textContent='Dinos la marca o el modelo que buscas y te pasamos precio y disponibilidad.'; d.querySelector('.go').textContent='Cotizar por WhatsApp →'; }
   const box=document.querySelector('#tienda .in'); [...box.children].forEach(c=>c.hidden=true);
-  box.insertAdjacentHTML('beforeend',`<div class="soon"><p class="kicker">Tienda de equipo</p><h2>Nuestra tienda en línea abre muy pronto</h2><p class="sub">Mientras tanto, cotiza cualquier equipo por WhatsApp: cámaras, grabadores, redes, enlaces inalámbricos, control de acceso y telefonía IP. Te respondemos con precio y disponibilidad.</p><a class="cta main" href="${ask}"${tgt}>Cotizar equipo por WhatsApp</a></div>`);
+  box.insertAdjacentHTML('beforeend',`<div class="soon"><p class="kicker">Tienda de equipo</p><h2>Nuestra tienda en línea abre muy pronto</h2><p class="sub">Cotizaciones por WhatsApp: cámaras, grabadores, redes, enlaces inalámbricos, control de acceso y telefonía IP.</p><a class="cta main" href="${ask}"${tgt}>Escríbenos por WhatsApp</a></div>`);
 }
 function boot(){
   const st=DATA.store||{};
@@ -500,13 +541,18 @@ function boot(){
   $('q').oninput=e=>{state.q=e.target.value; state.shown=PAGE; render();};
   $('sort').onchange=e=>{state.sort=e.target.value; render();};
   $('more').onclick=()=>{ state.shown+=PAGE; render(); };
-  document.body.addEventListener('click', e=>{ const b=e.target.closest('.add'); if(b) addToCart(b.dataset.id); const r=e.target.closest('.recadd'); if(r){ e.preventDefault(); addToCart(r.dataset.id); } });
+  document.body.addEventListener('click', e=>{ const sh=e.target.closest('[data-share]'); if(sh){ doShare(sh.dataset.share); return; } const b=e.target.closest('.add'); if(b) addToCart(b.dataset.id); const r=e.target.closest('.recadd'); if(r){ e.preventDefault(); addToCart(r.dataset.id); } });
   $('items').onclick=e=>{const b=e.target.closest('[data-q]'); if(!b) return; const id=b.dataset.q; cart[id]=Math.max(0,(cart[id]||0)+(+b.dataset.d)); saveCart(); render();};
   const open=()=>{$('drawer').hidden=false;};
   $('openCart').onclick=open; $('openCart2').onclick=open;
   $('closeCart').onclick=()=>{$('drawer').hidden=true;};
+  $('shareTop').onclick=()=>doShare(null);
+  $('shClose').onclick=()=>{$('shareBox').hidden=true;};
+  $('shareBox').onclick=e=>{ if(e.target.id==='shareBox') $('shareBox').hidden=true; };
+  window.addEventListener('hashchange', openShared);
   $('drawer').onclick=e=>{ if(e.target.id==='drawer') $('drawer').hidden=true; };
   render();
+  openShared();
 }
 fetch('catalogo/index.json').then(r=>r.ok?r.json():null).then(d=>{ if(d&&d.total){ const l=$('fullCat'); l.hidden=false; l.textContent=`Ver catálogo completo: ${d.total.toLocaleString('es-MX')} productos →`; } }).catch(()=>{});
 fetch('client.json?v='+Date.now()).then(r=>{if(!r.ok) throw new Error(r.status); return r.json();})

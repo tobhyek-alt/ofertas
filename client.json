@@ -6,7 +6,8 @@
   "whatsapp": "+52 999 348 8801",
   "note": "",
   "logo": "img/logo.png",
-  "shipping": "Se cotiza por WhatsApp"
+  "shipping": "Se cotiza por WhatsApp",
+  "tienda": false
  },
  "products": [
   {
