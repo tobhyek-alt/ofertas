@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24T11:55:00-06:00",
- "updatedLabel": "24 de diciembre de 2026, 11:55 h",
+ "updated": "2026-12-25T13:54:00-06:00",
+ "updatedLabel": "25 de diciembre de 2026, 13:54 h",
  "store": {
   "name": "IT Integraciones Tecnológicas",
   "whatsapp": "+52 999 348 8801",
@@ -137,11 +137,11 @@
    "price": 1399,
    "market": {
     "ml": {
-     "p": 1535.0,
+     "p": 1567.0,
      "u": "https://www.mercadolibre.com.mx/p/MLM19030857"
     }
    },
-   "save": 136.0,
+   "save": 168.0,
    "ficha": "https://techspecs.ui.com/uisp/wireless/loco5ac"
   },
   {
@@ -186,13 +186,9 @@
    "spec": "CPE de exterior 2.4 GHz, 9 dBi, 300 Mbps, Pharos",
    "img": "img/cpe210.jpg",
    "price": 909,
-   "market": {
-    "ml": {
-     "p": 1001.0,
-     "u": "https://articulo.mercadolibre.com.mx/MLM-1976464297"
-    }
-   },
-   "save": 92.0,
+   "market": {},
+   "save": 0,
+   "catalog": true,
    "ficha": "https://www.tp-link.com/mx/business-networking/pharos-cpe/cpe210/"
   },
   {
@@ -400,11 +396,11 @@
    "price": 5079,
    "market": {
     "ml": {
-     "p": 6569.0,
+     "p": 8217.0,
      "u": "https://www.mercadolibre.com.mx/p/MLM66287085"
     }
    },
-   "save": 1490.0,
+   "save": 3138.0,
    "ficha": "https://www.westerndigital.com/products/internal-drives/wd-purple-sata-hdd?sku=WD44PURZ"
   },
   {
@@ -434,11 +430,11 @@
    "price": 3069,
    "market": {
     "ml": {
-     "p": 3620.0,
+     "p": 3438.0,
      "u": "https://www.mercadolibre.com.mx/p/MLM65632474"
     }
    },
-   "save": 551.0,
+   "save": 369.0,
    "ficha": "https://www.hikvision.com/es-la/products/IP-Products/wireless-cameras/aov-solarvu-4g-camera/ds-2cfsp4-4g/"
   },
   {
@@ -545,11 +541,11 @@
    "price": 679,
    "market": {
     "ml": {
-     "p": 895.0,
+     "p": 875.0,
      "u": "https://www.mercadolibre.com.mx/p/MLM36182684"
     }
    },
-   "save": 216.0
+   "save": 196.0
   },
   {
    "id": "ym280",
@@ -561,11 +557,11 @@
    "price": 789,
    "market": {
     "ml": {
-     "p": 999.0,
+     "p": 988.0,
      "u": "https://www.mercadolibre.com.mx/p/MLM38040740"
     }
    },
-   "save": 210.0
+   "save": 199.0
   },
   {
    "id": "lm1805",
@@ -593,11 +589,11 @@
    "price": 699,
    "market": {
     "ml": {
-     "p": 998.0,
+     "p": 988.0,
      "u": "https://www.mercadolibre.com.mx/p/MLM36266205"
     }
    },
-   "save": 299.0
+   "save": 289.0
   },
   {
    "id": "utp6lp",
@@ -1948,7 +1944,7 @@
    "name": "Kit EZVIZ Wi-Fi 8 cámaras 3 MP",
    "spec": "KIT/CSX5S/8W: NVR Wi-Fi 8 canales + 4 cámaras interior y 4 exterior, detección de personas",
    "img": "img/ezkit8w.jpg",
-   "price": 7729,
+   "price": 7489,
    "market": {},
    "save": 0,
    "catalog": true,
@@ -2035,11 +2031,11 @@
    "price": 509,
    "market": {
     "ml": {
-     "p": 545.0,
+     "p": 561.0,
      "u": "https://www.mercadolibre.com.mx/p/MLM45901417"
     }
    },
-   "save": 36.0,
+   "save": 52.0,
    "ficha": "https://www.imou.com/es/product/detail/ranger-mini"
   },
   {
@@ -2386,11 +2382,11 @@
    "price": 489,
    "market": {
     "ml": {
-     "p": 694.0,
+     "p": 687.0,
      "u": "https://www.mercadolibre.com.mx/p/MLM77927536"
     }
    },
-   "save": 205.0,
+   "save": 198.0,
    "ficha": "https://www.imou.com/en/product/detail/sf106p"
   },
   {
